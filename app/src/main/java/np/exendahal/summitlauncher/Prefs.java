@@ -75,6 +75,8 @@ public final class Prefs {
     /** @return the stored value for {@code key}, or its default ("" if none). */
     public String str(String key) {
         String def = DEFAULTS.get(key);
+        // The Nepali calendar is on by default only in Nepali; a choice the user made is kept for every language.
+        if (CALENDAR.equals(key) && !is(LANGUAGE, "ne")) def = "ad";
         return sp.getString(key, def == null ? "" : def);
     }
 
