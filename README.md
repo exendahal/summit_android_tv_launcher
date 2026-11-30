@@ -4,6 +4,9 @@ A calm, fast home screen for Android TV. Summit puts live TV one press away, kee
 and shows the time, date and weather at a glance. It is available in English, Nepali, Hindi and Chinese, with local date formats and an
 optional regional calendar. It is built to stay light on 1 GB TV boxes.
 
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=np.exendahal.summitlauncher)**, or download
+the APK from [Releases](../../releases).
+
 ![Home](screenshots/home.png)
 
 ## Features
