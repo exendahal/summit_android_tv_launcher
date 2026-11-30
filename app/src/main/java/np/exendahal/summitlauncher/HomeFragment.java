@@ -43,6 +43,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     /** Latest scores; null until the first background load finishes. */
     private Scores.Result scores;
     private Weather weather;
+    private String weatherPlace;
 
     @Nullable
     @Override
@@ -254,7 +255,14 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         Context app = requireContext().getApplicationContext();
         Weather.IO.execute(() -> {
             Weather w = Weather.load(app);
-            root.post(() -> { if (isAdded()) { weather = w; bindWeather(); } });
+            String place = Weather.placeName(app);
+            // A failed fetch keeps what is shown for the same place; "unavailable" only before the first success there.
+            root.post(() -> {
+                if (!isAdded() || (w == null && weather != null && place.equals(weatherPlace))) return;
+                weather = w;
+                weatherPlace = place;
+                bindWeather();
+            });
         });
     }
 
@@ -386,16 +394,36 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         new MaterialAlertDialogBuilder(requireContext())
                 .setTitle(R.string.not_default_title)
                 .setMessage(R.string.not_default_help)
-                .setPositiveButton(R.string.open_settings, (d, w) -> {
-                    if (!TvSource.open(requireActivity(), Settings.ACTION_HOME_SETTINGS)) {
-                        TvSource.open(requireActivity(), Settings.ACTION_SETTINGS);
-                    }
-                })
+                .setPositiveButton(R.string.open_settings, (d, w) -> openDefaultHomePicker())
                 .setNegativeButton(R.string.dismiss, (d, w) -> {
                     prefs().set(Prefs.BANNER_DISMISSED, "true");
                     bindBanner();
                     focusDefault();
                 })
                 .show();
+    }
+
+    /**
+     * Asks for the Home role (Android 10+), else opens the home-app settings when the TV has that page, else the
+     * main Settings. HOME_SETTINGS alone does nothing on many TVs, which left the button dead.
+     */
+    @SuppressWarnings("deprecation") // startActivityForResult: the role dialog needs a caller, the result is unused
+    private void openDefaultHomePicker() {
+        Context c = requireContext();
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.Q) {
+            android.app.role.RoleManager rm = c.getSystemService(android.app.role.RoleManager.class);
+            if (rm != null && rm.isRoleAvailable(android.app.role.RoleManager.ROLE_HOME)) {
+                try {
+                    startActivityForResult(rm.createRequestRoleIntent(android.app.role.RoleManager.ROLE_HOME), 0);
+                    return;
+                } catch (android.content.ActivityNotFoundException ignored) {
+                    // fall through to the settings pages
+                }
+            }
+        }
+        Intent home = new Intent(Settings.ACTION_HOME_SETTINGS);
+        if (home.resolveActivity(c.getPackageManager()) == null || !TvSource.open(requireActivity(), Settings.ACTION_HOME_SETTINGS)) {
+            TvSource.open(requireActivity(), Settings.ACTION_SETTINGS);
+        }
     }
 }

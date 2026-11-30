@@ -168,7 +168,9 @@ public final class Weather {
         Prefs p = Prefs.get(c);
         detectLocation(c);
         double[] ll = coords(c);
-        String loc = ll[0] + "," + ll[1];
+        // Current location keys by city: the two IP services give slightly different coordinates for the same city,
+        // which used to make the cache miss and show "unavailable" on any failed fetch.
+        String loc = usesCurrentLocation(c) ? "auto:" + detectedCity(c) : ll[0] + "," + ll[1];
         String main = p.raw().getString("w_main", null), nam = p.raw().getString("w_namche", null);
         long at = p.raw().getLong("w_at", 0);
         boolean sameLoc = loc.equals(p.raw().getString("w_loc", ""));
