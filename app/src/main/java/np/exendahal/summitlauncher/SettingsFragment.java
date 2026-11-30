@@ -60,7 +60,7 @@ public class SettingsFragment extends Screen {
     private static String focusTag;
 
     /** Supported languages; display names in R.array.languages (same order). */
-    static final String[] LANG_CODES = {"en", "ne", "hi", "zh-Hans"};
+    static final String[] LANG_CODES = {"en", "ne", "hi", "zh-Hans", "ar"};
 
     /** League chips (PRD 6.6.2): group label, then id/name pairs. */
     private static final Object[][] LEAGUES = {

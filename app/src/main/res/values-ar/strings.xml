@@ -216,4 +216,8 @@
     <string name="no_results">لم يُعثر على مدن</string>
     <string name="search_failed">يتعذّر البحث الآن. تحقق من الاتصال بالإنترنت.</string>
     <string name="resume_now">استئناف · الآن</string>
+    <string name="opt_start_screensaver">ابدأ شاشة التوقف الآن</string>
+    <string name="opt_card_opacity">عتامة البطاقات</string>
+    <string name="update_available">يتوفر تحديث</string>
+    <string name="up_to_date">محدَّث</string>
 </resources>
