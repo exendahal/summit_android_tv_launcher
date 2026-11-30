@@ -66,6 +66,7 @@ final class PrefRow {
             TextView sub = new TextView(c, null, 0, R.style.Himal_Body);
             sub.setText(summary);
             sub.setTextColor(AppCompatResources.getColorStateList(c, R.color.pref_summary));
+            sub.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START); // Latin summaries ("Nepali", "v1.0.3") follow the row in RTL
             sub.setSingleLine(true);
             sub.setEllipsize(TextUtils.TruncateAt.END);
             sub.setDuplicateParentStateEnabled(true);

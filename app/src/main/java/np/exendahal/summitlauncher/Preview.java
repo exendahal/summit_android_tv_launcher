@@ -70,7 +70,8 @@ final class Preview {
         screen.setPivotY(0);
         screen.setScaleX(scale);
         screen.setScaleY(scale);
-        box.addView(screen, new FrameLayout.LayoutParams(screenW, screenH));
+        // LEFT, not START: the pivot is the left edge, so in RTL a START-placed child would scale out of the box.
+        box.addView(screen, new FrameLayout.LayoutParams(screenW, screenH, android.view.Gravity.TOP | android.view.Gravity.LEFT));
     }
 
     private static View buildHome(Context c, ViewGroup parent) {
