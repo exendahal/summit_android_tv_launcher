@@ -82,6 +82,11 @@ Notes by version and device:
   another home screen at all; Summit then still runs from the app list.
 - **Screensaver settings** are missing on some TVs (Mi TV shows a photo-album picker instead), so Summit can set
   itself as the screensaver after a one-time grant.
+- **Usage access** (for the Continue row) has no settings page on some TVs, including the Mi TV. Grant it once over
+  ADB instead:
+  ```sh
+  adb shell appops set np.exendahal.summitlauncher GET_USAGE_STATS allow
+  ```
 
 ## Set Summit as the screensaver
 
