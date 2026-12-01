@@ -193,6 +193,10 @@ public final class Ui {
     /** @return the AD line or null when the calendar setting hides it. */
     public static String adDate(Context c, Prefs p, LocalDate d) {
         if (calendar(c, p).equals("bs")) return null;
+        if (p.is(Prefs.LANGUAGE, "ne")) { // one spelling on both lines: Java's data says मङ्गलबार, the BS line मंगलबार
+            return digits(p, BikramSambat.weekdayNe(d.getDayOfWeek()) + ", "
+                    + d.format(DateTimeFormatter.ofPattern("d MMMM yyyy", locale(p))));
+        }
         return digits(p, d.format(DateTimeFormatter.ofPattern("EEEE, d MMMM yyyy", locale(p))));
     }
 

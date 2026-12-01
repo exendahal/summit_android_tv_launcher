@@ -367,7 +367,8 @@ public final class Weather {
         List<String> out = new ArrayList<>();
         out.add(c.getString(R.string.sum_morning, m));
         if (parts[1].rainFromHour >= 0) {
-            String hour = LocalTime.of(parts[1].rainFromHour, 0).format(DateTimeFormatter.ofPattern("h a", locale));
+            // regional digits like the rest of the panel; java.time keeps Latin digits for every locale
+            String hour = Ui.digits(Prefs.get(c), LocalTime.of(parts[1].rainFromHour, 0).format(DateTimeFormatter.ofPattern("h a", locale)));
             out.add(c.getString(R.string.sum_rain_from, hour));
         } else if (parts[1].code != parts[0].code) {
             out.add(c.getString(R.string.sum_afternoon, a.toLowerCase(locale)));

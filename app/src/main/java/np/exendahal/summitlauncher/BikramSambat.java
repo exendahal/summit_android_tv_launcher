@@ -100,6 +100,9 @@ public final class BikramSambat {
         return anchor.plusDays(days);
     }
 
+    /** @return the Nepali weekday name as the BS line spells it, e.g. "मंगलबार". */
+    static String weekdayNe(java.time.DayOfWeek d) { return DAYS_NE[d.getValue() % 7]; }
+
     /** @return e.g. "शुक्रबार, कार्तिक २७, २०८३" (Nepali) or "Shukrabar, Kartik 27, 2083". */
     public String format(boolean nepali) {
         String s = (nepali ? DAYS_NE : DAYS_EN)[weekday] + ", " + (nepali ? MONTHS_NE : MONTHS_EN)[month - 1]
