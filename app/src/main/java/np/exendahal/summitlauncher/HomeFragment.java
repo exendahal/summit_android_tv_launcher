@@ -404,8 +404,9 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     }
 
     /**
-     * Asks for the Home role (Android 10+), else opens the home-app settings when the TV has that page, else the
-     * main Settings. HOME_SETTINGS alone does nothing on many TVs, which left the button dead.
+     * Asks for the Home role (Android 10+), else shows the system home chooser when no home is the default, else
+     * opens the home-app settings when the TV has a real page for it, else the main Settings. HOME_SETTINGS alone
+     * does nothing on many TVs, which left the button dead.
      */
     @SuppressWarnings("deprecation") // startActivityForResult: the role dialog needs a caller, the result is unused
     private void openDefaultHomePicker() {
@@ -421,8 +422,22 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
                 }
             }
         }
-        Intent home = new Intent(Settings.ACTION_HOME_SETTINGS);
-        if (home.resolveActivity(c.getPackageManager()) == null || !TvSource.open(requireActivity(), Settings.ACTION_HOME_SETTINGS)) {
+        android.content.pm.PackageManager pm = c.getPackageManager();
+        // No default home yet: the system's own "Use Summit as Home" chooser (what the Home key shows) sets it.
+        Intent main = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME);
+        ResolveInfo current = pm.resolveActivity(main, android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+        if (current != null && "android".equals(current.activityInfo.packageName)) {
+            try {
+                startActivity(main);
+                return;
+            } catch (android.content.ActivityNotFoundException ignored) {
+                // fall through to the settings pages
+            }
+        }
+        // Some TVs (Mi TV) map HOME_SETTINGS to an empty stub that closes at once.
+        ResolveInfo page = pm.resolveActivity(new Intent(Settings.ACTION_HOME_SETTINGS), 0);
+        boolean real = page != null && !page.activityInfo.name.endsWith("EmptyStubActivity");
+        if (!real || !TvSource.open(requireActivity(), Settings.ACTION_HOME_SETTINGS)) {
             TvSource.open(requireActivity(), Settings.ACTION_SETTINGS);
         }
     }
