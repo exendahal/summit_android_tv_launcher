@@ -61,7 +61,16 @@ public final class Prefs {
     private Prefs(Context c) {
         app = c.getApplicationContext();
         sp = app.getSharedPreferences("himal_settings", Context.MODE_PRIVATE);
+        // 1.0.4 shows the Nepali calendar by default only in Nepali. Anyone who set Summit up before that and never
+        // picked a calendar had both dates, so keep both for them. Runs once; fresh installs have no setup yet.
+        if (!sp.contains(CALENDAR_KEPT)) {
+            SharedPreferences.Editor e = sp.edit().putBoolean(CALENDAR_KEPT, true);
+            if (bool(SETUP_COMPLETED) && !sp.contains(CALENDAR)) e.putString(CALENDAR, "both");
+            e.apply();
+        }
     }
+
+    private static final String CALENDAR_KEPT = "calendar_kept_for_upgrade";
 
     /** Application context, for settings whose effect depends on the device (e.g. region). */
     public Context context() { return app; }
