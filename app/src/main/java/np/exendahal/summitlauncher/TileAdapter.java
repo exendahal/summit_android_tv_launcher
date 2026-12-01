@@ -61,6 +61,7 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
     }
 
     public void submit(List<Tile> tiles) {
+        moving = -1; // a refresh (e.g. an app installed mid-move) ends move mode; its index may no longer exist
         items.clear();
         items.addAll(tiles);
         notifyDataSetChanged();
