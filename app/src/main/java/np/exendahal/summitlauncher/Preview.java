@@ -45,7 +45,8 @@ final class Preview {
         place(box, dream);
         Context app = c.getApplicationContext();
         Weather.IO.execute(() -> {
-            String line = AmbientDreamService.weatherLine(app, Weather.load(app));
+            // the activity's context: on Android 12 and older only it is in the app language
+            String line = AmbientDreamService.weatherLine(c, Weather.load(app));
             dream.post(() -> { if (dream.isAttachedToWindow()) AmbientDreamService.bind(c, dream, line, null); });
         });
     }

@@ -57,6 +57,7 @@ public class AmbientDreamService extends DreamService {
         ContextThemeWrapper themed = new ContextThemeWrapper(lc, 0);
         ThemeController.apply(themed);
         root = LayoutInflater.from(themed).inflate(R.layout.dream, null);
+        root.setLayoutDirection(cfg.getLayoutDirection()); // the window itself stays in the system direction
         setContentView(root);
         ThemeController.bindScreensaverWallpaper(themed, root.findViewById(R.id.wallpaper), root.findViewById(R.id.credit));
         // a new daily picture may be due; the TV often sits in the screensaver all day
