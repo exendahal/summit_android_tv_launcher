@@ -625,7 +625,9 @@ public class SettingsFragment extends Screen {
         int inset = Ui.px(c, R.dimen.wallpaper_thumb_h) / 4;
         img.setImageResource(R.drawable.ic_landscape);
         img.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        img.setPadding(0, inset, 0, inset);
+        // Content padding, not padding: a ShapeableImageView clips its shape to the padded area, which halved the cell.
+        if (img instanceof ShapeableImageView) ((ShapeableImageView) img).setContentPadding(0, inset, 0, inset);
+        else img.setPadding(0, inset, 0, inset);
         img.setImageTintList(AppCompatResources.getColorStateList(c, R.color.pref_icon));
         img.setBackgroundColor(Ui.color(c, android.R.attr.colorBackground));
     }
