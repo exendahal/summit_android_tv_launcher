@@ -89,7 +89,9 @@ public class SetupFragment extends Screen {
     @Override
     public boolean onBack() {
         if (step > 1) go(-1);
-        return true; // step 1: Back does nothing (PRD 7.2)
+        // Step 1: the first run has nowhere to go back to (PRD 7.2); a re-run from Settings returns there.
+        else if (prefs().bool(Prefs.SETUP_COMPLETED)) host().show(HomeActivity.SETTINGS, true);
+        return true;
     }
 
     private void go(int dir) {
