@@ -185,7 +185,7 @@ public final class Dialogs {
         name.setText(app.label);
         name.setMaxLines(2);
         name.setEllipsize(TextUtils.TruncateAt.END);
-        name.setPadding(pad, 0, 0, 0);
+        name.setPaddingRelative(pad, 0, 0, 0); // relative: the gap stays between icon and text in RTL
         head.addView(name, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
         box.addView(head);
 
@@ -223,7 +223,7 @@ public final class Dialogs {
         text.setText(label);
         text.setTextColor(AppCompatResources.getColorStateList(c, R.color.pref_title));
         text.setDuplicateParentStateEnabled(true);
-        text.setPadding(pad, 0, 0, 0);
+        text.setPaddingRelative(pad, 0, 0, 0);
         row.addView(text);
         row.setOnClickListener(v -> { d.dismiss(); action.run(); });
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);

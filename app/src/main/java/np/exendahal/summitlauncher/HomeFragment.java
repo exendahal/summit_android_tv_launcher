@@ -212,10 +212,11 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         int last = favAdapter.getItemCount() - 2; // the All apps tile stays last
         switch (e.getKeyCode()) {
             case KeyEvent.KEYCODE_DPAD_LEFT:
-                if (moving > 0) { favAdapter.swap(moving, moving - 1); favRow.focusPosition(moving - 1); }
-                return true;
             case KeyEvent.KEYCODE_DPAD_RIGHT:
-                if (moving < last) { favAdapter.swap(moving, moving + 1); favRow.focusPosition(moving + 1); }
+                // the tile moves the way the arrow points: in RTL the row runs right to left
+                boolean rtl = favRow.getLayoutDirection() == View.LAYOUT_DIRECTION_RTL;
+                int to = moving + ((e.getKeyCode() == KeyEvent.KEYCODE_DPAD_RIGHT) != rtl ? 1 : -1);
+                if (to >= 0 && to <= last) { favAdapter.swap(moving, to); favRow.focusPosition(to); }
                 return true;
             case KeyEvent.KEYCODE_DPAD_CENTER:
             case KeyEvent.KEYCODE_ENTER:

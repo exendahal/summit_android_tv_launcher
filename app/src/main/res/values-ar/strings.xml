@@ -178,7 +178,7 @@
     <string name="back">رجوع</string>
     <string name="next">متابعة</string>
     <string name="finish">إنهاء</string>
-    <string name="setup_hint">◀ ▲ ▼ ▶ نقل · OK تحديد · ▶ من الخيارات للوصول إلى متابعة · Back الخطوة السابقة</string>
+    <string name="setup_hint">◀ ▲ ▼ ▶ نقل · OK تحديد · ◀ من الخيارات للوصول إلى متابعة · Back الخطوة السابقة</string>
     <string name="s1_title">اختر لغتك</string>
     <string name="s1_sub">يغيّر Summit اللغة فور اختيارك.</string>
     <string name="s2_title">أين تشاهد التلفزيون؟</string>

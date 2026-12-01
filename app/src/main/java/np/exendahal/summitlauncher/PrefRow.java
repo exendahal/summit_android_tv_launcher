@@ -76,7 +76,11 @@ final class PrefRow {
 
         if (mark == Mark.CHEVRON) {
             ImageView chevron = new ImageView(c);
-            chevron.setImageResource(R.drawable.ic_chevron);
+            Drawable arrow = AppCompatResources.getDrawable(c, R.drawable.ic_chevron);
+            // Android 9's ImageView takes the direction only when the image is set, before the row is attached,
+            // so the auto-mirrored arrow never flipped in RTL; give it the screen's direction here.
+            arrow.setLayoutDirection(c.getResources().getConfiguration().getLayoutDirection());
+            chevron.setImageDrawable(arrow);
             chevron.setImageTintList(iconTint);
             chevron.setDuplicateParentStateEnabled(true);
             row.addView(chevron, new LinearLayout.LayoutParams(iconSize, iconSize));

@@ -33,12 +33,16 @@ public class FocusMemoryRecyclerView extends RecyclerView {
             public boolean requestChildRectangleOnScreen(@NonNull RecyclerView parent, @NonNull View child,
                                                          @NonNull Rect rect, boolean immediate, boolean focusedChildVisible) {
                 int pos = getPosition(child);
-                int width = parent.getWidth() - parent.getPaddingRight();
-                boolean atStart = parent.computeHorizontalScrollOffset() == 0;
+                // Measured from the row's start edge, which is the right one in RTL. scrollBy is physical either way.
+                boolean rtl = parent.getLayoutDirection() == View.LAYOUT_DIRECTION_RTL;
+                int left = parent.getPaddingLeft(), right = parent.getWidth() - parent.getPaddingRight();
+                int childStart = rtl ? child.getRight() : child.getLeft();
+                boolean atStart = !parent.canScrollHorizontally(rtl ? 1 : -1);
+                boolean fits = rtl ? child.getLeft() >= left : child.getRight() <= right;
                 int dx;
-                if (pos == 0) dx = child.getLeft() - parent.getPaddingLeft();
-                else if (atStart && child.getRight() <= width) dx = 0; // first items are not offset
-                else dx = child.getLeft() - keyline;
+                if (pos == 0) dx = childStart - (rtl ? right : left);
+                else if (atStart && fits) dx = 0; // first items are not offset
+                else dx = childStart - (rtl ? parent.getWidth() - keyline : keyline);
                 if (dx == 0) return false;
                 if (immediate) parent.scrollBy(dx, 0); else parent.smoothScrollBy(dx, 0);
                 return true;

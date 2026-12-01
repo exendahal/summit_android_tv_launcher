@@ -192,7 +192,12 @@ public class SetupFragment extends Screen {
 
     private void addRow(View row, boolean selected) {
         row.setSelected(selected);
-        row.setNextFocusRightId(R.id.next); // Right always reaches Continue; Back is one more press left
+        // The arrow toward the buttons always reaches Continue (Right, or Left in RTL); Back is one more press on.
+        if (row.getResources().getConfiguration().getLayoutDirection() == View.LAYOUT_DIRECTION_RTL) {
+            row.setNextFocusLeftId(R.id.next);
+        } else {
+            row.setNextFocusRightId(R.id.next);
+        }
         list.addView(row);
     }
 
