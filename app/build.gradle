@@ -42,6 +42,8 @@ android {
         targetCompatibility JavaVersion.VERSION_17
         coreLibraryDesugaringEnabled true
     }
+    // The language is chosen inside the app, so every TV needs every language, not just its system one.
+    bundle { language { enableSplit = false } }
     buildTypes {
         release {
             minifyEnabled true
