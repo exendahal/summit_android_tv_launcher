@@ -234,17 +234,23 @@ public final class Dialogs {
 
     /** Explains the one-time adb grant needed to switch the system screensaver. */
     public static void screensaverSetup(Context c) {
-        new MaterialAlertDialogBuilder(c).setTitle(R.string.screensaver_setup_title).setMessage(R.string.screensaver_setup_body)
-                .setPositiveButton(android.R.string.ok, null)
-                .show();
+        showFocused(new MaterialAlertDialogBuilder(c).setTitle(R.string.screensaver_setup_title).setMessage(R.string.screensaver_setup_body)
+                .setPositiveButton(android.R.string.ok, null));
     }
 
     /** Reset confirmation with Cancel focused (PRD 6.6). */
     public static void resetConfirm(Context c, Runnable onReset) {
-        AlertDialog d = new MaterialAlertDialogBuilder(c).setTitle(R.string.reset_title).setMessage(R.string.reset_body)
+        showFocused(new MaterialAlertDialogBuilder(c).setTitle(R.string.reset_title).setMessage(R.string.reset_body)
                 .setPositiveButton(R.string.cancel, null)
-                .setNegativeButton(R.string.reset_confirm, (x, w) -> onReset.run())
-                .create();
+                .setNegativeButton(R.string.reset_confirm, (x, w) -> onReset.run()));
+    }
+
+    /**
+     * Shows the dialog with its positive button focused. On a TV a dialog otherwise opens with nothing focused, and
+     * the first OK only moves focus, often onto the negative button.
+     */
+    static void showFocused(MaterialAlertDialogBuilder b) {
+        AlertDialog d = b.create();
         d.setOnShowListener(x -> d.getButton(AlertDialog.BUTTON_POSITIVE).requestFocus());
         d.show();
     }

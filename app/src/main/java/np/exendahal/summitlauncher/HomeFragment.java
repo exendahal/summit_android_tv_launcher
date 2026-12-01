@@ -391,7 +391,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     }
 
     private void showDefaultHomeHelp() {
-        new MaterialAlertDialogBuilder(requireContext())
+        Dialogs.showFocused(new MaterialAlertDialogBuilder(requireContext())
                 .setTitle(R.string.not_default_title)
                 .setMessage(R.string.not_default_help)
                 .setPositiveButton(R.string.open_settings, (d, w) -> openDefaultHomePicker())
@@ -399,8 +399,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
                     prefs().set(Prefs.BANNER_DISMISSED, "true");
                     bindBanner();
                     focusDefault();
-                })
-                .show();
+                }));
     }
 
     /**

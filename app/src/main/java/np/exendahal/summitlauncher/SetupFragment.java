@@ -116,15 +116,14 @@ public class SetupFragment extends Screen {
         }
         p.set(Prefs.USAGE_ASKED, "true"); // one-time card (PRD 6.1)
         HomeActivity a = host();
-        new MaterialAlertDialogBuilder(a).setTitle(R.string.usage_title).setMessage(R.string.usage_body)
+        Dialogs.showFocused(new MaterialAlertDialogBuilder(a).setTitle(R.string.usage_title).setMessage(R.string.usage_body)
                 .setPositiveButton(R.string.allow, (d, w) -> {
                     if (!TvSource.open(a, Settings.ACTION_USAGE_ACCESS_SETTINGS)) {
                         Toast.makeText(a, R.string.usage_unavailable, Toast.LENGTH_LONG).show();
                     }
                 })
                 .setNegativeButton(R.string.skip, null)
-                .setOnDismissListener(d -> a.show(HomeActivity.HOME, true))
-                .show();
+                .setOnDismissListener(d -> a.show(HomeActivity.HOME, true)));
     }
 
     // ---- Rendering ----
