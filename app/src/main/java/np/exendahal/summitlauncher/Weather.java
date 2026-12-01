@@ -182,7 +182,8 @@ public final class Weather {
                         + "&current=temperature_2m,weather_code,wind_speed_10m,is_day"
                         + "&hourly=temperature_2m,precipitation_probability,precipitation,weather_code"
                         + "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum"
-                        + "&timezone=Asia%2FKathmandu&forecast_days=4");
+                        // the place's own time zone: the hourly day parts and "today" are read by local hour
+                        + "&timezone=auto&forecast_days=4");
                 nam = get("https://api.open-meteo.com/v1/forecast?latitude=" + NAMCHE[0] + "&longitude=" + NAMCHE[1]
                         + "&current=temperature_2m,weather_code&timezone=Asia%2FKathmandu");
                 at = System.currentTimeMillis();
