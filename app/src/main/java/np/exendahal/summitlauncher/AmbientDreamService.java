@@ -5,6 +5,7 @@ import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.content.res.Resources;
 import android.os.Handler;
 import android.os.Looper;
@@ -30,6 +31,8 @@ public class AmbientDreamService extends DreamService {
 
     private final Handler handler = new Handler(Looper.getMainLooper());
     private View root;
+    /** This service in the app's language: on Android 12 and older AppCompat only localizes activities. */
+    private Context lc;
     private int shiftStep;
     private String weatherLine;
     /** Latest scores, refreshed in the background each minute; null until loaded. */
@@ -48,7 +51,10 @@ public class AmbientDreamService extends DreamService {
         super.onAttachedToWindow();
         setInteractive(false); // any key ends the dream; the system returns to Home
         setFullscreen(true);
-        ContextThemeWrapper themed = new ContextThemeWrapper(this, 0);
+        Configuration cfg = new Configuration(getResources().getConfiguration());
+        cfg.setLocale(Ui.locale(Prefs.get(this)));
+        lc = createConfigurationContext(cfg);
+        ContextThemeWrapper themed = new ContextThemeWrapper(lc, 0);
         ThemeController.apply(themed);
         root = LayoutInflater.from(themed).inflate(R.layout.dream, null);
         setContentView(root);
@@ -58,7 +64,7 @@ public class AmbientDreamService extends DreamService {
                 ThemeController.bindScreensaverWallpaper(themed, root.findViewById(R.id.wallpaper), root.findViewById(R.id.credit)); });
         Ui.scaleText(root, Prefs.get(this).decimal(Prefs.TEXT_SCALE));
         Weather.IO.execute(() -> {
-            String line = weatherLine(getApplicationContext(), Weather.load(getApplicationContext()));
+            String line = weatherLine(lc, Weather.load(getApplicationContext()));
             handler.post(() -> { weatherLine = line; update(); });
         });
     }
@@ -81,7 +87,7 @@ public class AmbientDreamService extends DreamService {
         if (BuildConfig.SCORES_ENABLED && p.bool(Prefs.AMBIENT_SCORES)) {
             Weather.IO.execute(() -> { Scores.Result fresh = Scores.load(getApplicationContext()); handler.post(() -> scores = fresh); });
         }
-        bind(this, root, weatherLine, scores);
+        bind(lc, root, weatherLine, scores);
 
         if (p.bool(Prefs.AMBIENT_SHIFT)) { // 4 offsets, 2 s ease (PRD 6.8)
             int[][] offsets = {{0, 0}, {R.dimen.burn_in_x1, R.dimen.burn_in_y1}, {R.dimen.burn_in_x2, R.dimen.burn_in_y2},
