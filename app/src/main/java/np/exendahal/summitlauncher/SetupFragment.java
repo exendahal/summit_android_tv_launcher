@@ -233,10 +233,14 @@ public class SetupFragment extends Screen {
         List<TvInputInfo> inputs = new ArrayList<>();
         for (TvInputInfo i : TvSource.inputs(c)) if (i.getParentId() == null) inputs.add(i);
 
-        // Pre-select the first HDMI input reporting a signal; else HDMI 1, marked "Recommended" (PRD 6.1).
+        // Pre-select the first HDMI input reporting a signal, else any input with one (an antenna), else HDMI 1,
+        // marked "Recommended" (PRD 6.1).
         TvInputInfo recommended = null;
         for (TvInputInfo i : inputs) {
             if (i.getType() == TvInputInfo.TYPE_HDMI && connected(m, i)) { recommended = i; break; }
+        }
+        if (recommended == null) {
+            for (TvInputInfo i : inputs) if (connected(m, i)) { recommended = i; break; }
         }
         boolean signalKnown = recommended != null;
         if (recommended == null) {
