@@ -325,7 +325,8 @@ public class SetupFragment extends Screen {
         String[] modeNames = getResources().getStringArray(R.array.e_theme_mode);
         for (int i = 0; i < modes.length; i++) {
             String v = modes[i];
-            radio(modeNames[i], i == 0 ? getString(R.string.recommended) : null, p.is(Prefs.THEME_MODE, v),
+            // the default (Prefs) is the recommendation, so a fresh setup starts on the marked choice
+            radio(modeNames[i], "dark".equals(v) ? getString(R.string.recommended) : null, p.is(Prefs.THEME_MODE, v),
                     () -> setLook(Prefs.THEME_MODE, v, null));
         }
 
