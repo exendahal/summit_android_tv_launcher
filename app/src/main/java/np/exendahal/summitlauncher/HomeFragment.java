@@ -118,9 +118,16 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         }
         if (p.bool(Prefs.CONTINUE_ROW)) {
             if (AppsRepo.usageGranted(c)) {
-                for (AppsRepo.Recent r : AppsRepo.recents(c, getResources().getInteger(R.integer.max_recents))) {
+                int max = getResources().getInteger(R.integer.max_recents);
+                // the Watch TV tile already opens the live-TV app, so it is not repeated beside it
+                String watchPkg = p.is(Prefs.WATCH_TILE, "first") ? TvSource.watchPackage(c) : null;
+                int added = 0;
+                for (AppsRepo.Recent r : AppsRepo.recents(c, max + 1)) {
+                    if (added == max) break;
+                    if (r.app.pkg.equals(watchPkg)) continue;
                     cont.add(new TileAdapter.Tile(TileAdapter.CONTINUE, r.app, r.app.label,
                             AppsRepo.relativeTime(c, r.lastUsed), 0, r.app.pkg));
+                    added++;
                 }
             } else {
                 cont.add(new TileAdapter.Tile(TileAdapter.CONTINUE, null, getString(R.string.show_recents), null,

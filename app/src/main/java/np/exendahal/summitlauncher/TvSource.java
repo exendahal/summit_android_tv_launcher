@@ -72,6 +72,17 @@ public final class TvSource {
     }
 
     /** Opens the configured source. Never throws; shows a message when switching is not possible. */
+    /** @return the package Watch TV opens, or null; Continue leaves it out next to the Watch TV tile. */
+    public static String watchPackage(Context c) {
+        Prefs p = Prefs.get(c);
+        if (p.is(Prefs.LIVE_TYPE, "app")) return p.str(Prefs.LIVE_APP);
+        TvInputInfo input = currentInput(c);
+        if (input == null) return null;
+        Intent i = new Intent(Intent.ACTION_VIEW, TvContract.buildChannelUriForPassthroughInput(input.getId()));
+        android.content.pm.ResolveInfo r = c.getPackageManager().resolveActivity(i, 0);
+        return r != null ? r.activityInfo.packageName : "com.android.tv";
+    }
+
     public static void watch(Activity a) {
         Prefs p = Prefs.get(a);
         if (p.is(Prefs.LIVE_TYPE, "app")) {
