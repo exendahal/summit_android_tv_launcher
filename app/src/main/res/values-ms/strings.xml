@@ -110,6 +110,7 @@
     <string name="opt_mode">Mod</string>
     <string name="opt_colour">Warna</string>
     <string name="opt_use_screensaver">Gunakan sebagai penyelamat skrin</string>
+    <string name="opt_start_screensaver">Mulakan penyelamat skrin sekarang</string>
     <string name="screensaver_setup_title">Persediaan sekali sahaja diperlukan</string>
     <string name="screensaver_setup_body">TV ini tidak membenarkan apl menukar penyelamat skrin dengan sendiri. Sambungkan komputer sekali dan jalankan:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nKemudian hidupkan pilihan ini semula.</string>
     <string name="wallpaper_custom">Gambar saya</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">Jubin Tonton TV</string>
     <string name="opt_continue">Baris Teruskan</string>
     <string name="opt_fav_order">Susunan kegemaran</string>
+    <string name="opt_card_opacity">Kelegapan kad</string>
     <string name="opt_health">Pesanan kesihatan</string>
     <string name="opt_live_type">Tonton TV menggunakan</string>
     <string name="opt_input">Sumber input</string>
@@ -198,6 +200,8 @@
     <string name="allow">Benarkan</string>
     <string name="skip">Langkau</string>
     <string name="run_setup">Jalankan persediaan kali pertama</string>
+    <string name="update_available">Kemas kini tersedia</string>
+    <string name="up_to_date">Terkini</string>
     <string name="change_city">Tukar bandar</string>
     <string name="kick_off">Sepak mula %s</string>
     <string name="mode_input">Input TV</string>

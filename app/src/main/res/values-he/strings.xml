@@ -112,6 +112,7 @@
     <string name="opt_mode">מצב</string>
     <string name="opt_colour">צבע</string>
     <string name="opt_use_screensaver">שימוש כשומר מסך</string>
+    <string name="opt_start_screensaver">הפעלת שומר המסך עכשיו</string>
     <string name="screensaver_setup_title">נדרשת הגדרה חד-פעמית</string>
     <string name="screensaver_setup_body">הטלוויזיה הזו לא מאפשרת לאפליקציות לשנות את שומר המסך בעצמן. חברו מחשב פעם אחת והריצו:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nואז הפעילו את האפשרות שוב.</string>
     <string name="wallpaper_custom">התמונה שלי</string>
@@ -142,6 +143,7 @@
     <string name="opt_watch_tile">אריח צפייה בטלוויזיה</string>
     <string name="opt_continue">שורת המשך צפייה</string>
     <string name="opt_fav_order">סדר המועדפים</string>
+    <string name="opt_card_opacity">אטימות הכרטיסים</string>
     <string name="opt_health">טיפ בריאות</string>
     <string name="opt_live_type">צפייה בטלוויזיה דרך</string>
     <string name="opt_input">מקור קלט</string>
@@ -200,6 +202,8 @@
     <string name="allow">אישור</string>
     <string name="skip">דילוג</string>
     <string name="run_setup">הפעלת ההגדרה הראשונית</string>
+    <string name="update_available">יש עדכון זמין</string>
+    <string name="up_to_date">מעודכן</string>
     <string name="change_city">שינוי עיר</string>
     <string name="kick_off">פתיחה %s</string>
     <string name="mode_input">קלט טלוויזיה</string>

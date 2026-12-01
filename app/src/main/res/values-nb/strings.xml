@@ -111,6 +111,7 @@
     <string name="opt_mode">Modus</string>
     <string name="opt_colour">Farge</string>
     <string name="opt_use_screensaver">Bruk som skjermsparer</string>
+    <string name="opt_start_screensaver">Start skjermspareren nå</string>
     <string name="screensaver_setup_title">Engangsoppsett kreves</string>
     <string name="screensaver_setup_body">Denne TV-en lar ikke apper bytte skjermsparer selv. Koble til en datamaskin én gang og kjør:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSlå deretter på dette igjen.</string>
     <string name="wallpaper_custom">Mitt bilde</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Flisen Se TV</string>
     <string name="opt_continue">Raden Fortsett</string>
     <string name="opt_fav_order">Rekkefølge for favoritter</string>
+    <string name="opt_card_opacity">Kortenes dekkevne</string>
     <string name="opt_health">Helsetips</string>
     <string name="opt_live_type">Se TV bruker</string>
     <string name="opt_input">Inngangskilde</string>
@@ -199,6 +201,8 @@
     <string name="allow">Tillat</string>
     <string name="skip">Hopp over</string>
     <string name="run_setup">Kjør førstegangsoppsett</string>
+    <string name="update_available">Oppdatering tilgjengelig</string>
+    <string name="up_to_date">Oppdatert</string>
     <string name="change_city">Bytt by</string>
     <string name="kick_off">Avspark %s</string>
     <string name="mode_input">TV-inngang</string>

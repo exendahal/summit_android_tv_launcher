@@ -111,6 +111,7 @@
     <string name="opt_mode">Mód</string>
     <string name="opt_colour">Szín</string>
     <string name="opt_use_screensaver">Használat képernyőkímélőként</string>
+    <string name="opt_start_screensaver">Képernyővédő indítása most</string>
     <string name="screensaver_setup_title">Egyszeri beállítás szükséges</string>
     <string name="screensaver_setup_body">Ez a TV nem engedi, hogy az alkalmazások maguk módosítsák a képernyőkímélőt. Csatlakoztasson egyszer egy számítógépet, és futtassa:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nEzután kapcsolja be újra ezt a beállítást.</string>
     <string name="wallpaper_custom">Saját kép</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">TV-nézés csempe</string>
     <string name="opt_continue">Folytatás sor</string>
     <string name="opt_fav_order">Kedvencek sorrendje</string>
+    <string name="opt_card_opacity">Kártyák átlátszatlansága</string>
     <string name="opt_health">Egészségtipp</string>
     <string name="opt_live_type">A TV-nézés ezt használja</string>
     <string name="opt_input">Bemeneti forrás</string>
@@ -199,6 +201,8 @@
     <string name="allow">Engedélyezés</string>
     <string name="skip">Kihagyás</string>
     <string name="run_setup">Első beállítás indítása</string>
+    <string name="update_available">Frissítés érhető el</string>
+    <string name="up_to_date">Naprakész</string>
     <string name="change_city">Város módosítása</string>
     <string name="kick_off">Kezdés: %s</string>
     <string name="mode_input">TV-bemenet</string>

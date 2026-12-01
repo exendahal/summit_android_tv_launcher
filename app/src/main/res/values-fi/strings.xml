@@ -111,6 +111,7 @@
     <string name="opt_mode">Tila</string>
     <string name="opt_colour">Väri</string>
     <string name="opt_use_screensaver">Käytä näytönsäästäjänä</string>
+    <string name="opt_start_screensaver">Käynnistä näytönsäästäjä nyt</string>
     <string name="screensaver_setup_title">Kertaluonteinen määritys tarvitaan</string>
     <string name="screensaver_setup_body">Tämä TV ei anna sovellusten vaihtaa näytönsäästäjää itse. Yhdistä tietokone kerran ja suorita:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nOta tämä sitten uudelleen käyttöön.</string>
     <string name="wallpaper_custom">Oma kuva</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Katso TV:tä -ruutu</string>
     <string name="opt_continue">Jatka-rivi</string>
     <string name="opt_fav_order">Suosikkien järjestys</string>
+    <string name="opt_card_opacity">Korttien peittävyys</string>
     <string name="opt_health">Terveysvinkki</string>
     <string name="opt_live_type">Katso TV:tä käyttää</string>
     <string name="opt_input">Tulolähde</string>
@@ -199,6 +201,8 @@
     <string name="allow">Salli</string>
     <string name="skip">Ohita</string>
     <string name="run_setup">Suorita ensimmäinen käyttöönotto</string>
+    <string name="update_available">Päivitys saatavilla</string>
+    <string name="up_to_date">Ajan tasalla</string>
     <string name="change_city">Vaihda kaupunki</string>
     <string name="kick_off">Aloitus %s</string>
     <string name="mode_input">TV-tulo</string>

@@ -111,6 +111,7 @@
     <string name="opt_mode">মোড</string>
     <string name="opt_colour">রং</string>
     <string name="opt_use_screensaver">স্ক্রিনসেভার হিসেবে ব্যবহার করুন</string>
+    <string name="opt_start_screensaver">এখনই স্ক্রিনসেভার চালু করুন</string>
     <string name="screensaver_setup_title">একবার সেটআপ করতে হবে</string>
     <string name="screensaver_setup_body">এই টিভি অ্যাপকে নিজে থেকে স্ক্রিনসেভার বদলাতে দেয় না। একবার কম্পিউটার যুক্ত করে চালান:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nতারপর এটি আবার চালু করুন।</string>
     <string name="wallpaper_custom">আমার ছবি</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">টিভি দেখুন টাইল</string>
     <string name="opt_continue">চালিয়ে যান সারি</string>
     <string name="opt_fav_order">প্রিয় অ্যাপের ক্রম</string>
+    <string name="opt_card_opacity">কার্ডের অস্বচ্ছতা</string>
     <string name="opt_health">স্বাস্থ্য বার্তা</string>
     <string name="opt_live_type">টিভি দেখুন খোলে</string>
     <string name="opt_input">ইনপুট উৎস</string>
@@ -199,6 +201,8 @@
     <string name="allow">অনুমতি দিন</string>
     <string name="skip">এড়িয়ে যান</string>
     <string name="run_setup">প্রথমবারের সেটআপ চালান</string>
+    <string name="update_available">আপডেট পাওয়া যাচ্ছে</string>
+    <string name="up_to_date">সর্বশেষ সংস্করণ</string>
     <string name="change_city">শহর বদলান</string>
     <string name="kick_off">কিক-অফ %s</string>
     <string name="mode_input">টিভি ইনপুট</string>

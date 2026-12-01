@@ -110,6 +110,7 @@
     <string name="opt_mode">Chế độ</string>
     <string name="opt_colour">Màu</string>
     <string name="opt_use_screensaver">Dùng làm trình bảo vệ màn hình</string>
+    <string name="opt_start_screensaver">Bật trình bảo vệ màn hình ngay</string>
     <string name="screensaver_setup_title">Cần thiết lập một lần</string>
     <string name="screensaver_setup_body">TV này không cho ứng dụng tự đổi trình bảo vệ màn hình. Hãy kết nối máy tính một lần và chạy:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSau đó bật lại tùy chọn này.</string>
     <string name="wallpaper_custom">Ảnh của tôi</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">Ô Xem TV</string>
     <string name="opt_continue">Hàng Xem tiếp</string>
     <string name="opt_fav_order">Thứ tự Yêu thích</string>
+    <string name="opt_card_opacity">Độ mờ đục của thẻ</string>
     <string name="opt_health">Lời nhắc sức khỏe</string>
     <string name="opt_live_type">Xem TV qua</string>
     <string name="opt_input">Nguồn vào</string>
@@ -198,6 +200,8 @@
     <string name="allow">Cho phép</string>
     <string name="skip">Bỏ qua</string>
     <string name="run_setup">Chạy thiết lập ban đầu</string>
+    <string name="update_available">Có bản cập nhật</string>
+    <string name="up_to_date">Đã cập nhật</string>
     <string name="change_city">Đổi thành phố</string>
     <string name="kick_off">Bắt đầu lúc %s</string>
     <string name="mode_input">Nguồn TV</string>

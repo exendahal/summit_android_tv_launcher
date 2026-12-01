@@ -113,6 +113,7 @@
     <string name="opt_mode">Režim</string>
     <string name="opt_colour">Barva</string>
     <string name="opt_use_screensaver">Použít jako spořič obrazovky</string>
+    <string name="opt_start_screensaver">Spustit spořič obrazovky</string>
     <string name="screensaver_setup_title">Je potřeba jednorázové nastavení</string>
     <string name="screensaver_setup_body">Tato televize nedovoluje aplikacím samostatně měnit spořič obrazovky. Jednou připojte počítač a spusťte:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nPotom tuto volbu znovu zapněte.</string>
     <string name="wallpaper_custom">Můj obrázek</string>
@@ -143,6 +144,7 @@
     <string name="opt_watch_tile">Dlaždice Sledovat TV</string>
     <string name="opt_continue">Řada Pokračovat</string>
     <string name="opt_fav_order">Pořadí oblíbených</string>
+    <string name="opt_card_opacity">Neprůhlednost karet</string>
     <string name="opt_health">Tip pro zdraví</string>
     <string name="opt_live_type">Sledovat TV používá</string>
     <string name="opt_input">Zdroj vstupu</string>
@@ -201,6 +203,8 @@
     <string name="allow">Povolit</string>
     <string name="skip">Přeskočit</string>
     <string name="run_setup">Spustit úvodní nastavení</string>
+    <string name="update_available">K dispozici je aktualizace</string>
+    <string name="up_to_date">Aktuální</string>
     <string name="change_city">Změnit město</string>
     <string name="kick_off">Výkop %s</string>
     <string name="mode_input">TV vstup</string>

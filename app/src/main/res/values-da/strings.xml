@@ -111,6 +111,7 @@
     <string name="opt_mode">Tilstand</string>
     <string name="opt_colour">Farve</string>
     <string name="opt_use_screensaver">Brug som pauseskærm</string>
+    <string name="opt_start_screensaver">Start pauseskærmen nu</string>
     <string name="screensaver_setup_title">Engangsopsætning påkrævet</string>
     <string name="screensaver_setup_body">Dette tv tillader ikke, at apps selv skifter pauseskærm. Tilslut en computer én gang, og kør:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSlå det derefter til igen.</string>
     <string name="wallpaper_custom">Mit billede</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Feltet Se tv</string>
     <string name="opt_continue">Rækken Fortsæt</string>
     <string name="opt_fav_order">Rækkefølge for favoritter</string>
+    <string name="opt_card_opacity">Kortenes uigennemsigtighed</string>
     <string name="opt_health">Sundhedstip</string>
     <string name="opt_live_type">Se tv bruger</string>
     <string name="opt_input">Indgangskilde</string>
@@ -199,6 +201,8 @@
     <string name="allow">Tillad</string>
     <string name="skip">Spring over</string>
     <string name="run_setup">Kør første opsætning</string>
+    <string name="update_available">Opdatering tilgængelig</string>
+    <string name="up_to_date">Opdateret</string>
     <string name="change_city">Skift by</string>
     <string name="kick_off">Kampstart %s</string>
     <string name="mode_input">Tv-indgang</string>

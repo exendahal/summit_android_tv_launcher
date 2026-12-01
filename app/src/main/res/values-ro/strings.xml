@@ -112,6 +112,7 @@
     <string name="opt_mode">Mod</string>
     <string name="opt_colour">Culoare</string>
     <string name="opt_use_screensaver">Folosește ca screensaver</string>
+    <string name="opt_start_screensaver">Pornește acum screensaverul</string>
     <string name="screensaver_setup_title">Este necesară o configurare unică</string>
     <string name="screensaver_setup_body">Acest televizor nu permite aplicațiilor să schimbe singure screensaverul. Conectează o dată un computer și rulează:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nApoi activează din nou această opțiune.</string>
     <string name="wallpaper_custom">Imaginea mea</string>
@@ -142,6 +143,7 @@
     <string name="opt_watch_tile">Placa Vizionează TV</string>
     <string name="opt_continue">Rândul Continuă</string>
     <string name="opt_fav_order">Ordinea favoritelor</string>
+    <string name="opt_card_opacity">Opacitatea cardurilor</string>
     <string name="opt_health">Sfat de sănătate</string>
     <string name="opt_live_type">Vizionează TV folosește</string>
     <string name="opt_input">Sursă de intrare</string>
@@ -200,6 +202,8 @@
     <string name="allow">Permite</string>
     <string name="skip">Omite</string>
     <string name="run_setup">Rulează configurarea inițială</string>
+    <string name="update_available">Actualizare disponibilă</string>
+    <string name="up_to_date">Actualizat</string>
     <string name="change_city">Schimbă orașul</string>
     <string name="kick_off">Start %s</string>
     <string name="mode_input">Sursă TV</string>

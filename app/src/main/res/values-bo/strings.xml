@@ -110,6 +110,7 @@
     <string name="opt_mode">རྣམ་པ།</string>
     <string name="opt_colour">ཚོས་གཞི།</string>
     <string name="opt_use_screensaver">བརྙན་ཡོལ་སྲུང་སྐྱོབ་ཏུ་བེད་སྤྱོད།</string>
+    <string name="opt_start_screensaver">བརྙན་ཡོལ་སྲུང་སྐྱོབ་ད་ལྟ་འགོ་འཛུགས།</string>
     <string name="screensaver_setup_title">ཐེངས་གཅིག་སྒྲིག་འགོད་དགོས།</string>
     <string name="screensaver_setup_body">བརྙན་འཕྲིན་འདིས་མཉེན་ཆས་རང་ཉིད་ཀྱིས་བརྙན་ཡོལ་སྲུང་སྐྱོབ་བསྒྱུར་དུ་མི་འཇུག ཐེངས་གཅིག་གློག་ཀླད་སྦྲེལ་ནས་འདི་འཁོར་སྐྱོད་གནང་།\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nདེ་རྗེས་འདི་ཡང་བསྐྱར་སྤར།</string>
     <string name="wallpaper_custom">ངའི་པར།</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">བརྙན་འཕྲིན་ལྟ་བའི་སྒྲོམ།</string>
     <string name="opt_continue">མུ་མཐུད་ཀྱི་ཕྲེང་།</string>
     <string name="opt_fav_order">དགའ་ཤོས་ཀྱི་གོ་རིམ།</string>
+    <string name="opt_card_opacity">བྱང་བུའི་མི་གསལ་ཚད།</string>
     <string name="opt_health">འཕྲོད་བསྟེན་གྱི་སློབ་སྟོན།</string>
     <string name="opt_live_type">བརྙན་འཕྲིན་ལྟ་བས་བེད་སྤྱོད་བྱེད་པ།</string>
     <string name="opt_input">ནང་འཇུག་འབྱུང་ཁུངས།</string>
@@ -198,6 +200,8 @@
     <string name="allow">ཆོག</string>
     <string name="skip">མཆོང་།</string>
     <string name="run_setup">ཐེངས་དང་པོའི་སྒྲིག་འགོད་འཁོར་སྐྱོད།</string>
+    <string name="update_available">གསར་སྒྱུར་ཡོད།</string>
+    <string name="up_to_date">གསར་ཤོས་ཡིན།</string>
     <string name="change_city">གྲོང་ཁྱེར་བསྒྱུར།</string>
     <string name="kick_off">འགོ་འཛུགས། %s</string>
     <string name="mode_input">བརྙན་འཕྲིན་ནང་འཇུག</string>

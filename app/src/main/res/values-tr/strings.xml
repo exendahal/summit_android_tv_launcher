@@ -111,6 +111,7 @@
     <string name="opt_mode">Mod</string>
     <string name="opt_colour">Renk</string>
     <string name="opt_use_screensaver">Ekran koruyucu olarak kullan</string>
+    <string name="opt_start_screensaver">Ekran koruyucuyu şimdi başlat</string>
     <string name="screensaver_setup_title">Tek seferlik kurulum gerekli</string>
     <string name="screensaver_setup_body">Bu TV, uygulamaların ekran koruyucuyu kendi başına değiştirmesine izin vermiyor. Bir kez bilgisayar bağlayıp şunu çalıştırın:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nArdından bunu yeniden açın.</string>
     <string name="wallpaper_custom">Resmim</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">TV İzle kutucuğu</string>
     <string name="opt_continue">Devam Et satırı</string>
     <string name="opt_fav_order">Favori sırası</string>
+    <string name="opt_card_opacity">Kart opaklığı</string>
     <string name="opt_health">Sağlık önerisi</string>
     <string name="opt_live_type">TV İzle şunu kullanır</string>
     <string name="opt_input">Giriş kaynağı</string>
@@ -199,6 +201,8 @@
     <string name="allow">İzin ver</string>
     <string name="skip">Atla</string>
     <string name="run_setup">İlk kurulumu çalıştır</string>
+    <string name="update_available">Güncelleme var</string>
+    <string name="up_to_date">Güncel</string>
     <string name="change_city">Şehri değiştir</string>
     <string name="kick_off">Başlama %s</string>
     <string name="mode_input">TV girişi</string>

@@ -112,6 +112,7 @@
     <string name="opt_mode">Modo</string>
     <string name="opt_colour">Color</string>
     <string name="opt_use_screensaver">Usar como salvapantallas</string>
+    <string name="opt_start_screensaver">Iniciar el salvapantallas ahora</string>
     <string name="screensaver_setup_title">Configuración única necesaria</string>
     <string name="screensaver_setup_body">Esta TV no permite que las apps cambien el salvapantallas por sí solas. Conecta un ordenador una vez y ejecuta:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nDespués vuelve a activar esta opción.</string>
     <string name="wallpaper_custom">Mi imagen</string>
@@ -142,6 +143,7 @@
     <string name="opt_watch_tile">Mosaico Ver TV</string>
     <string name="opt_continue">Fila Continuar</string>
     <string name="opt_fav_order">Orden de favoritos</string>
+    <string name="opt_card_opacity">Opacidad de las tarjetas</string>
     <string name="opt_health">Consejo de salud</string>
     <string name="opt_live_type">Ver TV usa</string>
     <string name="opt_input">Fuente de entrada</string>
@@ -200,6 +202,8 @@
     <string name="allow">Permitir</string>
     <string name="skip">Omitir</string>
     <string name="run_setup">Ejecutar configuración inicial</string>
+    <string name="update_available">Actualización disponible</string>
+    <string name="up_to_date">Actualizado</string>
     <string name="change_city">Cambiar ciudad</string>
     <string name="kick_off">Comienza a las %s</string>
     <string name="mode_input">Entrada de TV</string>

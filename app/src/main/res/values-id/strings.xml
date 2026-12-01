@@ -110,6 +110,7 @@
     <string name="opt_mode">Mode</string>
     <string name="opt_colour">Warna</string>
     <string name="opt_use_screensaver">Gunakan sebagai screensaver</string>
+    <string name="opt_start_screensaver">Mulai screensaver sekarang</string>
     <string name="screensaver_setup_title">Perlu penyiapan satu kali</string>
     <string name="screensaver_setup_body">TV ini tidak mengizinkan aplikasi mengganti screensaver sendiri. Hubungkan komputer sekali, lalu jalankan:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSetelah itu, aktifkan lagi opsi ini.</string>
     <string name="wallpaper_custom">Gambar saya</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">Ubin Tonton TV</string>
     <string name="opt_continue">Baris Lanjutkan</string>
     <string name="opt_fav_order">Urutan favorit</string>
+    <string name="opt_card_opacity">Opasitas kartu</string>
     <string name="opt_health">Pesan kesehatan</string>
     <string name="opt_live_type">Tonton TV menggunakan</string>
     <string name="opt_input">Sumber input</string>
@@ -198,6 +200,8 @@
     <string name="allow">Izinkan</string>
     <string name="skip">Lewati</string>
     <string name="run_setup">Jalankan penyiapan awal</string>
+    <string name="update_available">Update tersedia</string>
+    <string name="up_to_date">Versi terbaru</string>
     <string name="change_city">Ganti kota</string>
     <string name="kick_off">Mulai %s</string>
     <string name="mode_input">Input TV</string>

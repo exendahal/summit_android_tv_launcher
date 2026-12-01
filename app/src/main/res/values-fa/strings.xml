@@ -111,6 +111,7 @@
     <string name="opt_mode">حالت</string>
     <string name="opt_colour">رنگ</string>
     <string name="opt_use_screensaver">استفاده به‌عنوان محافظ صفحه</string>
+    <string name="opt_start_screensaver">شروع محافظ صفحه همین حالا</string>
     <string name="screensaver_setup_title">یک بار راه‌اندازی لازم است</string>
     <string name="screensaver_setup_body">این تلویزیون اجازه نمی‌دهد برنامه‌ها خودشان محافظ صفحه را تغییر دهند. یک بار رایانه را وصل کنید و این را اجرا کنید:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nسپس دوباره این گزینه را روشن کنید.</string>
     <string name="wallpaper_custom">تصویر من</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">کاشی تماشای تلویزیون</string>
     <string name="opt_continue">ردیف ادامه</string>
     <string name="opt_fav_order">ترتیب موردعلاقه‌ها</string>
+    <string name="opt_card_opacity">کدری کارت‌ها</string>
     <string name="opt_health">نکته سلامتی</string>
     <string name="opt_live_type">تماشای تلویزیون از طریق</string>
     <string name="opt_input">منبع ورودی</string>
@@ -199,6 +201,8 @@
     <string name="allow">اجازه دادن</string>
     <string name="skip">رد شدن</string>
     <string name="run_setup">اجرای راه‌اندازی اولیه</string>
+    <string name="update_available">به‌روزرسانی موجود است</string>
+    <string name="up_to_date">به‌روز است</string>
     <string name="change_city">تغییر شهر</string>
     <string name="kick_off">شروع بازی %s</string>
     <string name="mode_input">ورودی تلویزیون</string>

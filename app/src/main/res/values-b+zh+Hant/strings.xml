@@ -110,6 +110,7 @@
     <string name="opt_mode">模式</string>
     <string name="opt_colour">顏色</string>
     <string name="opt_use_screensaver">用作螢幕保護程式</string>
+    <string name="opt_start_screensaver">立即啟動螢幕保護程式</string>
     <string name="screensaver_setup_title">需要進行一次性設定</string>
     <string name="screensaver_setup_body">這台電視不允許應用程式自行變更螢幕保護程式。請連接一次電腦並執行：\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\n然後再次開啟這個選項。</string>
     <string name="wallpaper_custom">我的圖片</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">「看電視」方塊</string>
     <string name="opt_continue">「繼續觀看」列</string>
     <string name="opt_fav_order">我的最愛排序</string>
+    <string name="opt_card_opacity">卡片不透明度</string>
     <string name="opt_health">健康小提醒</string>
     <string name="opt_live_type">「看電視」使用</string>
     <string name="opt_input">輸入來源</string>
@@ -198,6 +200,8 @@
     <string name="allow">允許</string>
     <string name="skip">略過</string>
     <string name="run_setup">執行初始設定</string>
+    <string name="update_available">有可用的更新</string>
+    <string name="up_to_date">已是最新版本</string>
     <string name="change_city">變更城市</string>
     <string name="kick_off">%s 開賽</string>
     <string name="mode_input">電視輸入來源</string>

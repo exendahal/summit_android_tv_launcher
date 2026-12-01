@@ -111,6 +111,7 @@
     <string name="opt_mode">Modus</string>
     <string name="opt_colour">Farbe</string>
     <string name="opt_use_screensaver">Als Bildschirmschoner verwenden</string>
+    <string name="opt_start_screensaver">Bildschirmschoner jetzt starten</string>
     <string name="screensaver_setup_title">Einmalige Einrichtung nötig</string>
     <string name="screensaver_setup_body">Dieser Fernseher erlaubt Apps nicht, den Bildschirmschoner selbst zu ändern. Verbinde einmal einen Computer und führe aus:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSchalte diese Option danach erneut ein.</string>
     <string name="wallpaper_custom">Mein Bild</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Kachel Fernsehen</string>
     <string name="opt_continue">Reihe Weiterschauen</string>
     <string name="opt_fav_order">Reihenfolge der Favoriten</string>
+    <string name="opt_card_opacity">Deckkraft der Karten</string>
     <string name="opt_health">Gesundheitstipp</string>
     <string name="opt_live_type">Fernsehen nutzt</string>
     <string name="opt_input">Eingangsquelle</string>
@@ -199,6 +201,8 @@
     <string name="allow">Erlauben</string>
     <string name="skip">Überspringen</string>
     <string name="run_setup">Ersteinrichtung starten</string>
+    <string name="update_available">Update verfügbar</string>
+    <string name="up_to_date">Auf dem neuesten Stand</string>
     <string name="change_city">Stadt ändern</string>
     <string name="kick_off">Anstoß %s</string>
     <string name="mode_input">TV-Eingang</string>

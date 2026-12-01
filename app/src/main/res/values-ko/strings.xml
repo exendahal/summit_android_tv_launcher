@@ -110,6 +110,7 @@
     <string name="opt_mode">모드</string>
     <string name="opt_colour">색상</string>
     <string name="opt_use_screensaver">화면 보호기로 사용</string>
+    <string name="opt_start_screensaver">지금 화면 보호기 시작</string>
     <string name="screensaver_setup_title">최초 1회 설정 필요</string>
     <string name="screensaver_setup_body">이 TV에서는 앱이 직접 화면 보호기를 변경할 수 없습니다. 컴퓨터를 한 번 연결하고 다음을 실행하세요.\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\n그런 다음 이 옵션을 다시 켜세요.</string>
     <string name="wallpaper_custom">내 사진</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">TV 보기 타일</string>
     <string name="opt_continue">이어 보기 줄</string>
     <string name="opt_fav_order">즐겨찾기 순서</string>
+    <string name="opt_card_opacity">카드 불투명도</string>
     <string name="opt_health">건강 한마디</string>
     <string name="opt_live_type">TV 보기 방식</string>
     <string name="opt_input">입력 소스</string>
@@ -198,6 +200,8 @@
     <string name="allow">허용</string>
     <string name="skip">건너뛰기</string>
     <string name="run_setup">초기 설정 실행</string>
+    <string name="update_available">업데이트 가능</string>
+    <string name="up_to_date">최신 버전</string>
     <string name="change_city">도시 변경</string>
     <string name="kick_off">%s 킥오프</string>
     <string name="mode_input">TV 입력</string>

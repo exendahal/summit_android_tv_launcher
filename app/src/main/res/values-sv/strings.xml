@@ -111,6 +111,7 @@
     <string name="opt_mode">Läge</string>
     <string name="opt_colour">Färg</string>
     <string name="opt_use_screensaver">Använd som skärmsläckare</string>
+    <string name="opt_start_screensaver">Starta skärmsläckaren nu</string>
     <string name="screensaver_setup_title">Engångsinställning krävs</string>
     <string name="screensaver_setup_body">Den här tv:n låter inte appar byta skärmsläckare själva. Anslut en dator en gång och kör:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nSlå sedan på detta igen.</string>
     <string name="wallpaper_custom">Min bild</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Ruta för Titta på tv</string>
     <string name="opt_continue">Raden Fortsätt</string>
     <string name="opt_fav_order">Ordning för favoriter</string>
+    <string name="opt_card_opacity">Kortens opacitet</string>
     <string name="opt_health">Hälsotips</string>
     <string name="opt_live_type">Titta på tv använder</string>
     <string name="opt_input">Ingångskälla</string>
@@ -199,6 +201,8 @@
     <string name="allow">Tillåt</string>
     <string name="skip">Hoppa över</string>
     <string name="run_setup">Kör första konfigurationen</string>
+    <string name="update_available">Uppdatering tillgänglig</string>
+    <string name="up_to_date">Uppdaterad</string>
     <string name="change_city">Byt stad</string>
     <string name="kick_off">Avspark %s</string>
     <string name="mode_input">Tv-ingång</string>

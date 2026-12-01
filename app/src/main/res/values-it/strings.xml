@@ -112,6 +112,7 @@
     <string name="opt_mode">Modalità</string>
     <string name="opt_colour">Colore</string>
     <string name="opt_use_screensaver">Usa come salvaschermo</string>
+    <string name="opt_start_screensaver">Avvia ora il salvaschermo</string>
     <string name="screensaver_setup_title">Configurazione una tantum necessaria</string>
     <string name="screensaver_setup_body">Questa TV non consente alle app di cambiare da sole il salvaschermo. Collega un computer una volta ed esegui:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nPoi riattiva questa opzione.</string>
     <string name="wallpaper_custom">La mia immagine</string>
@@ -142,6 +143,7 @@
     <string name="opt_watch_tile">Riquadro Guarda la TV</string>
     <string name="opt_continue">Riga Continua</string>
     <string name="opt_fav_order">Ordine dei preferiti</string>
+    <string name="opt_card_opacity">Opacità delle schede</string>
     <string name="opt_health">Consiglio salute</string>
     <string name="opt_live_type">Guarda la TV usa</string>
     <string name="opt_input">Sorgente di ingresso</string>
@@ -200,6 +202,8 @@
     <string name="allow">Consenti</string>
     <string name="skip">Salta</string>
     <string name="run_setup">Avvia la configurazione iniziale</string>
+    <string name="update_available">Aggiornamento disponibile</string>
+    <string name="up_to_date">Aggiornato</string>
     <string name="change_city">Cambia città</string>
     <string name="kick_off">Calcio d\'inizio %s</string>
     <string name="mode_input">Ingresso TV</string>

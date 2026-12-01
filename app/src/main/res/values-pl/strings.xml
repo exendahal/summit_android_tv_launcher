@@ -113,6 +113,7 @@
     <string name="opt_mode">Tryb</string>
     <string name="opt_colour">Kolor</string>
     <string name="opt_use_screensaver">Używaj jako wygaszacza</string>
+    <string name="opt_start_screensaver">Uruchom wygaszacz ekranu</string>
     <string name="screensaver_setup_title">Wymagana jednorazowa konfiguracja</string>
     <string name="screensaver_setup_body">Ten telewizor nie pozwala aplikacjom samodzielnie zmieniać wygaszacza. Podłącz raz komputer i uruchom:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nNastępnie włącz tę opcję ponownie.</string>
     <string name="wallpaper_custom">Moje zdjęcie</string>
@@ -143,6 +144,7 @@
     <string name="opt_watch_tile">Kafelek „Oglądaj TV”</string>
     <string name="opt_continue">Rząd „Kontynuuj”</string>
     <string name="opt_fav_order">Kolejność ulubionych</string>
+    <string name="opt_card_opacity">Krycie kart</string>
     <string name="opt_health">Porada zdrowotna</string>
     <string name="opt_live_type">„Oglądaj TV” otwiera</string>
     <string name="opt_input">Źródło sygnału</string>
@@ -201,6 +203,8 @@
     <string name="allow">Zezwól</string>
     <string name="skip">Pomiń</string>
     <string name="run_setup">Uruchom konfigurację początkową</string>
+    <string name="update_available">Dostępna aktualizacja</string>
+    <string name="up_to_date">Aktualna wersja</string>
     <string name="change_city">Zmień miasto</string>
     <string name="kick_off">Początek %s</string>
     <string name="mode_input">Wejście TV</string>

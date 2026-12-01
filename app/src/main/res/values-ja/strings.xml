@@ -110,6 +110,7 @@
     <string name="opt_mode">モード</string>
     <string name="opt_colour">色</string>
     <string name="opt_use_screensaver">スクリーンセーバーとして使用</string>
+    <string name="opt_start_screensaver">今すぐスクリーンセーバーを開始</string>
     <string name="screensaver_setup_title">初回のみ設定が必要です</string>
     <string name="screensaver_setup_body">このテレビでは、アプリが自分でスクリーンセーバーを変更できません。一度パソコンを接続して、次のコマンドを実行してください:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nその後、もう一度オンにしてください。</string>
     <string name="wallpaper_custom">自分の写真</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">「テレビを見る」タイル</string>
     <string name="opt_continue">「続きを見る」の行</string>
     <string name="opt_fav_order">お気に入りの並び順</string>
+    <string name="opt_card_opacity">カードの不透明度</string>
     <string name="opt_health">健康のひとこと</string>
     <string name="opt_live_type">「テレビを見る」で使うもの</string>
     <string name="opt_input">入力ソース</string>
@@ -198,6 +200,8 @@
     <string name="allow">許可</string>
     <string name="skip">スキップ</string>
     <string name="run_setup">初回セットアップを実行</string>
+    <string name="update_available">アップデートがあります</string>
+    <string name="up_to_date">最新です</string>
     <string name="change_city">都市を変更</string>
     <string name="kick_off">%s キックオフ</string>
     <string name="mode_input">テレビ入力</string>

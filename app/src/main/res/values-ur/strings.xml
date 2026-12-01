@@ -111,6 +111,7 @@
     <string name="opt_mode">موڈ</string>
     <string name="opt_colour">رنگ</string>
     <string name="opt_use_screensaver">اسکرین سیور کے طور پر استعمال کریں</string>
+    <string name="opt_start_screensaver">اسکرین سیور ابھی شروع کریں</string>
     <string name="screensaver_setup_title">ایک بار سیٹ اپ ضروری ہے</string>
     <string name="screensaver_setup_body">یہ ٹی وی ایپس کو خود اسکرین سیور بدلنے نہیں دیتا۔ ایک بار کمپیوٹر جوڑیں اور یہ چلائیں:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nپھر اسے دوبارہ آن کریں۔</string>
     <string name="wallpaper_custom">میری تصویر</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">ٹی وی دیکھیں ٹائل</string>
     <string name="opt_continue">جاری رکھیں قطار</string>
     <string name="opt_fav_order">پسندیدہ کی ترتیب</string>
+    <string name="opt_card_opacity">کارڈز کی دھندلاہٹ</string>
     <string name="opt_health">صحت کا پیغام</string>
     <string name="opt_live_type">ٹی وی دیکھیں کس سے</string>
     <string name="opt_input">ان پٹ ماخذ</string>
@@ -199,6 +201,8 @@
     <string name="allow">اجازت دیں</string>
     <string name="skip">چھوڑیں</string>
     <string name="run_setup">ابتدائی سیٹ اپ چلائیں</string>
+    <string name="update_available">اپ ڈیٹ دستیاب ہے</string>
+    <string name="up_to_date">تازہ ترین</string>
     <string name="change_city">شہر بدلیں</string>
     <string name="kick_off">کک آف %s</string>
     <string name="mode_input">ٹی وی ان پٹ</string>

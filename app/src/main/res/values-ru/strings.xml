@@ -113,6 +113,7 @@
     <string name="opt_mode">Режим</string>
     <string name="opt_colour">Цвет</string>
     <string name="opt_use_screensaver">Использовать как заставку</string>
+    <string name="opt_start_screensaver">Запустить заставку сейчас</string>
     <string name="screensaver_setup_title">Нужна однократная настройка</string>
     <string name="screensaver_setup_body">Этот телевизор не позволяет приложениям самостоятельно менять заставку. Один раз подключите компьютер и выполните:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nЗатем снова включите этот параметр.</string>
     <string name="wallpaper_custom">Моё изображение</string>
@@ -143,6 +144,7 @@
     <string name="opt_watch_tile">Плитка «Смотреть ТВ»</string>
     <string name="opt_continue">Ряд «Продолжить»</string>
     <string name="opt_fav_order">Порядок избранного</string>
+    <string name="opt_card_opacity">Непрозрачность карточек</string>
     <string name="opt_health">Совет о здоровье</string>
     <string name="opt_live_type">«Смотреть ТВ» открывает</string>
     <string name="opt_input">Источник сигнала</string>
@@ -201,6 +203,8 @@
     <string name="allow">Разрешить</string>
     <string name="skip">Пропустить</string>
     <string name="run_setup">Запустить первоначальную настройку</string>
+    <string name="update_available">Доступно обновление</string>
+    <string name="up_to_date">Последняя версия</string>
     <string name="change_city">Сменить город</string>
     <string name="kick_off">Начало в %s</string>
     <string name="mode_input">ТВ-вход</string>

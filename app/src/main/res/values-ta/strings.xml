@@ -111,6 +111,7 @@
     <string name="opt_mode">பயன்முறை</string>
     <string name="opt_colour">நிறம்</string>
     <string name="opt_use_screensaver">ஸ்கிரீன்சேவராகப் பயன்படுத்து</string>
+    <string name="opt_start_screensaver">ஸ்கிரீன்சேவரை இப்போது தொடங்கு</string>
     <string name="screensaver_setup_title">ஒருமுறை அமைப்பு தேவை</string>
     <string name="screensaver_setup_body">இந்த டிவி ஆப்ஸைத் தானாக ஸ்கிரீன்சேவரை மாற்ற அனுமதிக்காது. ஒருமுறை கணினியை இணைத்து இதை இயக்கவும்:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nபிறகு இதை மீண்டும் இயக்கவும்.</string>
     <string name="wallpaper_custom">எனது படம்</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">டிவி பார் டைல்</string>
     <string name="opt_continue">தொடர்ந்து பார் வரிசை</string>
     <string name="opt_fav_order">பிடித்தவை வரிசைமுறை</string>
+    <string name="opt_card_opacity">கார்டு ஒளிபுகாத்தன்மை</string>
     <string name="opt_health">உடல்நலக் குறிப்பு</string>
     <string name="opt_live_type">டிவி பார் எதைப் பயன்படுத்தும்</string>
     <string name="opt_input">உள்ளீட்டு மூலம்</string>
@@ -199,6 +201,8 @@
     <string name="allow">அனுமதி</string>
     <string name="skip">தவிர்</string>
     <string name="run_setup">முதல்முறை அமைவை இயக்கு</string>
+    <string name="update_available">புதுப்பிப்பு உள்ளது</string>
+    <string name="up_to_date">புதுப்பித்த நிலையில் உள்ளது</string>
     <string name="change_city">நகரத்தை மாற்று</string>
     <string name="kick_off">கிக்-ஆஃப் %s</string>
     <string name="mode_input">டிவி உள்ளீடு</string>

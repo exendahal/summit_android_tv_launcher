@@ -111,6 +111,7 @@
     <string name="opt_mode">Hali</string>
     <string name="opt_colour">Rangi</string>
     <string name="opt_use_screensaver">Tumia kama kiokoa skrini</string>
+    <string name="opt_start_screensaver">Anzisha seva ya skrini sasa</string>
     <string name="screensaver_setup_title">Inahitaji kuwekwa mara moja</string>
     <string name="screensaver_setup_body">TV hii hairuhusu programu kubadilisha kiokoa skrini zenyewe. Unganisha kompyuta mara moja kisha uendeshe:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nKisha uwashe chaguo hili tena.</string>
     <string name="wallpaper_custom">Picha yangu</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Kigae cha Tazama TV</string>
     <string name="opt_continue">Safu ya Endelea</string>
     <string name="opt_fav_order">Mpangilio wa vipendwa</string>
+    <string name="opt_card_opacity">Uangavu wa kadi</string>
     <string name="opt_health">Ujumbe wa afya</string>
     <string name="opt_live_type">Tazama TV kupitia</string>
     <string name="opt_input">Chanzo cha kuingiza</string>
@@ -199,6 +201,8 @@
     <string name="allow">Ruhusu</string>
     <string name="skip">Ruka</string>
     <string name="run_setup">Anzisha mipangilio ya mwanzo</string>
+    <string name="update_available">Sasisho linapatikana</string>
+    <string name="up_to_date">Imesasishwa</string>
     <string name="change_city">Badilisha jiji</string>
     <string name="kick_off">Mechi inaanza %s</string>
     <string name="mode_input">Chanzo cha TV</string>

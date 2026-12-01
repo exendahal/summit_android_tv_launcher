@@ -111,6 +111,7 @@
     <string name="opt_mode">మోడ్</string>
     <string name="opt_colour">రంగు</string>
     <string name="opt_use_screensaver">స్క్రీన్‌సేవర్‌గా ఉపయోగించు</string>
+    <string name="opt_start_screensaver">స్క్రీన్‌సేవర్‌ను ఇప్పుడే ప్రారంభించు</string>
     <string name="screensaver_setup_title">ఒకసారి సెటప్ అవసరం</string>
     <string name="screensaver_setup_body">ఈ టీవీ యాప్‌లను సొంతంగా స్క్రీన్‌సేవర్ మార్చనివ్వదు. ఒకసారి కంప్యూటర్‌ను కనెక్ట్ చేసి ఇది రన్ చేయండి:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nతర్వాత దీన్ని మళ్లీ ఆన్ చేయండి.</string>
     <string name="wallpaper_custom">నా చిత్రం</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">టీవీ చూడండి టైల్</string>
     <string name="opt_continue">కొనసాగించండి వరుస</string>
     <string name="opt_fav_order">ఇష్టమైనవాటి క్రమం</string>
+    <string name="opt_card_opacity">కార్డ్‌ల అపారదర్శకత</string>
     <string name="opt_health">ఆరోగ్య సూచన</string>
     <string name="opt_live_type">టీవీ చూడండి దేనితో</string>
     <string name="opt_input">ఇన్‌పుట్ సోర్స్</string>
@@ -199,6 +201,8 @@
     <string name="allow">అనుమతించు</string>
     <string name="skip">దాటవేయి</string>
     <string name="run_setup">మొదటిసారి సెటప్ రన్ చేయి</string>
+    <string name="update_available">అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="up_to_date">తాజాగా ఉంది</string>
     <string name="change_city">నగరాన్ని మార్చు</string>
     <string name="kick_off">కిక్-ఆఫ్ %s</string>
     <string name="mode_input">టీవీ ఇన్‌పుట్</string>

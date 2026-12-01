@@ -111,6 +111,7 @@
     <string name="opt_mode">Mode</string>
     <string name="opt_colour">Kulay</string>
     <string name="opt_use_screensaver">Gamitin bilang screensaver</string>
+    <string name="opt_start_screensaver">Simulan ang screensaver ngayon</string>
     <string name="screensaver_setup_title">Kailangan ng isang beses na setup</string>
     <string name="screensaver_setup_body">Hindi pinapayagan ng TV na ito ang mga app na palitan mismo ang screensaver. Magkonekta ng computer nang isang beses at patakbuhin ang:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nPagkatapos, i-on ulit ito.</string>
     <string name="wallpaper_custom">Aking larawan</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Tile ng Manood ng TV</string>
     <string name="opt_continue">Row ng Ituloy</string>
     <string name="opt_fav_order">Ayos ng mga paborito</string>
+    <string name="opt_card_opacity">Opacity ng mga card</string>
     <string name="opt_health">Paalala sa kalusugan</string>
     <string name="opt_live_type">Ginagamit ng Manood ng TV</string>
     <string name="opt_input">Pinagmulan ng input</string>
@@ -199,6 +201,8 @@
     <string name="allow">Payagan</string>
     <string name="skip">Laktawan</string>
     <string name="run_setup">Patakbuhin ang unang setup</string>
+    <string name="update_available">May available na update</string>
+    <string name="up_to_date">Napapanahon</string>
     <string name="change_city">Palitan ang lungsod</string>
     <string name="kick_off">Simula %s</string>
     <string name="mode_input">TV input</string>

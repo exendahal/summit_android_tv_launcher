@@ -110,6 +110,7 @@
     <string name="opt_mode">မုဒ်</string>
     <string name="opt_colour">အရောင်</string>
     <string name="opt_use_screensaver">စခရင်ချွေတာစနစ်အဖြစ် သုံးရန်</string>
+    <string name="opt_start_screensaver">စခရင်ချွေတာစနစ် ယခုစတင်ရန်</string>
     <string name="screensaver_setup_title">တစ်ကြိမ်သာ စနစ်ထည့်ရန် လိုအပ်သည်</string>
     <string name="screensaver_setup_body">ဤ TV သည် အက်ပ်များကို စခရင်ချွေတာစနစ် ကိုယ်တိုင်ပြောင်းခွင့် မပြုပါ။ ကွန်ပျူတာကို တစ်ကြိမ်ချိတ်ဆက်ပြီး ဤအမိန့်ကို လုပ်ဆောင်ပါ-\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nထို့နောက် ဤရွေးချယ်မှုကို ပြန်ဖွင့်ပါ။</string>
     <string name="wallpaper_custom">ကျွန်ုပ်၏ပုံ</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">TV ကြည့်ရန် အကွက်</string>
     <string name="opt_continue">ဆက်ကြည့်ရန် အတန်း</string>
     <string name="opt_fav_order">အကြိုက်ဆုံးများ အစီအစဉ်</string>
+    <string name="opt_card_opacity">ကတ်များ၏ အလင်းပိတ်မှု</string>
     <string name="opt_health">ကျန်းမာရေး အကြံပြုချက်</string>
     <string name="opt_live_type">TV ကြည့်ရန် သုံးမည့်အရာ</string>
     <string name="opt_input">အဝင်ရင်းမြစ်</string>
@@ -198,6 +200,8 @@
     <string name="allow">ခွင့်ပြုရန်</string>
     <string name="skip">ကျော်ရန်</string>
     <string name="run_setup">ပထမအကြိမ် စနစ်ထည့်သွင်းခြင်း လုပ်ရန်</string>
+    <string name="update_available">အပ်ဒိတ် ရနိုင်သည်</string>
+    <string name="up_to_date">နောက်ဆုံးဗားရှင်း ဖြစ်သည်</string>
     <string name="change_city">မြို့ ပြောင်းရန်</string>
     <string name="kick_off">%s တွင် ပွဲစမည်</string>
     <string name="mode_input">TV အဝင်</string>

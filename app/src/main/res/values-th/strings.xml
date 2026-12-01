@@ -110,6 +110,7 @@
     <string name="opt_mode">โหมด</string>
     <string name="opt_colour">สี</string>
     <string name="opt_use_screensaver">ใช้เป็นภาพพักหน้าจอ</string>
+    <string name="opt_start_screensaver">เริ่มโปรแกรมรักษาหน้าจอเลย</string>
     <string name="screensaver_setup_title">ต้องตั้งค่าครั้งเดียว</string>
     <string name="screensaver_setup_body">ทีวีเครื่องนี้ไม่อนุญาตให้แอปเปลี่ยนภาพพักหน้าจอเอง เชื่อมต่อคอมพิวเตอร์หนึ่งครั้งแล้วเรียกใช้:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nจากนั้นเปิดตัวเลือกนี้อีกครั้ง</string>
     <string name="wallpaper_custom">รูปของฉัน</string>
@@ -140,6 +141,7 @@
     <string name="opt_watch_tile">ไทล์ดูทีวี</string>
     <string name="opt_continue">แถวดูต่อ</string>
     <string name="opt_fav_order">ลำดับรายการโปรด</string>
+    <string name="opt_card_opacity">ความทึบของการ์ด</string>
     <string name="opt_health">ข้อความสุขภาพ</string>
     <string name="opt_live_type">ดูทีวีผ่าน</string>
     <string name="opt_input">แหล่งอินพุต</string>
@@ -198,6 +200,8 @@
     <string name="allow">อนุญาต</string>
     <string name="skip">ข้าม</string>
     <string name="run_setup">เรียกใช้การตั้งค่าครั้งแรก</string>
+    <string name="update_available">มีอัปเดต</string>
+    <string name="up_to_date">เป็นเวอร์ชันล่าสุด</string>
     <string name="change_city">เปลี่ยนเมือง</string>
     <string name="kick_off">เริ่มแข่ง %s</string>
     <string name="mode_input">อินพุตทีวี</string>

@@ -111,6 +111,7 @@
     <string name="opt_mode">ප්‍රකාරය</string>
     <string name="opt_colour">වර්ණය</string>
     <string name="opt_use_screensaver">තිර සුරැකුම ලෙස භාවිත කරන්න</string>
+    <string name="opt_start_screensaver">දැන් තිර සුරැකුම අරඹන්න</string>
     <string name="screensaver_setup_title">එක් වරක් පිහිටුවීමක් අවශ්‍යයි</string>
     <string name="screensaver_setup_body">මෙම රූපවාහිනිය යෙදුම්වලට තනිවම තිර සුරැකුම වෙනස් කිරීමට ඉඩ නොදේ. එක් වරක් පරිගණකයක් සම්බන්ධ කර මෙය ධාවනය කරන්න:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nඉන්පසු මෙය නැවත සක්‍රිය කරන්න.</string>
     <string name="wallpaper_custom">මගේ පින්තූරය</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">රූපවාහිනිය නරඹන්න ටයිලය</string>
     <string name="opt_continue">දිගටම පේළිය</string>
     <string name="opt_fav_order">ප්‍රියතම අනුපිළිවෙළ</string>
+    <string name="opt_card_opacity">කාඩ්පත් පාරාන්ධතාව</string>
     <string name="opt_health">සෞඛ්‍ය ඉඟිය</string>
     <string name="opt_live_type">රූපවාහිනිය නරඹන්න භාවිත කරන්නේ</string>
     <string name="opt_input">ආදාන මූලාශ්‍රය</string>
@@ -199,6 +201,8 @@
     <string name="allow">ඉඩ දෙන්න</string>
     <string name="skip">මඟ හරින්න</string>
     <string name="run_setup">පළමු පිහිටුවීම ධාවනය කරන්න</string>
+    <string name="update_available">යාවත්කාලීනයක් ඇත</string>
+    <string name="up_to_date">යාවත්කාලීනයි</string>
     <string name="change_city">නගරය වෙනස් කරන්න</string>
     <string name="kick_off">ආරම්භය %s</string>
     <string name="mode_input">රූපවාහිනී ආදානය</string>

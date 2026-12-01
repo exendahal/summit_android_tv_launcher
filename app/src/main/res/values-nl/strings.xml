@@ -111,6 +111,7 @@
     <string name="opt_mode">Modus</string>
     <string name="opt_colour">Kleur</string>
     <string name="opt_use_screensaver">Gebruiken als screensaver</string>
+    <string name="opt_start_screensaver">Schermbeveiliging nu starten</string>
     <string name="screensaver_setup_title">Eenmalige instelling nodig</string>
     <string name="screensaver_setup_body">Op deze tv kunnen apps de screensaver niet zelf wijzigen. Sluit eenmalig een computer aan en voer uit:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nZet dit daarna opnieuw aan.</string>
     <string name="wallpaper_custom">Mijn afbeelding</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Tegel Tv kijken</string>
     <string name="opt_continue">Rij Verder kijken</string>
     <string name="opt_fav_order">Volgorde favorieten</string>
+    <string name="opt_card_opacity">Dekking van kaarten</string>
     <string name="opt_health">Gezondheidstip</string>
     <string name="opt_live_type">Tv kijken gebruikt</string>
     <string name="opt_input">Ingangsbron</string>
@@ -199,6 +201,8 @@
     <string name="allow">Toestaan</string>
     <string name="skip">Overslaan</string>
     <string name="run_setup">Eerste installatie uitvoeren</string>
+    <string name="update_available">Update beschikbaar</string>
+    <string name="up_to_date">Up-to-date</string>
     <string name="change_city">Stad wijzigen</string>
     <string name="kick_off">Aftrap %s</string>
     <string name="mode_input">Tv-ingang</string>

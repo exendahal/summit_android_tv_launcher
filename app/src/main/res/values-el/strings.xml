@@ -111,6 +111,7 @@
     <string name="opt_mode">Λειτουργία</string>
     <string name="opt_colour">Χρώμα</string>
     <string name="opt_use_screensaver">Χρήση ως προφύλαξη οθόνης</string>
+    <string name="opt_start_screensaver">Έναρξη προφύλαξης οθόνης τώρα</string>
     <string name="screensaver_setup_title">Απαιτείται εφάπαξ ρύθμιση</string>
     <string name="screensaver_setup_body">Αυτή η τηλεόραση δεν επιτρέπει σε εφαρμογές να αλλάζουν μόνες τους την προφύλαξη οθόνης. Συνδέστε μία φορά έναν υπολογιστή και εκτελέστε:\n\nadb shell pm grant np.exendahal.summitlauncher android.permission.WRITE_SECURE_SETTINGS\n\nΣτη συνέχεια ενεργοποιήστε ξανά αυτή τη ρύθμιση.</string>
     <string name="wallpaper_custom">Η εικόνα μου</string>
@@ -141,6 +142,7 @@
     <string name="opt_watch_tile">Πλακίδιο Τηλεόρασης</string>
     <string name="opt_continue">Σειρά Συνέχειας</string>
     <string name="opt_fav_order">Σειρά αγαπημένων</string>
+    <string name="opt_card_opacity">Αδιαφάνεια καρτών</string>
     <string name="opt_health">Συμβουλή υγείας</string>
     <string name="opt_live_type">Η Τηλεόραση χρησιμοποιεί</string>
     <string name="opt_input">Πηγή εισόδου</string>
@@ -199,6 +201,8 @@
     <string name="allow">Αποδοχή</string>
     <string name="skip">Παράλειψη</string>
     <string name="run_setup">Εκτέλεση αρχικής ρύθμισης</string>
+    <string name="update_available">Υπάρχει ενημέρωση</string>
+    <string name="up_to_date">Ενημερωμένο</string>
     <string name="change_city">Αλλαγή πόλης</string>
     <string name="kick_off">Έναρξη %s</string>
     <string name="mode_input">Είσοδος TV</string>
