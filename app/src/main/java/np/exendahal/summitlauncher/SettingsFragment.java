@@ -476,7 +476,11 @@ public class SettingsFragment extends Screen {
         Context c = requireContext();
         if (openCategory == CAT_WEATHER) { // where the weather is for: search or current location
             list.addView(row(getString(R.string.opt_location), Weather.placeName(c), 0, PrefRow.Mark.CHEVRON, Prefs.LOCATION,
-                    () -> Dialogs.cityPicker(requireActivity(), () -> { focusTag = Prefs.LOCATION; render(0); })));
+                    () -> Dialogs.cityPicker(requireActivity(), () -> {
+                        if (!isAdded()) return; // the picker can outlive this screen (6 PM theme recreate)
+                        focusTag = Prefs.LOCATION;
+                        render(0);
+                    })));
         }
         for (Opt o : optionsFor(openCategory)) {
             if (PICTURE.equals(o.key)) continue;

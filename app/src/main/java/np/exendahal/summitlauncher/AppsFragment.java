@@ -45,6 +45,7 @@ public class AppsFragment extends Screen implements TileAdapter.Listener {
     }
 
     private void bind() {
+        if (!isAdded()) return; // called back from the app menu, which can outlive this screen
         List<TileAdapter.Tile> tiles = new ArrayList<>();
         for (AppsRepo.App a : AppsRepo.all(requireContext())) {
             tiles.add(new TileAdapter.Tile(TileAdapter.TILE, a, a.label, null, 0, a.pkg));

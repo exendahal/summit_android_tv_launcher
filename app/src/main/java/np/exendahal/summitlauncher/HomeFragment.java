@@ -109,6 +109,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     // ---- Rows ----
 
     private void bindRows() {
+        if (!isAdded()) return; // a dialog or package broadcast can call back after the 6 PM theme recreate
         Context c = requireContext();
         Prefs p = prefs();
         List<TileAdapter.Tile> cont = new ArrayList<>();
@@ -173,6 +174,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     // ---- Move mode (PRD 6.5): left/right reorder, OK drops, Back cancels ----
 
     private void startMove(int position) {
+        if (!isAdded()) return; // chosen in the app menu, which can outlive this screen
         moveBackup = currentFavouriteOrder();
         favAdapter.setMoving(position);
         favRow.focusPosition(position);
@@ -253,6 +255,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     // ---- Weather and scores ----
 
     private void loadWeather() {
+        if (!isAdded()) return; // called back from the weather dialog, which can outlive this screen
         Context app = requireContext().getApplicationContext();
         Weather.IO.execute(() -> {
             Weather w = Weather.load(app);
