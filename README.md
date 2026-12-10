@@ -13,7 +13,8 @@ the APK from [Releases](../../releases).
 
 ### Home
 - **Watch TV** first: one press of OK opens your TV input (HDMI, AV, antenna) or live-TV app.
-- **Continue**: the apps you used last, with how long ago (needs usage access, which Summit asks for at the end of setup).
+- **Continue**: the apps you used last, with how long ago (needs usage access, which Summit asks for at the end of setup; see
+  [Show recent apps](#show-recent-apps-usage-access)).
 - **Favourites**: your pinned apps; hold OK to pin, unpin or move them.
 - Large clock with the date (and an optional regional calendar date) and a daily health tip.
 - Header with Home, Apps and Settings, a weather chip that opens a full forecast, voice search and the TV's own settings.
@@ -79,14 +80,60 @@ protect the screen from burn-in and dims at night. See [Set Summit as the screen
 Notes by version and device:
 - **Picture wallpapers** ask for photo access: *Files and media* on Android 8–12, *Photos* on Android 13 and newer.
 - **Google TV** devices give their stock launcher priority over other home screens, and some builds do not allow
-  another home screen at all; Summit then still runs from the app list.
+  another home screen at all; Summit then still runs from the app list. See
+  [Set Summit as the home screen](#set-summit-as-the-home-screen).
 - **Screensaver settings** are missing on some TVs (Mi TV shows a photo-album picker instead), so Summit can set
   itself as the screensaver after a one-time grant.
 - **Usage access** (for the Continue row) has no settings page on some TVs, including the Mi TV. Grant it once over
-  ADB instead:
-  ```sh
-  adb shell appops set np.exendahal.summitlauncher GET_USAGE_STATS allow
-  ```
+  ADB instead; see [Show recent apps](#show-recent-apps-usage-access).
+
+## Set Summit as the home screen
+
+**Option A: from Summit.** Until Summit is the home screen, Home shows a banner, *Set Summit as your home screen*.
+Press OK on it, then **Open settings**. Depending on the TV this shows Android's *Use Summit as home* prompt (Android
+10 and newer), the home-app chooser, or the TV's settings.
+
+**Option B: from the TV's settings.** Open **Settings › Apps › Default apps › Home app** (on some TVs
+**Settings › Device Preferences › Home screen**) and choose **Summit**. Or press the Home button just after installing
+Summit: if the TV asks which app to use, pick **Summit** and then **Always**.
+
+**Option C: over ADB**, for TVs without either menu:
+```sh
+adb connect <tv-ip-address>
+adb shell cmd package set-home-activity np.exendahal.summitlauncher/.HomeActivity
+```
+
+Press Home to check. If the stock launcher still opens, the TV gives it priority over other home screens (common on
+Android TV and Google TV). Find its package name, then turn it off for the current user:
+```sh
+adb shell cmd package resolve-activity -a android.intent.action.MAIN -c android.intent.category.HOME
+adb shell pm disable-user --user 0 com.google.android.tvlauncher   # use the package name printed above
+```
+To undo, run `adb shell pm enable com.google.android.tvlauncher` (or the name you disabled), or choose the stock launcher
+again in the TV's settings. Some Google TV builds do not allow this at all; Summit still runs from the app list.
+
+## Show recent apps (usage access)
+
+The **Continue** row on Home lists the apps you used last. Android only shares that list with apps given the
+special **Usage access** permission, so the row is empty until you allow it. Summit asks once at the end of setup, and
+until it is allowed, Continue shows a **Show recent apps** tile.
+
+**Option A: from Summit.** Press OK on **Show recent apps**, or **Allow** when setup asks. This opens the TV's usage
+access page: choose **Summit** and turn on **Permit usage access**.
+
+**Option B: from the TV's settings.** Open **Settings › Apps › Special app access › Usage access**, choose **Summit** and
+turn it on.
+
+**Option C: over ADB**, for TVs without a usage access page (including the Mi TV, where Summit shows the path above
+instead):
+```sh
+adb connect <tv-ip-address>
+adb shell appops set np.exendahal.summitlauncher GET_USAGE_STATS allow
+```
+
+Go back to Home and the row fills in. To turn it off again, switch it off on the same page, or run the ADB command
+with `default` in place of `allow`. **Settings › Home screen › Continue row** hides the row without changing the
+permission.
 
 ## Set Summit as the screensaver
 
