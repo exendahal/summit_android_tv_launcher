@@ -17,6 +17,9 @@ the APK from [Releases](../../releases).
   [Show recent apps](#show-recent-apps-usage-access)).
 - **Favourites**: your pinned apps; hold OK to pin, unpin or move them.
 - Large clock with the date (and an optional regional calendar date) and a daily health tip.
+- **Now playing**: an equalizer on the Continue card of the app playing music in the background (Spotify, YouTube
+  Music...), plus its artwork, title and artist beside the clock where the TV allows notification access (see
+  [Show what's playing](#show-whats-playing-notification-access)).
 - Header with Home, Apps and Settings, a weather chip that opens a full forecast, voice search and the TV's own settings.
 
 ### Apps
@@ -62,7 +65,8 @@ Settings; **Settings › Run first-time setup** opens it again.
 ![Setup](screenshots/setup.png)
 
 ### Ambient screensaver
-A quiet clock with the dates, weather and health tip over a faded wallpaper. It shifts every minute to
+A quiet clock with the dates, weather, health tip and what's playing over a faded wallpaper. The remote's play/pause
+key pauses the music without closing it. It shifts every minute to
 protect the screen from burn-in and dims at night. See [Set Summit as the screensaver](#set-summit-as-the-screensaver).
 
 ![Screensaver](screenshots/screensaver.png)
@@ -134,6 +138,26 @@ adb shell appops set np.exendahal.summitlauncher GET_USAGE_STATS allow
 Go back to Home and the row fills in. To turn it off again, switch it off on the same page, or run the ADB command
 with `default` in place of `allow`. **Settings › Home screen › Continue row** hides the row without changing the
 permission.
+
+## Show what's playing (notification access)
+
+Home and the screensaver show what another app is playing, such as Spotify or YouTube Music. Android only shares
+that with apps given **notification access**. Summit uses it for nothing else and reads no notifications.
+
+**Option A: from the TV's settings.** Open **Settings › Apps › Special app access › Notification access** and turn on
+**Summit**.
+
+**Option B: over ADB**, for TVs without that page:
+```sh
+adb connect <tv-ip-address>
+adb shell cmd notification allow_listener np.exendahal.summitlauncher/np.exendahal.summitlauncher.MediaListener
+```
+
+To turn it off, switch it off on the same page or run the command with `disallow_listener`.
+
+Without it, Summit still marks the playing app's Continue card, guessing the app from usage access. That is all
+low-RAM TVs such as the Mi TV can show: Android never grants notification access on them, from Settings or ADB. YouTube's TV app usually
+stops when you press Home, even with Premium, so there is nothing to show; YouTube Music and Spotify keep playing.
 
 ## Set Summit as the screensaver
 

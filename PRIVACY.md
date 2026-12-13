@@ -15,6 +15,8 @@ The following stays on your TV and is never sent to the developer or any third p
 
 - **App usage**, read through Android's usage access (only if you grant it), to show the apps you used last in the
   Continue row.
+- **What's playing** in other apps (title, artist, artwork), read from their media sessions through notification
+  access (only if you grant it), to show it on Home and the screensaver. Summit does not read your notifications.
 - **Pictures** you choose as a wallpaper. The chosen picture is copied into the app's private storage.
 - **Settings**, favourite apps and cached weather.
 
@@ -39,6 +41,7 @@ only for weather. You can stop this at any time by choosing a city in **Settings
 |---|---|
 | Internet, network state | Weather, wallpapers and the version check |
 | Usage access (optional) | The Continue row on Home |
+| Notification access (optional) | Show what's playing on Home and the screensaver; notifications are not read |
 | Read photos (GitHub version only) | List your pictures to choose a wallpaper |
 | Read TV listings | Find your TV inputs and live-TV channels for Watch TV |
 | Run at start-up | Open Watch TV when the TV starts, if you turn that on |
