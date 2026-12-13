@@ -217,4 +217,10 @@
     <string name="no_results">Nu s-au găsit orașe</string>
     <string name="search_failed">Căutarea nu este posibilă acum. Verifică conexiunea la internet.</string>
     <string name="resume_now">Reia · chiar acum</string>
+    <string name="backup_settings">Fă backup setărilor</string>
+    <string name="backup_saved">Salvat în %1$s</string>
+    <string name="backup_failed">Backupul nu a putut fi salvat</string>
+    <string name="restore_backup">Restabilește backupul</string>
+    <string name="restore_none">Niciun backup găsit în %1$s</string>
+    <string name="storage_denied">Permite accesul la stocare din Setări › Aplicații › Summit › Permisiuni.</string>
 </resources>

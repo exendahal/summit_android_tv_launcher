@@ -215,4 +215,10 @@
     <string name="no_results">도시를 찾을 수 없음</string>
     <string name="search_failed">지금은 검색할 수 없습니다. 인터넷 연결을 확인하세요.</string>
     <string name="resume_now">이어 보기 · 방금</string>
+    <string name="backup_settings">설정 백업</string>
+    <string name="backup_saved">%1$s에 저장됨</string>
+    <string name="backup_failed">백업을 저장할 수 없습니다</string>
+    <string name="restore_backup">백업 복원</string>
+    <string name="restore_none">%1$s에서 백업을 찾을 수 없습니다</string>
+    <string name="storage_denied">설정 › 앱 › Summit › 권한에서 저장공간 액세스를 허용하세요.</string>
 </resources>

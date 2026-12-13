@@ -217,4 +217,10 @@
     <string name="no_results">לא נמצאו ערים</string>
     <string name="search_failed">אי אפשר לחפש כרגע. בדקו את החיבור לאינטרנט.</string>
     <string name="resume_now">המשך · ממש עכשיו</string>
+    <string name="backup_settings">גיבוי ההגדרות</string>
+    <string name="backup_saved">נשמר ב-%1$s</string>
+    <string name="backup_failed">לא ניתן היה לשמור את הגיבוי</string>
+    <string name="restore_backup">שחזור גיבוי</string>
+    <string name="restore_none">לא נמצא גיבוי ב-%1$s</string>
+    <string name="storage_denied">אשרו גישה לאחסון בהגדרות › אפליקציות › Summit › הרשאות.</string>
 </resources>

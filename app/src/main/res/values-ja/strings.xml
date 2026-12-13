@@ -215,4 +215,10 @@
     <string name="no_results">都市が見つかりません</string>
     <string name="search_failed">現在検索できません。インターネット接続を確認してください。</string>
     <string name="resume_now">再開 · たった今</string>
+    <string name="backup_settings">設定をバックアップ</string>
+    <string name="backup_saved">%1$s に保存しました</string>
+    <string name="backup_failed">バックアップを保存できませんでした</string>
+    <string name="restore_backup">バックアップから復元</string>
+    <string name="restore_none">%1$s にバックアップが見つかりません</string>
+    <string name="storage_denied">設定 › アプリ › Summit › 権限 でストレージへのアクセスを許可してください。</string>
 </resources>

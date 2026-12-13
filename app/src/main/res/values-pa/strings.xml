@@ -216,4 +216,10 @@
     <string name="no_results">ਕੋਈ ਸ਼ਹਿਰ ਨਹੀਂ ਮਿਲਿਆ</string>
     <string name="search_failed">ਹੁਣ ਖੋਜ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ।</string>
     <string name="resume_now">ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ · ਹੁਣੇ</string>
+    <string name="backup_settings">ਸੈਟਿੰਗਾਂ ਦਾ ਬੈਕਅੱਪ ਲਓ</string>
+    <string name="backup_saved">%1$s ਵਿੱਚ ਰੱਖਿਅਤ ਕੀਤਾ</string>
+    <string name="backup_failed">ਬੈਕਅੱਪ ਰੱਖਿਅਤ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="restore_backup">ਬੈਕਅੱਪ ਮੁੜ-ਬਹਾਲ ਕਰੋ</string>
+    <string name="restore_none">%1$s ਵਿੱਚ ਕੋਈ ਬੈਕਅੱਪ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="storage_denied">ਸੈਟਿੰਗਾਂ › ਐਪਾਂ › Summit › ਇਜਾਜ਼ਤਾਂ ਵਿੱਚ ਸਟੋਰੇਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
 </resources>

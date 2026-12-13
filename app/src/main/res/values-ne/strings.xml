@@ -207,4 +207,10 @@
     <string name="no_results">कुनै सहर भेटिएन</string>
     <string name="search_failed">अहिले खोज्न सकिएन। इन्टरनेट जडान जाँच्नुहोस्।</string>
     <string name="resume_now">जारी · भर्खरै</string>
+    <string name="backup_settings">सेटिङको ब्याकअप लिनुहोस्</string>
+    <string name="backup_saved">%1$s मा सुरक्षित गरियो</string>
+    <string name="backup_failed">ब्याकअप सुरक्षित गर्न सकिएन</string>
+    <string name="restore_backup">ब्याकअपबाट फर्काउनुहोस्</string>
+    <string name="restore_none">%1$s मा कुनै ब्याकअप भेटिएन</string>
+    <string name="storage_denied">सेटिङ › एप › Summit › अनुमतिमा गई भण्डारण पहुँच दिनुहोस्।</string>
 </resources>

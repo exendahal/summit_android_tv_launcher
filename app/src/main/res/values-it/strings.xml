@@ -217,4 +217,10 @@
     <string name="no_results">Nessuna città trovata</string>
     <string name="search_failed">Impossibile cercare ora. Controlla la connessione a Internet.</string>
     <string name="resume_now">Riprendi · proprio ora</string>
+    <string name="backup_settings">Backup delle impostazioni</string>
+    <string name="backup_saved">Salvato in %1$s</string>
+    <string name="backup_failed">Impossibile salvare il backup</string>
+    <string name="restore_backup">Ripristina backup</string>
+    <string name="restore_none">Nessun backup trovato in %1$s</string>
+    <string name="storage_denied">Consenti l\'accesso allo spazio di archiviazione in Impostazioni › App › Summit › Autorizzazioni.</string>
 </resources>

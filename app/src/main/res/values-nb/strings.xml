@@ -216,4 +216,10 @@
     <string name="no_results">Fant ingen byer</string>
     <string name="search_failed">Kan ikke søke akkurat nå. Sjekk internettilkoblingen.</string>
     <string name="resume_now">Fortsett · nå nettopp</string>
+    <string name="backup_settings">Sikkerhetskopier innstillinger</string>
+    <string name="backup_saved">Lagret i %1$s</string>
+    <string name="backup_failed">Kunne ikke lagre sikkerhetskopien</string>
+    <string name="restore_backup">Gjenopprett sikkerhetskopi</string>
+    <string name="restore_none">Fant ingen sikkerhetskopi i %1$s</string>
+    <string name="storage_denied">Gi tilgang til lagring i Innstillinger › Apper › Summit › Tillatelser.</string>
 </resources>

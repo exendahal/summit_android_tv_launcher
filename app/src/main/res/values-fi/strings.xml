@@ -216,4 +216,10 @@
     <string name="no_results">Kaupunkeja ei löytynyt</string>
     <string name="search_failed">Haku ei onnistu juuri nyt. Tarkista internetyhteys.</string>
     <string name="resume_now">Jatka · juuri nyt</string>
+    <string name="backup_settings">Varmuuskopioi asetukset</string>
+    <string name="backup_saved">Tallennettu kohteeseen %1$s</string>
+    <string name="backup_failed">Varmuuskopiota ei voitu tallentaa</string>
+    <string name="restore_backup">Palauta varmuuskopio</string>
+    <string name="restore_none">Kohteesta %1$s ei löytynyt varmuuskopiota</string>
+    <string name="storage_denied">Salli tallennustilan käyttö kohdassa Asetukset › Sovellukset › Summit › Käyttöoikeudet.</string>
 </resources>

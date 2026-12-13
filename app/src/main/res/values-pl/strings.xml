@@ -218,4 +218,10 @@
     <string name="no_results">Nie znaleziono miast</string>
     <string name="search_failed">Nie można teraz wyszukiwać. Sprawdź połączenie z internetem.</string>
     <string name="resume_now">Wznów · przed chwilą</string>
+    <string name="backup_settings">Utwórz kopię zapasową ustawień</string>
+    <string name="backup_saved">Zapisano w %1$s</string>
+    <string name="backup_failed">Nie udało się zapisać kopii zapasowej</string>
+    <string name="restore_backup">Przywróć kopię zapasową</string>
+    <string name="restore_none">Nie znaleziono kopii zapasowej w %1$s</string>
+    <string name="storage_denied">Zezwól na dostęp do pamięci w Ustawienia › Aplikacje › Summit › Uprawnienia.</string>
 </resources>

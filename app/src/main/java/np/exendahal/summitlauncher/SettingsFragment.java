@@ -98,6 +98,13 @@ public class SettingsFragment extends Screen {
                 if (uri != null && isAdded()) pickPicture(uri);
             });
 
+    private final ActivityResultLauncher<String> askBackupWrite = registerForActivityResult(
+            new ActivityResultContracts.RequestPermission(), granted -> {
+                if (!isAdded()) return;
+                if (granted) saveBackup();
+                else Toast.makeText(requireContext(), R.string.storage_denied, Toast.LENGTH_LONG).show();
+            });
+
     private View root;
     private LinearLayout list;
     private View listPane;
@@ -469,7 +476,23 @@ public class SettingsFragment extends Screen {
         });
         ((LinearLayout.LayoutParams) setup.getLayoutParams()).topMargin = Ui.px(requireContext(), R.dimen.tile_gap) * 2;
         list.addView(setup);
+        if (Backup.supported()) {
+            list.addView(row(getString(R.string.backup_settings), Backup.where(), R.drawable.ic_save, PrefRow.Mark.NONE, "backup", () -> {
+                if (Backup.allowed(requireContext(), true)) saveBackup();
+                else askBackupWrite.launch(Backup.permission(true));
+            }));
+        }
         list.addView(updateRow()); // last row
+    }
+
+    private void saveBackup() {
+        Context c = requireContext();
+        try {
+            Backup.save(c);
+            Toast.makeText(c, getString(R.string.backup_saved, Backup.where()), Toast.LENGTH_LONG).show();
+        } catch (Exception e) {
+            Toast.makeText(c, R.string.backup_failed, Toast.LENGTH_LONG).show();
+        }
     }
 
     private void renderOptions() {

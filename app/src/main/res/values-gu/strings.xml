@@ -216,4 +216,10 @@
     <string name="no_results">કોઈ શહેર મળ્યું નથી</string>
     <string name="search_failed">હમણાં શોધી શકાતું નથી. ઇન્ટરનેટ કનેક્શન તપાસો.</string>
     <string name="resume_now">ફરી શરૂ કરો · હમણાં જ</string>
+    <string name="backup_settings">સેટિંગ્સનો બૅકઅપ લો</string>
+    <string name="backup_saved">%1$s માં સાચવ્યું</string>
+    <string name="backup_failed">બૅકઅપ સાચવી શકાયું નહીં</string>
+    <string name="restore_backup">બૅકઅપ પુનઃસ્થાપિત કરો</string>
+    <string name="restore_none">%1$s માં કોઈ બૅકઅપ મળ્યું નથી</string>
+    <string name="storage_denied">સેટિંગ્સ › ઍપ્સ › Summit › પરવાનગીઓમાં સ્ટોરેજની મંજૂરી આપો.</string>
 </resources>

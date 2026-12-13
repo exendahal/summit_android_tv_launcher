@@ -216,4 +216,10 @@
     <string name="no_results">কোনো শহর পাওয়া যায়নি</string>
     <string name="search_failed">এখন খোঁজা যাচ্ছে না। ইন্টারনেট সংযোগ দেখুন।</string>
     <string name="resume_now">আবার শুরু · এইমাত্র</string>
+    <string name="backup_settings">সেটিংস ব্যাকআপ করুন</string>
+    <string name="backup_saved">%1$s-এ সংরক্ষিত হয়েছে</string>
+    <string name="backup_failed">ব্যাকআপ সংরক্ষণ করা যায়নি</string>
+    <string name="restore_backup">ব্যাকআপ পুনরুদ্ধার করুন</string>
+    <string name="restore_none">%1$s-এ কোনো ব্যাকআপ পাওয়া যায়নি</string>
+    <string name="storage_denied">সেটিংস › অ্যাপ › Summit › অনুমতি-তে স্টোরেজের অনুমতি দিন।</string>
 </resources>

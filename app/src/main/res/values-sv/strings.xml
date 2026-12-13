@@ -216,4 +216,10 @@
     <string name="no_results">Inga städer hittades</string>
     <string name="search_failed">Det går inte att söka just nu. Kontrollera internetanslutningen.</string>
     <string name="resume_now">Fortsätt · nyss</string>
+    <string name="backup_settings">Säkerhetskopiera inställningar</string>
+    <string name="backup_saved">Sparad i %1$s</string>
+    <string name="backup_failed">Det gick inte att spara säkerhetskopian</string>
+    <string name="restore_backup">Återställ säkerhetskopia</string>
+    <string name="restore_none">Ingen säkerhetskopia hittades i %1$s</string>
+    <string name="storage_denied">Tillåt åtkomst till lagring i Inställningar › Appar › Summit › Behörigheter.</string>
 </resources>

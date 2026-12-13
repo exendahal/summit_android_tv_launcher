@@ -216,4 +216,10 @@
     <string name="no_results">Walang nakitang lungsod</string>
     <string name="search_failed">Hindi makapaghanap ngayon. Tingnan ang koneksyon sa internet.</string>
     <string name="resume_now">Ituloy · ngayon lang</string>
+    <string name="backup_settings">I-back up ang mga setting</string>
+    <string name="backup_saved">Na-save sa %1$s</string>
+    <string name="backup_failed">Hindi ma-save ang backup</string>
+    <string name="restore_backup">I-restore ang backup</string>
+    <string name="restore_none">Walang nakitang backup sa %1$s</string>
+    <string name="storage_denied">Payagan ang access sa Storage sa Mga Setting › Mga App › Summit › Mga Pahintulot.</string>
 </resources>

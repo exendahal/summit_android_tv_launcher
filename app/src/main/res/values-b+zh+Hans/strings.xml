@@ -215,4 +215,10 @@
     <string name="no_results">未找到城市</string>
     <string name="search_failed">暂时无法搜索。请检查网络连接。</string>
     <string name="resume_now">继续 · 刚刚</string>
+    <string name="backup_settings">备份设置</string>
+    <string name="backup_saved">已保存到 %1$s</string>
+    <string name="backup_failed">无法保存备份</string>
+    <string name="restore_backup">恢复备份</string>
+    <string name="restore_none">在 %1$s 中未找到备份</string>
+    <string name="storage_denied">请在 设置 › 应用 › Summit › 权限 中允许访问存储空间。</string>
 </resources>

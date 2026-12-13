@@ -216,4 +216,10 @@
     <string name="no_results">شهری پیدا نشد</string>
     <string name="search_failed">اکنون جستجو ممکن نیست. اتصال اینترنت را بررسی کنید.</string>
     <string name="resume_now">ادامه · همین حالا</string>
+    <string name="backup_settings">پشتیبان‌گیری از تنظیمات</string>
+    <string name="backup_saved">در %1$s ذخیره شد</string>
+    <string name="backup_failed">ذخیرهٔ پشتیبان ممکن نشد</string>
+    <string name="restore_backup">بازیابی پشتیبان</string>
+    <string name="restore_none">هیچ پشتیبانی در %1$s پیدا نشد</string>
+    <string name="storage_denied">دسترسی به فضای ذخیره‌سازی را در تنظیمات › برنامه‌ها › Summit › مجوزها مجاز کنید.</string>
 </resources>

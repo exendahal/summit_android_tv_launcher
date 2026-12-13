@@ -216,4 +216,10 @@
     <string name="no_results">නගර හමු නොවීය</string>
     <string name="search_failed">දැන් සෙවිය නොහැක. අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කරන්න.</string>
     <string name="resume_now">නැවත අරඹන්න · දැන්</string>
+    <string name="backup_settings">සැකසීම් උපස්ථ කරන්න</string>
+    <string name="backup_saved">%1$s වෙත සුරකින ලදී</string>
+    <string name="backup_failed">උපස්ථය සුරැකිය නොහැකි විය</string>
+    <string name="restore_backup">උපස්ථය ප්‍රතිසාධනය කරන්න</string>
+    <string name="restore_none">%1$s තුළ උපස්ථයක් හමු නොවීය</string>
+    <string name="storage_denied">සැකසීම් › යෙදුම් › Summit › අවසර තුළ ගබඩා ප්‍රවේශයට ඉඩ දෙන්න.</string>
 </resources>

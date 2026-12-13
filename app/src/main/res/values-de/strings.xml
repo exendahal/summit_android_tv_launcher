@@ -216,4 +216,10 @@
     <string name="no_results">Keine Städte gefunden</string>
     <string name="search_failed">Suche gerade nicht möglich. Prüfe die Internetverbindung.</string>
     <string name="resume_now">Fortsetzen · gerade eben</string>
+    <string name="backup_settings">Einstellungen sichern</string>
+    <string name="backup_saved">Gespeichert in %1$s</string>
+    <string name="backup_failed">Sicherung konnte nicht gespeichert werden</string>
+    <string name="restore_backup">Sicherung wiederherstellen</string>
+    <string name="restore_none">Keine Sicherung in %1$s gefunden</string>
+    <string name="storage_denied">Erlaube den Speicherzugriff unter Einstellungen › Apps › Summit › Berechtigungen.</string>
 </resources>

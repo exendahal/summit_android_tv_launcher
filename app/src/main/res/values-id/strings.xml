@@ -215,4 +215,10 @@
     <string name="no_results">Kota tidak ditemukan</string>
     <string name="search_failed">Tidak dapat mencari sekarang. Periksa koneksi internet.</string>
     <string name="resume_now">Lanjutkan · baru saja</string>
+    <string name="backup_settings">Cadangkan setelan</string>
+    <string name="backup_saved">Disimpan ke %1$s</string>
+    <string name="backup_failed">Tidak dapat menyimpan cadangan</string>
+    <string name="restore_backup">Pulihkan cadangan</string>
+    <string name="restore_none">Tidak ada cadangan di %1$s</string>
+    <string name="storage_denied">Izinkan akses Penyimpanan di Setelan › Aplikasi › Summit › Izin.</string>
 </resources>

@@ -216,4 +216,10 @@
     <string name="no_results">Nem található város</string>
     <string name="search_failed">A keresés most nem lehetséges. Ellenőrizze az internetkapcsolatot.</string>
     <string name="resume_now">Folytatás · épp most</string>
+    <string name="backup_settings">Beállítások biztonsági mentése</string>
+    <string name="backup_saved">Mentve ide: %1$s</string>
+    <string name="backup_failed">Nem sikerült menteni a biztonsági mentést</string>
+    <string name="restore_backup">Biztonsági mentés visszaállítása</string>
+    <string name="restore_none">Nem található biztonsági mentés itt: %1$s</string>
+    <string name="storage_denied">Engedélyezze a tárhelyhez való hozzáférést: Beállítások › Alkalmazások › Summit › Engedélyek.</string>
 </resources>

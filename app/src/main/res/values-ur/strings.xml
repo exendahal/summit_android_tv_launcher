@@ -216,4 +216,10 @@
     <string name="no_results">کوئی شہر نہیں ملا</string>
     <string name="search_failed">ابھی تلاش نہیں ہو سکتی۔ انٹرنیٹ کنکشن چیک کریں۔</string>
     <string name="resume_now">دوبارہ شروع کریں · ابھی</string>
+    <string name="backup_settings">ترتیبات کا بیک اپ لیں</string>
+    <string name="backup_saved">%1$s میں محفوظ ہو گیا</string>
+    <string name="backup_failed">بیک اپ محفوظ نہیں ہو سکا</string>
+    <string name="restore_backup">بیک اپ بحال کریں</string>
+    <string name="restore_none">%1$s میں کوئی بیک اپ نہیں ملا</string>
+    <string name="storage_denied">ترتیبات › ایپس › Summit › اجازتیں میں اسٹوریج کی اجازت دیں۔</string>
 </resources>

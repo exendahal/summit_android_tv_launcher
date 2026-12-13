@@ -220,4 +220,10 @@
     <string name="opt_card_opacity">عتامة البطاقات</string>
     <string name="update_available">يتوفر تحديث</string>
     <string name="up_to_date">محدَّث</string>
+    <string name="backup_settings">نسخ الإعدادات احتياطيًا</string>
+    <string name="backup_saved">تم الحفظ في %1$s</string>
+    <string name="backup_failed">تعذّر حفظ النسخة الاحتياطية</string>
+    <string name="restore_backup">استعادة النسخة الاحتياطية</string>
+    <string name="restore_none">لم يتم العثور على نسخة احتياطية في %1$s</string>
+    <string name="storage_denied">اسمح بالوصول إلى مساحة التخزين من الإعدادات › التطبيقات › Summit › الأذونات.</string>
 </resources>

@@ -218,4 +218,10 @@
     <string name="no_results">Города не найдены</string>
     <string name="search_failed">Сейчас поиск недоступен. Проверьте подключение к интернету.</string>
     <string name="resume_now">Продолжить · только что</string>
+    <string name="backup_settings">Резервная копия настроек</string>
+    <string name="backup_saved">Сохранено в %1$s</string>
+    <string name="backup_failed">Не удалось сохранить резервную копию</string>
+    <string name="restore_backup">Восстановить из копии</string>
+    <string name="restore_none">В %1$s нет резервной копии</string>
+    <string name="storage_denied">Разрешите доступ к хранилищу в разделе Настройки › Приложения › Summit › Разрешения.</string>
 </resources>

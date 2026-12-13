@@ -217,4 +217,10 @@
     <string name="no_results">Aucune ville trouvée</string>
     <string name="search_failed">Recherche impossible pour le moment. Vérifiez la connexion Internet.</string>
     <string name="resume_now">Reprendre · à l\'instant</string>
+    <string name="backup_settings">Sauvegarder les paramètres</string>
+    <string name="backup_saved">Enregistré dans %1$s</string>
+    <string name="backup_failed">Impossible d\'enregistrer la sauvegarde</string>
+    <string name="restore_backup">Restaurer la sauvegarde</string>
+    <string name="restore_none">Aucune sauvegarde trouvée dans %1$s</string>
+    <string name="storage_denied">Autorisez l\'accès au stockage dans Paramètres › Applis › Summit › Autorisations.</string>
 </resources>

@@ -33,6 +33,22 @@ public class CoreLogicTest {
     }
 
     @Test
+    public void backupKeepsChoicesAndDropsCachesAndInstallState() throws Exception {
+        java.util.Map<String, Object> all = new java.util.HashMap<>();
+        all.put(Prefs.LANGUAGE, "ne");
+        all.put(Prefs.FAVOURITES, "com.spotify.tv.android,org.jellyfin.androidtv");
+        all.put("calendar_kept_for_upgrade", true);
+        all.put(Prefs.BOOT_PENDING, "true"); // this install's state, not a choice
+        all.put("w_main", "{\"current\":{}}"); // weather cache
+        all.put(Prefs.WALLPAPER, new HashSet<>(Arrays.asList("a"))); // not a type Summit stores
+        java.util.Map<String, Object> back = Backup.decode(Backup.encode(all));
+        assertEquals("ne", back.get(Prefs.LANGUAGE));
+        assertEquals("com.spotify.tv.android,org.jellyfin.androidtv", back.get(Prefs.FAVOURITES));
+        assertEquals(true, back.get("calendar_kept_for_upgrade"));
+        assertEquals(3, back.size());
+    }
+
+    @Test
     public void nowPlayingProgress() {
         assertEquals(500, NowPlaying.permille(60_000, 0, 1f, false, 999_999, 120_000)); // paused: no drift
         assertEquals(750, NowPlaying.permille(60_000, 1_000, 1f, true, 31_000, 120_000)); // playing: +30 s

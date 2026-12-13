@@ -216,4 +216,10 @@
     <string name="no_results">Hakuna jiji lililopatikana</string>
     <string name="search_failed">Haiwezi kutafuta sasa. Angalia muunganisho wa intaneti.</string>
     <string name="resume_now">Endelea · sasa hivi</string>
+    <string name="backup_settings">Hifadhi nakala ya mipangilio</string>
+    <string name="backup_saved">Imehifadhiwa kwenye %1$s</string>
+    <string name="backup_failed">Imeshindwa kuhifadhi nakala</string>
+    <string name="restore_backup">Rejesha nakala</string>
+    <string name="restore_none">Hakuna nakala iliyopatikana kwenye %1$s</string>
+    <string name="storage_denied">Ruhusu ufikiaji wa Hifadhi kwenye Mipangilio › Programu › Summit › Ruhusa.</string>
 </resources>

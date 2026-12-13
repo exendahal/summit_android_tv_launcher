@@ -216,4 +216,10 @@
     <string name="no_results">Δεν βρέθηκαν πόλεις</string>
     <string name="search_failed">Η αναζήτηση δεν είναι δυνατή τώρα. Ελέγξτε τη σύνδεση στο διαδίκτυο.</string>
     <string name="resume_now">Συνέχεια · μόλις τώρα</string>
+    <string name="backup_settings">Αντίγραφο ασφαλείας ρυθμίσεων</string>
+    <string name="backup_saved">Αποθηκεύτηκε στο %1$s</string>
+    <string name="backup_failed">Δεν ήταν δυνατή η αποθήκευση του αντιγράφου ασφαλείας</string>
+    <string name="restore_backup">Επαναφορά αντιγράφου ασφαλείας</string>
+    <string name="restore_none">Δεν βρέθηκε αντίγραφο ασφαλείας στο %1$s</string>
+    <string name="storage_denied">Επιτρέψτε την πρόσβαση στον αποθηκευτικό χώρο από Ρυθμίσεις › Εφαρμογές › Summit › Άδειες.</string>
 </resources>

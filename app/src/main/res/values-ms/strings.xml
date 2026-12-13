@@ -215,4 +215,10 @@
     <string name="no_results">Tiada bandar ditemui</string>
     <string name="search_failed">Tidak dapat mencari sekarang. Semak sambungan internet.</string>
     <string name="resume_now">Sambung · sebentar tadi</string>
+    <string name="backup_settings">Sandarkan tetapan</string>
+    <string name="backup_saved">Disimpan ke %1$s</string>
+    <string name="backup_failed">Tidak dapat menyimpan sandaran</string>
+    <string name="restore_backup">Pulihkan sandaran</string>
+    <string name="restore_none">Tiada sandaran ditemui dalam %1$s</string>
+    <string name="storage_denied">Benarkan akses Storan dalam Tetapan › Apl › Summit › Kebenaran.</string>
 </resources>

@@ -129,4 +129,7 @@ public final class Prefs {
     }
 
     public SharedPreferences raw() { return sp; }
+
+    /** Keys of every setting (not caches or other state). */
+    public static Set<String> settingKeys() { return DEFAULTS.keySet(); }
 }

@@ -216,4 +216,10 @@
     <string name="no_results">Geen steden gevonden</string>
     <string name="search_failed">Zoeken lukt nu niet. Controleer de internetverbinding.</string>
     <string name="resume_now">Hervatten · zojuist</string>
+    <string name="backup_settings">Back-up van instellingen maken</string>
+    <string name="backup_saved">Opgeslagen in %1$s</string>
+    <string name="backup_failed">Kan de back-up niet opslaan</string>
+    <string name="restore_backup">Back-up terugzetten</string>
+    <string name="restore_none">Geen back-up gevonden in %1$s</string>
+    <string name="storage_denied">Sta toegang tot opslag toe via Instellingen › Apps › Summit › Rechten.</string>
 </resources>

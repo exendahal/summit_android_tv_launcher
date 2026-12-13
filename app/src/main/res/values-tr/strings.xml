@@ -216,4 +216,10 @@
     <string name="no_results">Şehir bulunamadı</string>
     <string name="search_failed">Şu anda arama yapılamıyor. İnternet bağlantısını kontrol edin.</string>
     <string name="resume_now">Devam et · az önce</string>
+    <string name="backup_settings">Ayarları yedekle</string>
+    <string name="backup_saved">%1$s konumuna kaydedildi</string>
+    <string name="backup_failed">Yedek kaydedilemedi</string>
+    <string name="restore_backup">Yedeği geri yükle</string>
+    <string name="restore_none">%1$s içinde yedek bulunamadı</string>
+    <string name="storage_denied">Ayarlar › Uygulamalar › Summit › İzinler bölümünden Depolama erişimine izin verin.</string>
 </resources>

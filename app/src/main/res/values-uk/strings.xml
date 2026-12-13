@@ -218,4 +218,10 @@
     <string name="no_results">Міст не знайдено</string>
     <string name="search_failed">Зараз пошук недоступний. Перевірте підключення до інтернету.</string>
     <string name="resume_now">Продовжити · щойно</string>
+    <string name="backup_settings">Резервна копія налаштувань</string>
+    <string name="backup_saved">Збережено в %1$s</string>
+    <string name="backup_failed">Не вдалося зберегти резервну копію</string>
+    <string name="restore_backup">Відновити з копії</string>
+    <string name="restore_none">У %1$s немає резервної копії</string>
+    <string name="storage_denied">Дозвольте доступ до сховища в розділі Налаштування › Додатки › Summit › Дозволи.</string>
 </resources>

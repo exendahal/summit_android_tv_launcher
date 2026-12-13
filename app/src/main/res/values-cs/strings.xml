@@ -218,4 +218,10 @@
     <string name="no_results">Žádná města nenalezena</string>
     <string name="search_failed">Teď nelze vyhledávat. Zkontrolujte připojení k internetu.</string>
     <string name="resume_now">Pokračovat · právě teď</string>
+    <string name="backup_settings">Zálohovat nastavení</string>
+    <string name="backup_saved">Uloženo do %1$s</string>
+    <string name="backup_failed">Zálohu se nepodařilo uložit</string>
+    <string name="restore_backup">Obnovit zálohu</string>
+    <string name="restore_none">V %1$s nebyla nalezena žádná záloha</string>
+    <string name="storage_denied">Povolte přístup k úložišti v Nastavení › Aplikace › Summit › Oprávnění.</string>
 </resources>

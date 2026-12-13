@@ -9,6 +9,8 @@
     <!-- Custom wallpaper: list the TV's pictures -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- Settings backup in Download (Backup.java): Android 9 and 10 only -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
@@ -41,6 +43,7 @@
         android:icon="@drawable/app_banner"
         android:banner="@drawable/app_banner"
         android:supportsRtl="true"
+        android:requestLegacyExternalStorage="true"
         android:localeConfig="@xml/locales_config"
         android:theme="@style/Theme.Himal.Dark">
 

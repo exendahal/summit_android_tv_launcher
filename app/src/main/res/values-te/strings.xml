@@ -216,4 +216,10 @@
     <string name="no_results">నగరాలు ఏవీ కనుగొనబడలేదు</string>
     <string name="search_failed">ఇప్పుడు వెతకడం కుదరదు. ఇంటర్నెట్ కనెక్షన్ తనిఖీ చేయండి.</string>
     <string name="resume_now">కొనసాగించు · ఇప్పుడే</string>
+    <string name="backup_settings">సెట్టింగ్‌లను బ్యాకప్ చేయండి</string>
+    <string name="backup_saved">%1$s లో సేవ్ చేయబడింది</string>
+    <string name="backup_failed">బ్యాకప్‌ను సేవ్ చేయలేకపోయాము</string>
+    <string name="restore_backup">బ్యాకప్‌ను రీస్టోర్ చేయండి</string>
+    <string name="restore_none">%1$s లో బ్యాకప్ కనుగొనబడలేదు</string>
+    <string name="storage_denied">సెట్టింగ్‌లు › యాప్‌లు › Summit › అనుమతులు లో స్టోరేజ్ యాక్సెస్‌ను అనుమతించండి.</string>
 </resources>

@@ -216,4 +216,10 @@
     <string name="no_results">Ingen byer fundet</string>
     <string name="search_failed">Kan ikke søge lige nu. Tjek internetforbindelsen.</string>
     <string name="resume_now">Fortsæt · lige nu</string>
+    <string name="backup_settings">Sikkerhedskopiér indstillinger</string>
+    <string name="backup_saved">Gemt i %1$s</string>
+    <string name="backup_failed">Sikkerhedskopien kunne ikke gemmes</string>
+    <string name="restore_backup">Gendan sikkerhedskopi</string>
+    <string name="restore_none">Ingen sikkerhedskopi fundet i %1$s</string>
+    <string name="storage_denied">Tillad adgang til lagerplads i Indstillinger › Apps › Summit › Tilladelser.</string>
 </resources>

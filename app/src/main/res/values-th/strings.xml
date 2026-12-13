@@ -215,4 +215,10 @@
     <string name="no_results">ไม่พบเมือง</string>
     <string name="search_failed">ค้นหาไม่ได้ในขณะนี้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ต</string>
     <string name="resume_now">ดูต่อ · เมื่อสักครู่</string>
+    <string name="backup_settings">สำรองการตั้งค่า</string>
+    <string name="backup_saved">บันทึกไปที่ %1$s แล้ว</string>
+    <string name="backup_failed">บันทึกข้อมูลสำรองไม่ได้</string>
+    <string name="restore_backup">กู้คืนข้อมูลสำรอง</string>
+    <string name="restore_none">ไม่พบข้อมูลสำรองใน %1$s</string>
+    <string name="storage_denied">อนุญาตการเข้าถึงพื้นที่เก็บข้อมูลใน การตั้งค่า › แอป › Summit › สิทธิ์</string>
 </resources>

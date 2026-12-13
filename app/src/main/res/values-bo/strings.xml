@@ -215,4 +215,10 @@
     <string name="no_results">གྲོང་ཁྱེར་མ་རྙེད།</string>
     <string name="search_failed">ད་ལྟ་འཚོལ་མི་ཐུབ། དྲ་རྒྱའི་འབྲེལ་མཐུད་ལ་བརྟག་ཞིབ་གནང་།</string>
     <string name="resume_now">མུ་མཐུད། · ད་ལྟ།</string>
+    <string name="backup_settings">སྒྲིག་འགོད་ཉར་ཚགས་བྱེད།</string>
+    <string name="backup_saved">%1$s ནང་ཉར་ཚགས་བྱས་ཟིན།</string>
+    <string name="backup_failed">ཉར་ཚགས་ཡིག་ཆ་ཉར་མ་ཐུབ།</string>
+    <string name="restore_backup">ཉར་ཚགས་སླར་གསོ།</string>
+    <string name="restore_none">%1$s ནང་ཉར་ཚགས་ཡིག་ཆ་མ་རྙེད།</string>
+    <string name="storage_denied">སྒྲིག་འགོད། › མཉེན་ཆས། › Summit › ཆོག་མཆན་ནང་གསོག་ཉར་ལ་ལག་ཁྱེར་སྤྲོད།</string>
 </resources>

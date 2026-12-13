@@ -215,4 +215,10 @@
     <string name="no_results">Không tìm thấy thành phố</string>
     <string name="search_failed">Hiện không thể tìm kiếm. Hãy kiểm tra kết nối Internet.</string>
     <string name="resume_now">Xem tiếp · vừa xong</string>
+    <string name="backup_settings">Sao lưu cài đặt</string>
+    <string name="backup_saved">Đã lưu vào %1$s</string>
+    <string name="backup_failed">Không thể lưu bản sao lưu</string>
+    <string name="restore_backup">Khôi phục bản sao lưu</string>
+    <string name="restore_none">Không tìm thấy bản sao lưu trong %1$s</string>
+    <string name="storage_denied">Cho phép truy cập Bộ nhớ trong Cài đặt › Ứng dụng › Summit › Quyền.</string>
 </resources>

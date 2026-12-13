@@ -216,4 +216,10 @@
     <string name="no_results">நகரங்கள் எதுவும் இல்லை</string>
     <string name="search_failed">இப்போது தேட முடியவில்லை. இணைய இணைப்பைச் சரிபார்க்கவும்.</string>
     <string name="resume_now">தொடர்க · இப்போது</string>
+    <string name="backup_settings">அமைப்புகளைக் காப்புப்பிரதி எடு</string>
+    <string name="backup_saved">%1$s இல் சேமிக்கப்பட்டது</string>
+    <string name="backup_failed">காப்புப்பிரதியைச் சேமிக்க முடியவில்லை</string>
+    <string name="restore_backup">காப்புப்பிரதியை மீட்டமை</string>
+    <string name="restore_none">%1$s இல் காப்புப்பிரதி எதுவும் இல்லை</string>
+    <string name="storage_denied">அமைப்புகள் › ஆப்ஸ் › Summit › அனுமதிகள் என்பதில் சேமிப்பக அணுகலை அனுமதிக்கவும்.</string>
 </resources>

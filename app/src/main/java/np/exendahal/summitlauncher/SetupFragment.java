@@ -49,6 +49,13 @@ public class SetupFragment extends Screen {
     private static final String[][] SCORE_IDS = {{"npl"}, {"pl"}, {"laliga"}, {"ucl"}, {"ipl"}, {"nba"}, {"f1"}, {"atp", "wta"}};
     private static final String[] SCORE_NAMES = {"NPL", "Premier League", "LaLiga", "Champions League", "IPL", "NBA", null, null};
 
+    private final androidx.activity.result.ActivityResultLauncher<String> askBackupRead = registerForActivityResult(
+            new androidx.activity.result.contract.ActivityResultContracts.RequestPermission(), granted -> {
+                if (!isAdded()) return;
+                if (granted) restoreBackup();
+                else Toast.makeText(requireContext(), R.string.storage_denied, Toast.LENGTH_LONG).show();
+            });
+
     private View root;
     private LinearLayout list;
     private TextView title, subtitle;
@@ -63,7 +70,11 @@ public class SetupFragment extends Screen {
         subtitle = root.findViewById(R.id.subtitle);
         back = root.findViewById(R.id.back);
         next = root.findViewById(R.id.next);
-        back.setOnClickListener(v -> go(-1));
+        back.setOnClickListener(v -> { // step 1 has nothing to go back to: the button restores a backup there
+            if (step > 1) go(-1);
+            else if (Backup.allowed(requireContext(), false)) restoreBackup();
+            else askBackupRead.launch(Backup.permission(false));
+        });
         next.setOnClickListener(v -> go(1));
         Context c = requireContext();
         focusStyle(back, android.graphics.Color.TRANSPARENT, Ui.color(c, attr.colorOnSurface));
@@ -128,12 +139,30 @@ public class SetupFragment extends Screen {
                 .setOnDismissListener(d -> a.show(HomeActivity.HOME, true)));
     }
 
+    /** Settings from Download/summit-backup.json, then straight to Home in the restored language and look. */
+    private void restoreBackup() {
+        HomeActivity a = host();
+        try {
+            if (!Backup.restore(a)) {
+                Toast.makeText(a, getString(R.string.restore_none, Backup.where()), Toast.LENGTH_LONG).show();
+                return;
+            }
+        } catch (Exception e) {
+            Toast.makeText(a, getString(R.string.restore_none, Backup.where()), Toast.LENGTH_LONG).show();
+            return;
+        }
+        step = 1;
+        a.show(HomeActivity.HOME, false);
+        a.recreate(); // onCreate applies the restored language and theme
+    }
+
     // ---- Rendering ----
 
     private void render() {
         ((TextView) root.findViewById(R.id.step_label)).setText(Ui.digits(prefs(), getString(R.string.step_of, step, STEPS)));
         renderDots();
-        back.setVisibility(step == 1 ? View.GONE : View.VISIBLE);
+        back.setVisibility(step > 1 || Backup.supported() ? View.VISIBLE : View.GONE);
+        back.setText(step == 1 ? R.string.restore_backup : R.string.back);
         next.setText(step == STEPS ? R.string.finish : R.string.next);
         list.removeAllViews();
         switch (STEP_IDS[step - 1]) {
