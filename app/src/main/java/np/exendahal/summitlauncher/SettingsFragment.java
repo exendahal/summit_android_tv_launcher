@@ -629,7 +629,7 @@ public class SettingsFragment extends Screen {
                 Bitmap b = OnlineWallpapers.bitmap(c, shown.substring(OnlineWallpapers.PREFIX.length()));
                 if (b != null) img.setImageBitmap(b);
             } else {
-                int res = ThemeController.wallpaperRes(shown);
+                int res = ThemeController.wallpaperRes(c, shown);
                 if (res != 0) img.setImageResource(res); else img.setBackgroundColor(Ui.color(c, android.R.attr.colorBackground));
             }
         }

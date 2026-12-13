@@ -130,12 +130,17 @@ public final class ThemeController {
     /** Built-in wallpaper ids, in the order of {@code R.array.e_wallpaper}. */
     public static final String[] WALLPAPERS = {"mountains", "ridge", "plain", "phewa", "night", "terai", "flags"};
 
-    /** @return the vector drawable for a wallpaper id, or 0 for Plain. */
-    public static int wallpaperRes(String id) {
+    /**
+     * @return the vector drawable for a wallpaper id, or 0 for Plain. Phewa and Night, dark scenes, have a light-mode
+     * version (morning, dawn); Terai and Flags are daytime scenes that suit both; Mountains and Ridge take their
+     * colours from the theme.
+     */
+    public static int wallpaperRes(Context c, String id) {
+        boolean dark = isDark(c);
         switch (id) {
             case "ridge": return R.drawable.wp_ridge;
-            case "phewa": return R.drawable.wp_phewa;
-            case "night": return R.drawable.wp_night;
+            case "phewa": return dark ? R.drawable.wp_phewa : R.drawable.wp_phewa_light;
+            case "night": return dark ? R.drawable.wp_night : R.drawable.wp_night_light;
             case "terai": return R.drawable.wp_terai;
             case "flags": return R.drawable.wp_flags;
             case "plain": return 0;
@@ -146,6 +151,19 @@ public final class ThemeController {
     /** Illustrations and pictures get the legibility tint; the quiet Mountain, Ridge and Plain do not (PRD 5.2). */
     public static boolean needsTint(String id) {
         return !id.equals("mountains") && !id.equals("ridge") && !id.equals("plain");
+    }
+
+    /**
+     * How much of the legibility wash (hTint: 46% dark, 58% light) an illustration gets. Pictures get all of it;
+     * the illustrations are coloured for the text, so they need less, and the daytime Terai and Flags none in light.
+     */
+    static float illustrationWash(String id, boolean dark) {
+        switch (id) {
+            case "terai": case "flags": return dark ? 1f : 0f;
+            case "phewa": return dark ? 0.65f : 0.26f; // about 30% and 15%
+            case "night": return dark ? 0.65f : 0.17f; // about 30% and 10%
+            default: return 1f;
+        }
     }
 
     /** Binds Home's wallpaper, tint and dim views. Any argument may be null. */
@@ -168,9 +186,13 @@ public final class ThemeController {
                 : DailyWallpapers.is(id) ? DailyWallpapers.bitmap(c, id.substring(DailyWallpapers.PREFIX.length()))
                 : null;
         if (wallpaper != null) {
-            if (picture != null) wallpaper.setImageBitmap(picture); else wallpaper.setImageResource(wallpaperRes(id));
+            if (picture != null) wallpaper.setImageBitmap(picture); else wallpaper.setImageResource(wallpaperRes(c, id));
         }
-        if (tint != null) tint.setVisibility(needsTint(id) ? View.VISIBLE : View.GONE);
+        if (tint != null) {
+            float wash = picture != null ? 1f : illustrationWash(id, isDark(c));
+            tint.setVisibility(needsTint(id) && wash > 0 ? View.VISIBLE : View.GONE);
+            tint.setAlpha(wash);
+        }
         if (dim != null) {
             int d = p.integer(Prefs.WALLPAPER_DIM);
             dim.setAlpha(d == 60 ? Ui.fraction(c, R.dimen.dim_60) : d == 30 ? Ui.fraction(c, R.dimen.dim_30) : 0f);

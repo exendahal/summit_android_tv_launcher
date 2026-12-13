@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light mode: a morning lake (wp_phewa.xml is the dark-mode version) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="960dp" android:height="540dp" android:viewportWidth="192" android:viewportHeight="108">
+    <path android:fillColor="#A9C8EC" android:pathData="M0,0h192v30h-192z" />
+    <path android:fillColor="#C9D9EE" android:pathData="M0,30h192v15h-192z" />
+    <path android:fillColor="#F2D3C4" android:pathData="M0,45h192v10h-192z" />
+    <path android:fillColor="#F7C59C" android:pathData="M0,55h192v9h-192z" />
+    <path android:fillColor="#FFE29A" android:pathData="M89,58a7,7 0,1 1,14 0a7,7 0,1 1,-14 0z" />
+    <path android:fillColor="#8C7A9E" android:pathData="M60,64L96,22L104,34L110,30L140,64Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M96,22L90,30L96,29L100,32L104,34Z" />
+    <path android:fillColor="#9DBBDD" android:pathData="M0,64h192v44h-192z" />
+    <path android:fillColor="#8A9CC0" android:pathData="M60,64L96,100L104,90L110,94L140,64Z" />
+    <path android:fillColor="#4A3A50" android:pathData="M120,80L136,80L133,83L123,83Z" />
+</vector>
