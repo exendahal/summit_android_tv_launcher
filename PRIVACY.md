@@ -18,7 +18,8 @@ The following stays on your TV and is never sent to the developer or any third p
 - **What's playing** in other apps (title, artist, artwork), read from their media sessions through notification
   access (only if you grant it), to show it on Home and the screensaver. Summit does not read your notifications.
 - **Pictures** you choose as a wallpaper. The chosen picture is copied into the app's private storage.
-- **Settings**, favourite apps and cached weather.
+- **Settings**, favourite apps and cached weather. If you back up your settings, they are also saved to the
+  `Download` folder on your TV (Android 9 and 10); nothing else is included.
 
 ## 3. Information sent to third-party services
 To provide some features, Summit contacts the services below directly from your TV. Like any internet request, each
@@ -41,6 +42,7 @@ only for weather. You can stop this at any time by choosing a city in **Settings
 |---|---|
 | Internet, network state | Weather, wallpapers and the version check |
 | Usage access (optional) | The Continue row on Home |
+| Storage (optional, Android 9 and 10) | Save and restore the settings backup in `Download` |
 | Notification access (optional) | Show what's playing on Home and the screensaver; notifications are not read |
 | Read photos (GitHub version only) | List your pictures to choose a wallpaper |
 | Read TV listings | Find your TV inputs and live-TV channels for Watch TV |

@@ -159,6 +159,15 @@ Without it, Summit still marks the playing app's Continue card, guessing the app
 low-RAM TVs such as the Mi TV can show: Android never grants notification access on them, from Settings or ADB. YouTube's TV app usually
 stops when you press Home, even with Premium, so there is nothing to show; YouTube Music and Spotify keep playing.
 
+## Back up settings
+
+Installing a different build (for example the GitHub version over the Play version) erases Summit's settings. On
+Android 9 and 10, **Settings › Back up settings** saves them, with your favourites, to `Download/summit-backup.json`.
+After reinstalling, choose **Restore backup** on the first setup screen to go straight to Home with them. Both steps
+ask once for storage access. A picture you chose as wallpaper is not included; pick it again.
+
+The option is hidden on Android 11 and newer, where a reinstalled app can't read the file back.
+
 ## Set Summit as the screensaver
 
 **Option A: from Summit (any TV).** Android only lets an app change the system screensaver after a one-time grant:
