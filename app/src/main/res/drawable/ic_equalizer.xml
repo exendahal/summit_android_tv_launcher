@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Now playing mark when only the app is known (low-RAM TVs) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="14dp" android:height="14dp" android:viewportWidth="12" android:viewportHeight="12"
+    android:autoMirrored="false">
+    <path android:fillColor="?attr/colorPrimary" android:pathData="M0,4.5h2.4v7.5h-2.4z" />
+    <path android:fillColor="?attr/colorPrimary" android:pathData="M4.8,0h2.4v12h-2.4z" />
+    <path android:fillColor="?attr/colorPrimary" android:pathData="M9.6,6h2.4v6h-2.4z" />
+</vector>

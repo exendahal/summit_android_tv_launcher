@@ -4,6 +4,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ResolveInfo;
 import android.graphics.Typeface;
+import android.media.session.MediaController;
+import android.media.session.PlaybackState;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.text.SpannableStringBuilder;
@@ -16,6 +18,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -44,6 +47,11 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
     private Scores.Result scores;
     private Weather weather;
     private String weatherPlace;
+    private NowPlaying nowPlaying;
+    /** Moves the Now playing progress bar each second while something plays. */
+    private final Runnable progressTick = new Runnable() {
+        @Override public void run() { bindNowPlaying(); }
+    };
 
     @Nullable
     @Override
@@ -72,6 +80,7 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         continueRow.setAdapter(continueAdapter);
         favRow.setAdapter(favAdapter);
 
+        nowPlaying = new NowPlaying(requireContext(), this::bindNowPlaying);
         Ui.scaleText(root, prefs().decimal(Prefs.TEXT_SCALE));
         return root;
     }
@@ -84,10 +93,18 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         bindBanner();
         loadWeather();
         loadScores();
+        nowPlaying.start();
         if (!focusedOnce) {
             focusedOnce = true;
             root.post(() -> { if (!focusNav()) focusDefault(); }); // Watch TV first (PRD 7.3)
         }
+    }
+
+    @Override
+    public void onPause() {
+        nowPlaying.stop();
+        root.removeCallbacks(progressTick);
+        super.onPause();
     }
 
     @Override
@@ -101,6 +118,23 @@ public class HomeFragment extends Screen implements TileAdapter.Listener {
         Ui.text(healthLine, p.is(Prefs.HEALTH_LINE, "home_ambient") ? Ui.healthTip(requireContext(), today) : null);
         bindScores();
         loadScores(); // refreshes every 60 s while a match is live (PRD 8.4)
+        bindNowPlaying(); // a paused session leaves after NowPlaying.LINGER_MS
+    }
+
+    /** Equalizer on the playing app's Continue card everywhere; the song beside the clock where Android shares it. */
+    private void bindNowPlaying() {
+        if (root == null || nowPlaying == null) return;
+        continueAdapter.setPlaying(nowPlaying.playingPackage()); // every TV: equalizer on the playing app's card
+        if (!nowPlaying.hasSessionAccess()) { // low-RAM TVs: the song itself is unknown, so no details by the clock
+            root.findViewById(R.id.now_playing).setVisibility(View.GONE);
+            return;
+        }
+        MediaController m = nowPlaying.current();
+        nowPlaying.bind(root.findViewById(R.id.now_playing), root.findViewById(R.id.np_art),
+                root.findViewById(R.id.np_title), root.findViewById(R.id.np_sub), (ProgressBar) root.findViewById(R.id.np_progress));
+        root.removeCallbacks(progressTick);
+        PlaybackState s = m == null ? null : m.getPlaybackState();
+        if (isResumed() && s != null && s.getState() == PlaybackState.STATE_PLAYING) root.postDelayed(progressTick, 1000);
     }
 
     @Override

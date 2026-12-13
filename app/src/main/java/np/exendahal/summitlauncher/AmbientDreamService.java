@@ -12,6 +12,7 @@ import android.os.Looper;
 import android.provider.Settings;
 import android.service.dreams.DreamService;
 import android.view.ContextThemeWrapper;
+import android.view.KeyEvent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.ImageView;
@@ -37,6 +38,7 @@ public class AmbientDreamService extends DreamService {
     private String weatherLine;
     /** Latest scores, refreshed in the background each minute; null until loaded. */
     private Scores.Result scores;
+    private NowPlaying nowPlaying;
 
     private final Runnable tick = new Runnable() {
         @Override public void run() {
@@ -74,11 +76,14 @@ public class AmbientDreamService extends DreamService {
     public void onDreamingStarted() {
         super.onDreamingStarted();
         handler.post(tick);
+        nowPlaying = new NowPlaying(this, this::bindNowPlaying);
+        nowPlaying.start();
     }
 
     @Override
     public void onDreamingStopped() {
         handler.removeCallbacksAndMessages(null);
+        if (nowPlaying != null) { nowPlaying.stop(); nowPlaying = null; }
         super.onDreamingStopped();
     }
 
@@ -89,6 +94,7 @@ public class AmbientDreamService extends DreamService {
             Weather.IO.execute(() -> { Scores.Result fresh = Scores.load(getApplicationContext()); handler.post(() -> scores = fresh); });
         }
         bind(lc, root, weatherLine, scores);
+        bindNowPlaying(); // a paused session leaves after NowPlaying.LINGER_MS
 
         if (p.bool(Prefs.AMBIENT_SHIFT)) { // 4 offsets, 2 s ease (PRD 6.8)
             int[][] offsets = {{0, 0}, {R.dimen.burn_in_x1, R.dimen.burn_in_y1}, {R.dimen.burn_in_x2, R.dimen.burn_in_y2},
@@ -99,6 +105,30 @@ public class AmbientDreamService extends DreamService {
             root.findViewById(R.id.block).animate().translationX(x).translationY(y)
                     .setDuration(getResources().getInteger(R.integer.anim_shift)).start();
         }
+    }
+
+    private void bindNowPlaying() {
+        if (root == null) return;
+        View box = root.findViewById(R.id.now_playing);
+        if (nowPlaying == null) { box.setVisibility(View.GONE); return; }
+        nowPlaying.bind(box, root.findViewById(R.id.np_art), root.findViewById(R.id.np_title), root.findViewById(R.id.np_sub), null);
+        // bars move while music plays, as on the Continue card; still when paused or with animations off
+        boolean moving = nowPlaying.playingPackage() != null && !"off".equals(Ui.motion(this));
+        ImageView eq = root.findViewById(R.id.np_eq);
+        if (moving != (eq.getDrawable() instanceof android.graphics.drawable.Animatable)) {
+            eq.setImageResource(moving ? R.drawable.ic_equalizer_anim : R.drawable.ic_equalizer);
+            if (moving) ((android.graphics.drawable.Animatable) eq.getDrawable()).start();
+        }
+    }
+
+    /**
+     * Play/pause and the other media keys go to the media app instead of ending the screensaver, also once paused
+     * music has left the screen, so play resumes it.
+     */
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent e) {
+        if (nowPlaying != null && nowPlaying.sendMediaKey(e)) return true;
+        return super.dispatchKeyEvent(e);
     }
 
     /** @return true if this is the system screensaver. */

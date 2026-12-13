@@ -46,6 +46,8 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
     private final Listener listener;
     private final boolean grid;
     private int moving = -1;
+    /** Package of the app playing music, marked on its Continue card; null for none. */
+    private String playingPkg;
 
     /** @param grid true for the Apps grid (tiles fill their column). */
     public TileAdapter(Listener listener, boolean grid) {
@@ -64,6 +66,13 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
         moving = -1; // a refresh (e.g. an app installed mid-move) ends move mode; its index may no longer exist
         items.clear();
         items.addAll(tiles);
+        notifyDataSetChanged();
+    }
+
+    /** Marks the Continue card of {@code pkg} as playing music, or clears the mark with null. */
+    public void setPlaying(String pkg) {
+        if (Objects.equals(pkg, playingPkg)) return;
+        playingPkg = pkg;
         notifyDataSetChanged();
     }
 
@@ -151,6 +160,14 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
             int a = Math.round(Prefs.get(c).integer(Prefs.CARD_OPACITY) * 2.55f);
             MaterialCardView card = (MaterialCardView) h.itemView;
             card.setCardBackgroundColor(card.getCardBackgroundColor().withAlpha(a));
+            boolean playing = t.app != null && t.app.pkg.equals(playingPkg);
+            h.playing.setVisibility(playing ? View.VISIBLE : View.GONE);
+            if (playing && !"off".equals(Ui.motion(c))) {
+                h.playing.setImageResource(R.drawable.ic_equalizer_anim);
+                ((android.graphics.drawable.Animatable) h.playing.getDrawable()).start();
+            } else if (playing) {
+                h.playing.setImageResource(R.drawable.ic_equalizer);
+            }
         }
         if (h.icon != null && t.type == CONTINUE) {
             // Same cookie badge as the Watch TV tile: app icons are cut to the cookie shape,
@@ -207,7 +224,7 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
 
     static final class VH extends RecyclerView.ViewHolder {
         final TextView title, sub, name;
-        final ImageView icon, banner;
+        final ImageView icon, banner, playing;
         final View body;
         final View.OnFocusChangeListener focusAnim;
 
@@ -218,6 +235,7 @@ public final class TileAdapter extends RecyclerView.Adapter<TileAdapter.VH> {
             name = v.findViewById(R.id.name);
             icon = v.findViewById(R.id.icon);
             banner = v.findViewById(R.id.banner);
+            playing = v.findViewById(R.id.playing);
             body = v.findViewById(R.id.body);
             focusAnim = v.getOnFocusChangeListener();
         }

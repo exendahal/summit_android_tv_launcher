@@ -24,6 +24,26 @@
             <TextView android:id="@+id/health_line" style="@style/Himal.Body"
                 android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
         </LinearLayout>
+        <!-- What Spotify, YouTube Music... is playing; not focusable, the play/pause key reaches the app itself -->
+        <LinearLayout android:id="@+id/now_playing" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="16dp" android:orientation="horizontal" android:gravity="center_vertical"
+            android:visibility="gone">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="end">
+                <TextView android:id="@+id/np_title" style="@style/Himal.BodyLarge" android:fontFamily="sans-serif-medium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220dp"
+                    android:maxLines="1" android:ellipsize="end" />
+                <TextView android:id="@+id/np_sub" style="@style/Himal.Caption"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220dp"
+                    android:maxLines="1" android:ellipsize="end" />
+                <ProgressBar android:id="@+id/np_progress" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="120dp" android:layout_height="2dp" android:layout_marginTop="6dp" android:max="1000"
+                    android:progressTint="?attr/colorPrimary" android:progressBackgroundTint="?attr/colorOutlineVariant" />
+            </LinearLayout>
+            <ImageView android:id="@+id/np_art" android:layout_width="56dp" android:layout_height="56dp"
+                android:layout_marginStart="12dp" android:background="@drawable/bg_art" android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
     </LinearLayout>
 
     <LinearLayout android:id="@+id/scores_row" android:layout_width="match_parent" android:layout_height="wrap_content"

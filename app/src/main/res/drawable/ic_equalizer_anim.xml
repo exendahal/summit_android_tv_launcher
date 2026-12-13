@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Playing mark on the Continue card of the app that is playing music (low-RAM TVs, no notification access) -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="18dp" android:height="18dp" android:viewportWidth="12" android:viewportHeight="12">
+            <group android:name="b1" android:pivotY="12" android:scaleY="0.6">
+                <path android:fillColor="?attr/colorPrimary" android:pathData="M0,0h2.4v12h-2.4z" />
+            </group>
+            <group android:name="b2" android:pivotY="12">
+                <path android:fillColor="?attr/colorPrimary" android:pathData="M4.8,0h2.4v12h-2.4z" />
+            </group>
+            <group android:name="b3" android:pivotY="12" android:scaleY="0.5">
+                <path android:fillColor="?attr/colorPrimary" android:pathData="M9.6,0h2.4v12h-2.4z" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="b1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="scaleY" android:valueFrom="0.25" android:valueTo="0.9" android:duration="420"
+                android:repeatCount="infinite" android:repeatMode="reverse" />
+        </aapt:attr>
+    </target>
+    <target android:name="b2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="scaleY" android:valueFrom="1" android:valueTo="0.35" android:duration="530"
+                android:repeatCount="infinite" android:repeatMode="reverse" />
+        </aapt:attr>
+    </target>
+    <target android:name="b3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="scaleY" android:valueFrom="0.4" android:valueTo="1" android:duration="360"
+                android:repeatCount="infinite" android:repeatMode="reverse" />
+        </aapt:attr>
+    </target>
+</animated-vector>

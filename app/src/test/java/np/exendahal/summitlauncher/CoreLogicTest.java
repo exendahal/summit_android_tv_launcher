@@ -32,6 +32,14 @@ public class CoreLogicTest {
         assertTrue(!Updates.isNewer("nightly", "0.1.0")); // an unversioned tag never nags
     }
 
+    @Test
+    public void nowPlayingProgress() {
+        assertEquals(500, NowPlaying.permille(60_000, 0, 1f, false, 999_999, 120_000)); // paused: no drift
+        assertEquals(750, NowPlaying.permille(60_000, 1_000, 1f, true, 31_000, 120_000)); // playing: +30 s
+        assertEquals(1000, NowPlaying.permille(110_000, 0, 1f, true, 60_000, 120_000)); // never past the end
+        assertEquals(-1, NowPlaying.permille(5_000, 0, 1f, true, 1_000, 0)); // live stream: no duration
+    }
+
     /** BS date -> AD date. New-year dates are Nepal's official Baisakh 1 dates. */
     private static final Object[][] KNOWN = {
             {2000, 1, 1, "1943-04-14"},

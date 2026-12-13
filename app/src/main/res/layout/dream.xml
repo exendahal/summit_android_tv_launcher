@@ -15,6 +15,22 @@
             android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" />
         <TextView android:id="@+id/health" style="@style/Himal.BodyLarge"
             android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" />
+        <!-- What another app is playing, as one line like the health tip; part of the block, so it shifts and dims
+             with it. Low-RAM TVs only know the app: its icon and name. -->
+        <LinearLayout android:id="@+id/now_playing" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:orientation="horizontal" android:gravity="center_vertical"
+            android:visibility="gone">
+            <ImageView android:id="@+id/np_eq" android:layout_width="14dp" android:layout_height="14dp"
+                android:src="@drawable/ic_equalizer" android:importantForAccessibility="no" />
+            <ImageView android:id="@+id/np_art" android:layout_width="24dp" android:layout_height="24dp"
+                android:layout_marginStart="10dp" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/np_title" style="@style/Himal.BodyLarge"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+                android:maxWidth="420dp" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/np_sub" style="@style/Himal.BodyLarge" android:textColor="?attr/colorOnSurfaceVariant"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+                android:maxWidth="320dp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
         <TextView android:id="@+id/scores" style="@style/Himal.Body"
             android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40dp" />
         <TextView style="@style/Himal.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content"
