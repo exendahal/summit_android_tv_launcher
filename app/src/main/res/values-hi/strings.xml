@@ -95,6 +95,8 @@
     <string name="ask_every_time">हर बार पूछें</string>
     <string name="choose_live_app">लाइव टीवी ऐप चुनें</string>
     <string name="voice_unavailable">इस टीवी पर वॉइस सर्च उपलब्ध नहीं है।</string>
+    <string name="voice_prompt">ऐप का नाम या क्या देखना है, बोलें</string>
+    <string name="voice_retry">समझ नहीं आया। फिर कोशिश करने के लिए OK दबाएं।</string>
     <string name="cannot_open">यह ऐप नहीं खुल सकता।</string>
 
     <!-- Settings -->

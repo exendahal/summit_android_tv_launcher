@@ -96,6 +96,8 @@
     <string name="ask_every_time">Întreabă de fiecare dată</string>
     <string name="choose_live_app">Alege o aplicație TV live</string>
     <string name="voice_unavailable">Căutarea vocală nu este disponibilă pe acest televizor.</string>
+    <string name="voice_prompt">Spuneți o aplicație sau ce vreți să vedeți</string>
+    <string name="voice_retry">Nu s-a înțeles. Apăsați OK pentru a încerca din nou.</string>
     <string name="cannot_open">Această aplicație nu poate fi deschisă.</string>
 
     <!-- Settings -->

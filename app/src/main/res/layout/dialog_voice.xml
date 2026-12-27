@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Voice search: the mic in the middle of the screen, the words under it as they are heard -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:background="?attr/hTint">
+    <FrameLayout android:layout_width="160dp" android:layout_height="160dp">
+        <View android:id="@+id/halo" android:layout_width="88dp" android:layout_height="88dp" android:layout_gravity="center"
+            android:background="@drawable/bg_circle_primary" android:alpha="0.3" />
+        <ImageView android:id="@+id/mic" android:layout_width="72dp" android:layout_height="72dp" android:layout_gravity="center"
+            android:background="@drawable/bg_circle_primary" android:src="@drawable/ic_mic" android:padding="20dp"
+            android:focusable="true" android:clickable="true" android:contentDescription="@string/search"
+            app:tint="?attr/colorOnPrimary" />
+    </FrameLayout>
+    <TextView android:id="@+id/words" style="@style/Himal.Headline" android:textSize="26sp"
+        android:layout_width="640dp" android:layout_height="80dp" android:layout_marginTop="8dp"
+        android:gravity="center_horizontal" android:maxLines="2" android:ellipsize="start" android:accessibilityLiveRegion="polite" />
+</LinearLayout>

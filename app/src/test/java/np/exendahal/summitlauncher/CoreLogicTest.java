@@ -21,6 +21,14 @@ public class CoreLogicTest {
     }
 
     @Test
+    public void voiceNamesAnApp() {
+        assertTrue(TvSource.names("you tube", "YouTube"));
+        assertTrue(TvSource.names("Open Play Store", "Play Store"));
+        assertTrue(!TvSource.names("youtube nepali songs", "YouTube")); // a search, not the app
+        assertTrue(!TvSource.names("open", ""));
+    }
+
+    @Test
     public void newerReleaseIsDetected() {
         assertTrue(Updates.isNewer("v0.2.0", "0.1.0"));
         assertTrue(Updates.isNewer("v0.10.0", "0.9.5")); // numbers, not text

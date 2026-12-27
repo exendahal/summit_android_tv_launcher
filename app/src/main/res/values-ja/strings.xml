@@ -94,6 +94,8 @@
     <string name="ask_every_time">毎回確認する</string>
     <string name="choose_live_app">テレビ視聴アプリを選択</string>
     <string name="voice_unavailable">このテレビでは音声検索を利用できません。</string>
+    <string name="voice_prompt">アプリ名か見たいものを話してください</string>
+    <string name="voice_retry">聞き取れませんでした。OKを押してもう一度お試しください。</string>
     <string name="cannot_open">このアプリを開けません。</string>
 
     <!-- Settings -->

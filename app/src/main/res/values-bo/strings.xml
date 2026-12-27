@@ -94,6 +94,8 @@
     <string name="ask_every_time">ཐེངས་རེ་རེར་འདྲི།</string>
     <string name="choose_live_app">ཐད་གཏོང་བརྙན་འཕྲིན་མཉེན་ཆས་ཤིག་འདེམས།</string>
     <string name="voice_unavailable">བརྙན་འཕྲིན་འདིར་སྐད་ཀྱིས་འཚོལ་བ་མི་འདུག</string>
+    <string name="voice_prompt">མཉེན་ཆས་སམ་བལྟ་འདོད་པ་ཞིག་ཤོད།</string>
+    <string name="voice_retry">གསལ་པོ་མ་གོ ཡང་བསྐྱར་ཚོད་ལྟ་བྱེད་པར་OKགནོན།</string>
     <string name="cannot_open">མཉེན་ཆས་འདི་ཁ་ཕྱེ་མི་ཐུབ།</string>
 
     <!-- Settings -->

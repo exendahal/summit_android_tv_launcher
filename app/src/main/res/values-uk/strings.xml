@@ -97,6 +97,8 @@
     <string name="ask_every_time">Запитувати щоразу</string>
     <string name="choose_live_app">Виберіть додаток для ТБ-ефіру</string>
     <string name="voice_unavailable">Голосовий пошук недоступний на цьому телевізорі.</string>
+    <string name="voice_prompt">Назвіть застосунок або що хочете подивитися</string>
+    <string name="voice_retry">Не вдалося розчути. Натисніть OK, щоб повторити.</string>
     <string name="cannot_open">Не вдається відкрити цей додаток.</string>
 
     <!-- Settings -->

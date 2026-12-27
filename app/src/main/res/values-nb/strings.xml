@@ -95,6 +95,8 @@
     <string name="ask_every_time">Spør hver gang</string>
     <string name="choose_live_app">Velg en app for direkte-TV</string>
     <string name="voice_unavailable">Talesøk er ikke tilgjengelig på denne TV-en.</string>
+    <string name="voice_prompt">Si en app eller hva du vil se</string>
+    <string name="voice_retry">Oppfattet ikke det. Trykk OK for å prøve igjen.</string>
     <string name="cannot_open">Kan ikke åpne denne appen.</string>
 
     <!-- Settings -->

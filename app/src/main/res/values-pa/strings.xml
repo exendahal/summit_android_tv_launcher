@@ -95,6 +95,8 @@
     <string name="ask_every_time">ਹਰ ਵਾਰ ਪੁੱਛੋ</string>
     <string name="choose_live_app">ਕੋਈ ਲਾਈਵ ਟੀਵੀ ਐਪ ਚੁਣੋ</string>
     <string name="voice_unavailable">ਇਸ ਟੀਵੀ ਉੱਤੇ ਅਵਾਜ਼ੀ ਖੋਜ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="voice_prompt">ਐਪ ਦਾ ਨਾਮ ਜਾਂ ਕੀ ਦੇਖਣਾ ਹੈ, ਬੋਲੋ</string>
+    <string name="voice_retry">ਸਮਝ ਨਹੀਂ ਆਇਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਲਈ OK ਦਬਾਓ।</string>
     <string name="cannot_open">ਇਹ ਐਪ ਖੁੱਲ੍ਹ ਨਹੀਂ ਸਕਦੀ।</string>
 
     <!-- Settings -->

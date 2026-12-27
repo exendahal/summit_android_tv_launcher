@@ -88,6 +88,8 @@
     <string name="ask_every_time">हरेक पटक सोध्नुहोस्</string>
     <string name="choose_live_app">लाइभ टिभी एप छान्नुहोस्</string>
     <string name="voice_unavailable">यो टिभीमा आवाज खोज उपलब्ध छैन।</string>
+    <string name="voice_prompt">एपको नाम वा के हेर्ने भन्नुहोस्</string>
+    <string name="voice_retry">बुझिएन। फेरि प्रयास गर्न OK थिच्नुहोस्।</string>
     <string name="cannot_open">यो एप खोल्न सकिएन।</string>
 
     <string name="reset">पूर्वनिर्धारितमा फर्काउनुहोस्</string>

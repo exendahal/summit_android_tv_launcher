@@ -95,6 +95,8 @@
     <string name="ask_every_time">Her seferinde sor</string>
     <string name="choose_live_app">Canlı TV uygulaması seçin</string>
     <string name="voice_unavailable">Bu TV\'de sesli arama kullanılamıyor.</string>
+    <string name="voice_prompt">Bir uygulama ya da izlemek istediğinizi söyleyin</string>
+    <string name="voice_retry">Anlaşılamadı. Yeniden denemek için OK\'e basın.</string>
     <string name="cannot_open">Bu uygulama açılamıyor.</string>
 
     <!-- Settings -->

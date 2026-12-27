@@ -97,6 +97,8 @@
     <string name="ask_every_time">Pokaždé se zeptat</string>
     <string name="choose_live_app">Vyberte aplikaci pro živé vysílání</string>
     <string name="voice_unavailable">Hlasové vyhledávání není na této televizi k dispozici.</string>
+    <string name="voice_prompt">Řekněte aplikaci nebo co chcete sledovat</string>
+    <string name="voice_retry">Nebylo rozumět. Stisknutím OK to zkuste znovu.</string>
     <string name="cannot_open">Tuto aplikaci nelze otevřít.</string>
 
     <!-- Settings -->

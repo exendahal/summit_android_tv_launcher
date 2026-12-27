@@ -1,11 +1,14 @@
 package np.exendahal.summitlauncher;
 
+import android.Manifest;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.speech.RecognizerIntent;
 import android.view.KeyEvent;
 
 import androidx.activity.OnBackPressedCallback;
@@ -114,6 +117,7 @@ public class HomeActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        if (voice == null || !voice.isShowing()) TvSource.fadeContent(this, 1f); // hidden while voice search listened
         if (ThemeController.isDark(this) != dark) { recreate(); return; }
         DailyWallpapers.refreshInUse(this, this::bindWallpaper);
         refreshOnlineWallpapers();
@@ -135,13 +139,49 @@ public class HomeActivity extends AppCompatActivity {
     }
 
     @Override
+    protected void onActivityResult(int request, int result, Intent data) {
+        super.onActivityResult(request, result, data);
+        List<String> heard = request == TvSource.REQUEST_VOICE && result == RESULT_OK && data != null
+                ? data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS) : null;
+        if (heard != null && !heard.isEmpty()) TvSource.voiceResult(this, heard.get(0));
+    }
+
+    private VoiceSearch voice;
+
+    /** Voice search (PRD 6.11): asks for the microphone the first time; without it the recogniser's own screen is used. */
+    public void voiceSearch() {
+        if (!VoiceSearch.available(this)) TvSource.voiceScreen(this);
+        else if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) openVoice();
+        else requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, TvSource.REQUEST_VOICE);
+    }
+
+    private void openVoice() {
+        if (voice != null && voice.isShowing()) return;
+        voice = new VoiceSearch(this);
+        voice.show();
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int request, String[] permissions, int[] results) {
+        super.onRequestPermissionsResult(request, permissions, results);
+        if (request != TvSource.REQUEST_VOICE || results.length == 0) return; // cancelled
+        if (results[0] == PackageManager.PERMISSION_GRANTED) openVoice(); else TvSource.voiceScreen(this);
+    }
+
+    @Override
+    protected void onPause() {
+        if (voice != null && voice.isShowing()) voice.dismiss(); // never listen in the background
+        super.onPause();
+    }
+
+    @Override
     public boolean dispatchKeyEvent(KeyEvent e) {
         Screen s = screen();
         if (s != null && s.onKey(e)) return true;
         if (e.getAction() == KeyEvent.ACTION_DOWN && e.getRepeatCount() == 0) {
             switch (e.getKeyCode()) {
                 case KeyEvent.KEYCODE_SEARCH:
-                    TvSource.voiceSearch(this);
+                    voiceSearch();
                     return true;
                 case KeyEvent.KEYCODE_SETTINGS:
                     TvSource.open(this, Settings.ACTION_SETTINGS);

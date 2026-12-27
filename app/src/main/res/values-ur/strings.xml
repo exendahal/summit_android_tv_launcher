@@ -95,6 +95,8 @@
     <string name="ask_every_time">ہر بار پوچھیں</string>
     <string name="choose_live_app">لائیو ٹی وی ایپ منتخب کریں</string>
     <string name="voice_unavailable">اس ٹی وی پر صوتی تلاش دستیاب نہیں ہے۔</string>
+    <string name="voice_prompt">ایپ کا نام یا جو دیکھنا ہے بولیں</string>
+    <string name="voice_retry">سمجھ نہیں آیا۔ دوبارہ کوشش کے لیے OK دبائیں۔</string>
     <string name="cannot_open">یہ ایپ نہیں کھل سکتی۔</string>
 
     <!-- Settings -->

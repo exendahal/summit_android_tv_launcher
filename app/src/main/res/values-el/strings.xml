@@ -95,6 +95,8 @@
     <string name="ask_every_time">Ερώτηση κάθε φορά</string>
     <string name="choose_live_app">Επιλέξτε εφαρμογή ζωντανής TV</string>
     <string name="voice_unavailable">Η φωνητική αναζήτηση δεν είναι διαθέσιμη σε αυτήν την τηλεόραση.</string>
+    <string name="voice_prompt">Πείτε μια εφαρμογή ή τι θέλετε να δείτε</string>
+    <string name="voice_retry">Δεν ακούστηκε καλά. Πατήστε OK για νέα προσπάθεια.</string>
     <string name="cannot_open">Δεν είναι δυνατό το άνοιγμα αυτής της εφαρμογής.</string>
 
     <!-- Settings -->

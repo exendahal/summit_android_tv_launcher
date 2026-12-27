@@ -94,6 +94,8 @@
     <string name="ask_every_time">အမြဲမေးရန်</string>
     <string name="choose_live_app">တိုက်ရိုက် TV အက်ပ် ရွေးပါ</string>
     <string name="voice_unavailable">ဤ TV တွင် အသံဖြင့်ရှာဖွေခြင်း မရနိုင်ပါ။</string>
+    <string name="voice_prompt">အက်ပ်အမည် သို့မဟုတ် ကြည့်လိုသည်ကို ပြောပါ</string>
+    <string name="voice_retry">မကြားလိုက်ပါ။ ထပ်စမ်းရန် OK နှိပ်ပါ။</string>
     <string name="cannot_open">ဤအက်ပ်ကို ဖွင့်၍မရပါ။</string>
 
     <!-- Settings -->

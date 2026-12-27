@@ -95,6 +95,8 @@
     <string name="ask_every_time">Uliza kila mara</string>
     <string name="choose_live_app">Chagua programu ya TV mubashara</string>
     <string name="voice_unavailable">Utafutaji kwa sauti haupatikani kwenye TV hii.</string>
+    <string name="voice_prompt">Sema programu au unachotaka kutazama</string>
+    <string name="voice_retry">Haikusikika vizuri. Bonyeza OK ujaribu tena.</string>
     <string name="cannot_open">Programu hii haiwezi kufunguliwa.</string>
 
     <!-- Settings -->

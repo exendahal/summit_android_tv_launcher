@@ -95,6 +95,8 @@
     <string name="ask_every_time">هر بار بپرس</string>
     <string name="choose_live_app">یک برنامه تلویزیون زنده انتخاب کنید</string>
     <string name="voice_unavailable">جستجوی صوتی در این تلویزیون در دسترس نیست.</string>
+    <string name="voice_prompt">نام برنامه یا آنچه می‌خواهید ببینید را بگویید</string>
+    <string name="voice_retry">متوجه نشدم. برای تلاش دوباره OK را فشار دهید.</string>
     <string name="cannot_open">این برنامه باز نمی‌شود.</string>
 
     <!-- Settings -->

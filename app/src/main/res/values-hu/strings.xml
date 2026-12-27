@@ -95,6 +95,8 @@
     <string name="ask_every_time">Rákérdezés minden alkalommal</string>
     <string name="choose_live_app">Válasszon élő TV-alkalmazást</string>
     <string name="voice_unavailable">A hangalapú keresés nem érhető el ezen a TV-n.</string>
+    <string name="voice_prompt">Mondjon egy appot vagy hogy mit nézne</string>
+    <string name="voice_retry">Nem érthető. Az OK gombbal próbálja újra.</string>
     <string name="cannot_open">Ez az alkalmazás nem nyitható meg.</string>
 
     <!-- Settings -->

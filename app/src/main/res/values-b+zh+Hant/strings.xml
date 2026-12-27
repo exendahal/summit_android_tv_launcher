@@ -94,6 +94,8 @@
     <string name="ask_every_time">每次詢問</string>
     <string name="choose_live_app">選擇直播電視應用程式</string>
     <string name="voice_unavailable">這台電視不支援語音搜尋。</string>
+    <string name="voice_prompt">說出應用程式名稱或想看的內容</string>
+    <string name="voice_retry">沒聽清楚。按 OK 鍵再試一次。</string>
     <string name="cannot_open">無法開啟這個應用程式。</string>
 
     <!-- Settings -->

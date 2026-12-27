@@ -95,6 +95,8 @@
     <string name="ask_every_time">Jedes Mal fragen</string>
     <string name="choose_live_app">Live-TV-App auswählen</string>
     <string name="voice_unavailable">Die Sprachsuche ist auf diesem Fernseher nicht verfügbar.</string>
+    <string name="voice_prompt">Sag eine App oder was du sehen möchtest</string>
+    <string name="voice_retry">Nicht verstanden. Drücke OK, um es erneut zu versuchen.</string>
     <string name="cannot_open">Diese App kann nicht geöffnet werden.</string>
 
     <!-- Settings -->

@@ -94,6 +94,8 @@
     <string name="ask_every_time">Luôn hỏi</string>
     <string name="choose_live_app">Chọn ứng dụng xem TV trực tiếp</string>
     <string name="voice_unavailable">TV này không hỗ trợ tìm kiếm bằng giọng nói.</string>
+    <string name="voice_prompt">Nói tên ứng dụng hoặc nội dung muốn xem</string>
+    <string name="voice_retry">Chưa nghe rõ. Nhấn OK để thử lại.</string>
     <string name="cannot_open">Không thể mở ứng dụng này.</string>
 
     <!-- Settings -->

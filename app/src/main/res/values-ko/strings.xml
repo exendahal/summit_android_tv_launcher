@@ -94,6 +94,8 @@
     <string name="ask_every_time">매번 묻기</string>
     <string name="choose_live_app">실시간 TV 앱 선택</string>
     <string name="voice_unavailable">이 TV에서는 음성 검색을 사용할 수 없습니다.</string>
+    <string name="voice_prompt">앱 이름이나 보고 싶은 것을 말하세요</string>
+    <string name="voice_retry">잘 듣지 못했습니다. OK를 눌러 다시 시도하세요.</string>
     <string name="cannot_open">이 앱을 열 수 없습니다.</string>
 
     <!-- Settings -->

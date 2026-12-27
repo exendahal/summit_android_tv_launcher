@@ -97,6 +97,8 @@
     <string name="ask_every_time">Спрашивать каждый раз</string>
     <string name="choose_live_app">Выберите приложение для ТВ-эфира</string>
     <string name="voice_unavailable">Голосовой поиск недоступен на этом телевизоре.</string>
+    <string name="voice_prompt">Назовите приложение или что хотите посмотреть</string>
+    <string name="voice_retry">Не удалось расслышать. Нажмите OK, чтобы повторить.</string>
     <string name="cannot_open">Не удаётся открыть это приложение.</string>
 
     <!-- Settings -->

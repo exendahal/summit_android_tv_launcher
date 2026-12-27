@@ -96,6 +96,8 @@
     <string name="ask_every_time">Perguntar sempre</string>
     <string name="choose_live_app">Escolha um app de TV ao vivo</string>
     <string name="voice_unavailable">A pesquisa por voz não está disponível nesta TV.</string>
+    <string name="voice_prompt">Diga um app ou o que quer assistir</string>
+    <string name="voice_retry">Não entendi. Pressione OK para tentar de novo.</string>
     <string name="cannot_open">Não é possível abrir este app.</string>
 
     <!-- Settings -->

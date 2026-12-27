@@ -99,6 +99,8 @@
     <string name="ask_every_time">السؤال في كل مرة</string>
     <string name="choose_live_app">اختر تطبيق بث مباشر</string>
     <string name="voice_unavailable">البحث الصوتي غير متاح على هذا التلفزيون.</string>
+    <string name="voice_prompt">قل اسم تطبيق أو ما تريد مشاهدته</string>
+    <string name="voice_retry">لم أسمع جيدًا. اضغط OK للمحاولة مرة أخرى.</string>
     <string name="cannot_open">لا يمكن فتح هذا التطبيق.</string>
 
     <!-- Settings -->

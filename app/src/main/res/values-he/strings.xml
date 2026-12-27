@@ -96,6 +96,8 @@
     <string name="ask_every_time">לשאול בכל פעם</string>
     <string name="choose_live_app">בחירת אפליקציה לטלוויזיה בשידור חי</string>
     <string name="voice_unavailable">חיפוש קולי לא זמין בטלוויזיה הזו.</string>
+    <string name="voice_prompt">אמרו שם של אפליקציה או מה תרצו לראות</string>
+    <string name="voice_retry">לא נשמע ברור. לחצו על OK כדי לנסות שוב.</string>
     <string name="cannot_open">לא ניתן לפתוח את האפליקציה הזו.</string>
 
     <!-- Settings -->

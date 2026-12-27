@@ -95,6 +95,8 @@
     <string name="ask_every_time">Spørg hver gang</string>
     <string name="choose_live_app">Vælg en app til live-tv</string>
     <string name="voice_unavailable">Stemmesøgning er ikke tilgængelig på dette tv.</string>
+    <string name="voice_prompt">Sig en app, eller hvad du vil se</string>
+    <string name="voice_retry">Det blev ikke opfattet. Tryk på OK for at prøve igen.</string>
     <string name="cannot_open">Appen kan ikke åbnes.</string>
 
     <!-- Settings -->

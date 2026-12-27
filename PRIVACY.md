@@ -11,13 +11,16 @@ Summit has no account, no advertising, no analytics and no crash reporting. **Th
 or receive any personal information from the app.**
 
 ## 2. Information processed on your device
-The following stays on your TV and is never sent to the developer or any third party:
+The following is never sent to the developer, and stays on your TV except where noted:
 
 - **App usage**, read through Android's usage access (only if you grant it), to show the apps you used last in the
   Continue row.
 - **What's playing** in other apps (title, artist, artwork), read from their media sessions through notification
   access (only if you grant it), to show it on Home and the screensaver. Summit does not read your notifications.
 - **Pictures** you choose as a wallpaper. The chosen picture is copied into the app's private storage.
+- **Your voice**, only while the voice search screen is open (and only if you allow the microphone). Summit passes it
+  to your TV's speech recogniser, usually Google's, which may process it online under its own privacy policy. Summit
+  does not record or keep it.
 - **Settings**, favourite apps and cached weather. If you back up your settings, they are also saved to the
   `Download` folder on your TV (Android 9 and 10); nothing else is included.
 
@@ -29,6 +32,7 @@ one receives your TV's public IP address. Their own privacy policies apply.
 |---|---|---|
 | [ipapi.co](https://ipapi.co/privacy/), falling back to [ipwho.is](https://ipwho.is/) | Public IP address | Find your approximate city for weather, at most once a day, only while weather uses the current location |
 | [Open-Meteo](https://open-meteo.com/en/terms#privacy) | Latitude and longitude of the weather city, or the city name you search for | Weather forecast and city search |
+| [YouTube](https://policies.google.com/privacy) or Google Play | The words of a voice search | Show results in that app |
 | [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Public IP address | Community wallpaper list and downloads; the latest version number (GitHub version only) |
 
 No device identifiers, installed-app lists, usage data or pictures are sent. All requests use encrypted HTTPS.
@@ -41,6 +45,7 @@ only for weather. You can stop this at any time by choosing a city in **Settings
 | Permission | Why |
 |---|---|
 | Internet, network state | Weather, wallpapers and the version check |
+| Microphone (optional) | Voice search, only while its screen is open |
 | Usage access (optional) | The Continue row on Home |
 | Storage (optional, Android 9 and 10) | Save and restore the settings backup in `Download` |
 | Notification access (optional) | Show what's playing on Home and the screensaver; notifications are not read |

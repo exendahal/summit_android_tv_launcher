@@ -95,6 +95,8 @@
     <string name="ask_every_time">Magtanong palagi</string>
     <string name="choose_live_app">Pumili ng live TV app</string>
     <string name="voice_unavailable">Hindi available ang voice search sa TV na ito.</string>
+    <string name="voice_prompt">Sabihin ang app o ang gusto mong panoorin</string>
+    <string name="voice_retry">Hindi narinig nang malinaw. Pindutin ang OK para subukan muli.</string>
     <string name="cannot_open">Hindi mabuksan ang app na ito.</string>
 
     <!-- Settings -->

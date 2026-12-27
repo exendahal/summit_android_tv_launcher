@@ -39,7 +39,7 @@ public abstract class Screen extends Fragment {
         headerClock = root.findViewById(R.id.header_clock);
         headerClock.setVisibility(compact ? View.VISIBLE : View.GONE);
         root.findViewById(R.id.gear).setOnClickListener(v -> TvSource.open(requireActivity(), Settings.ACTION_SETTINGS));
-        root.findViewById(R.id.search).setOnClickListener(v -> TvSource.voiceSearch(requireActivity()));
+        root.findViewById(R.id.search).setOnClickListener(v -> host().voiceSearch());
         for (int id : new int[]{R.id.weather_chip, R.id.search, R.id.gear}) Ui.focusable(root.findViewById(id), false);
     }
 

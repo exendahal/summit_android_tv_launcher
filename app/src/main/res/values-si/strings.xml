@@ -95,6 +95,8 @@
     <string name="ask_every_time">සෑම විටම අසන්න</string>
     <string name="choose_live_app">සජීවී රූපවාහිනී යෙදුමක් තෝරන්න</string>
     <string name="voice_unavailable">මෙම රූපවාහිනියේ හඬ සෙවීම නොමැත.</string>
+    <string name="voice_prompt">යෙදුමක් හෝ බැලීමට කැමති දේ කියන්න</string>
+    <string name="voice_retry">පැහැදිලි නැත. නැවත උත්සාහ කිරීමට OK ඔබන්න.</string>
     <string name="cannot_open">මෙම යෙදුම විවෘත කළ නොහැක.</string>
 
     <!-- Settings -->

@@ -7,6 +7,7 @@ import android.content.Intent;
 import android.media.tv.TvContract;
 import android.media.tv.TvInputInfo;
 import android.media.tv.TvInputManager;
+import android.net.Uri;
 import android.speech.RecognizerIntent;
 import android.text.TextUtils;
 import android.widget.Toast;
@@ -113,8 +114,26 @@ public final class TvSource {
         Toast.makeText(a, R.string.tv_switch_failed, Toast.LENGTH_LONG).show();
     }
 
-    /** Voice search via the assistant, then the speech recogniser (PRD 6.11). */
-    public static void voiceSearch(Activity a) {
+    static final int REQUEST_VOICE = 41;
+
+    static Intent speech() {
+        return new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+                .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+    }
+
+    /**
+     * Voice search on the recogniser's own screen, for when {@link VoiceSearch} cannot listen (no microphone access).
+     * The assistant is only the last resort: Google's TV search opens for launchers it trusts and otherwise closes
+     * without an error.
+     */
+    static void voiceScreen(Activity a) {
+        try {
+            a.startActivityForResult(speech(), REQUEST_VOICE);
+            fadeContent(a, 0f); // the recogniser is see-through and would cover the tabs; Home shows it again on resume
+            return;
+        } catch (ActivityNotFoundException | SecurityException ignored) {
+            // no speech recogniser: try the assistant below
+        }
         Intent[] tries = {
                 new Intent(Intent.ACTION_ASSIST),
                 new Intent(RecognizerIntent.ACTION_WEB_SEARCH),
@@ -127,6 +146,37 @@ public final class TvSource {
             } catch (ActivityNotFoundException | SecurityException ignored) { }
         }
         Toast.makeText(a, R.string.voice_unavailable, Toast.LENGTH_LONG).show();
+    }
+
+    /** Fades everything over the wallpaper. */
+    static void fadeContent(Activity a, float alpha) {
+        a.findViewById(R.id.content).animate().alpha(alpha).setDuration("off".equals(Ui.motion(a)) ? 0 : 200);
+    }
+
+    /** Opens the app that was named, else searches YouTube, else the Play Store. */
+    static void voiceResult(Activity a, String heard) {
+        if (heard.trim().isEmpty()) return;
+        for (AppsRepo.App app : AppsRepo.all(a)) {
+            if (names(heard, app.label)) { AppsRepo.launch(a, app); return; }
+        }
+        String q = Uri.encode(heard.trim());
+        Intent[] tries = {
+                new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.youtube.com/results?search_query=" + q)).setPackage("com.google.android.youtube.tv"),
+                new Intent(Intent.ACTION_VIEW, Uri.parse("market://search?q=" + q)),
+        };
+        for (Intent i : tries) {
+            try {
+                a.startActivity(i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                return;
+            } catch (ActivityNotFoundException | SecurityException ignored) { }
+        }
+        Toast.makeText(a, R.string.voice_unavailable, Toast.LENGTH_LONG).show();
+    }
+
+    /** Whether {@code heard} is just the app's name, or "open" and its name; case and spaces are ignored ("you tube"). */
+    static boolean names(String heard, String label) {
+        String h = heard.replaceAll("\\s", ""), l = label.replaceAll("\\s", "");
+        return !l.isEmpty() && (h.equalsIgnoreCase(l) || h.equalsIgnoreCase("open" + l));
     }
 
     /** Starts a system screen by intent action; returns false when the device lacks it. */

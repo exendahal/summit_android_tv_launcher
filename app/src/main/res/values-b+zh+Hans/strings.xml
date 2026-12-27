@@ -94,6 +94,8 @@
     <string name="ask_every_time">每次询问</string>
     <string name="choose_live_app">选择直播电视应用</string>
     <string name="voice_unavailable">此电视不支持语音搜索。</string>
+    <string name="voice_prompt">说出应用名称或想看的内容</string>
+    <string name="voice_retry">没听清。按 OK 键重试。</string>
     <string name="cannot_open">无法打开此应用。</string>
 
     <!-- Settings -->

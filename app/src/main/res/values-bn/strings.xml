@@ -95,6 +95,8 @@
     <string name="ask_every_time">প্রতিবার জিজ্ঞাসা করুন</string>
     <string name="choose_live_app">একটি লাইভ টিভি অ্যাপ বেছে নিন</string>
     <string name="voice_unavailable">এই টিভিতে ভয়েস সার্চ নেই।</string>
+    <string name="voice_prompt">অ্যাপের নাম বা কী দেখতে চান বলুন</string>
+    <string name="voice_retry">বোঝা যায়নি। আবার চেষ্টা করতে OK চাপুন।</string>
     <string name="cannot_open">এই অ্যাপটি খোলা যাচ্ছে না।</string>
 
     <!-- Settings -->

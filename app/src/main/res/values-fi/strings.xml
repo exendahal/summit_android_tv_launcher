@@ -95,6 +95,8 @@
     <string name="ask_every_time">Kysy joka kerta</string>
     <string name="choose_live_app">Valitse suoran TV:n sovellus</string>
     <string name="voice_unavailable">Puhehaku ei ole käytettävissä tässä TV:ssä.</string>
+    <string name="voice_prompt">Sano sovellus tai mitä haluat katsoa</string>
+    <string name="voice_retry">En saanut selvää. Yritä uudelleen painamalla OK.</string>
     <string name="cannot_open">Sovellusta ei voi avata.</string>
 
     <!-- Settings -->

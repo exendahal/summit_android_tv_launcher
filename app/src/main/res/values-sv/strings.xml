@@ -95,6 +95,8 @@
     <string name="ask_every_time">Fråga varje gång</string>
     <string name="choose_live_app">Välj en app för live-tv</string>
     <string name="voice_unavailable">Röstsökning är inte tillgänglig på den här tv:n.</string>
+    <string name="voice_prompt">Säg en app eller vad du vill titta på</string>
+    <string name="voice_retry">Uppfattade inte det. Tryck på OK för att försöka igen.</string>
     <string name="cannot_open">Det går inte att öppna appen.</string>
 
     <!-- Settings -->

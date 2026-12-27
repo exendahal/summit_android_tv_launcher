@@ -94,6 +94,8 @@
     <string name="ask_every_time">ถามทุกครั้ง</string>
     <string name="choose_live_app">เลือกแอปดูทีวีสด</string>
     <string name="voice_unavailable">ทีวีเครื่องนี้ไม่รองรับการค้นหาด้วยเสียง</string>
+    <string name="voice_prompt">พูดชื่อแอปหรือสิ่งที่อยากดู</string>
+    <string name="voice_retry">ฟังไม่ทัน กด OK เพื่อลองอีกครั้ง</string>
     <string name="cannot_open">เปิดแอปนี้ไม่ได้</string>
 
     <!-- Settings -->

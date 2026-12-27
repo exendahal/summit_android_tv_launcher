@@ -97,6 +97,8 @@
     <string name="ask_every_time">Pytaj za każdym razem</string>
     <string name="choose_live_app">Wybierz aplikację do telewizji na żywo</string>
     <string name="voice_unavailable">Wyszukiwanie głosowe nie jest dostępne na tym telewizorze.</string>
+    <string name="voice_prompt">Powiedz nazwę aplikacji lub co chcesz obejrzeć</string>
+    <string name="voice_retry">Nie udało się zrozumieć. Naciśnij OK, aby spróbować ponownie.</string>
     <string name="cannot_open">Nie można otworzyć tej aplikacji.</string>
 
     <!-- Settings -->

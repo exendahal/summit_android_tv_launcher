@@ -95,6 +95,8 @@
     <string name="ask_every_time">Altijd vragen</string>
     <string name="choose_live_app">Kies een app voor live tv</string>
     <string name="voice_unavailable">Gesproken zoeken is niet beschikbaar op deze tv.</string>
+    <string name="voice_prompt">Zeg een app of wat je wilt kijken</string>
+    <string name="voice_retry">Niet verstaan. Druk op OK om het opnieuw te proberen.</string>
     <string name="cannot_open">Deze app kan niet worden geopend.</string>
 
     <!-- Settings -->

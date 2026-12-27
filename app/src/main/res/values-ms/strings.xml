@@ -94,6 +94,8 @@
     <string name="ask_every_time">Tanya setiap kali</string>
     <string name="choose_live_app">Pilih apl TV langsung</string>
     <string name="voice_unavailable">Carian suara tidak tersedia pada TV ini.</string>
+    <string name="voice_prompt">Sebut aplikasi atau apa yang ingin ditonton</string>
+    <string name="voice_retry">Tidak dapat didengar. Tekan OK untuk cuba lagi.</string>
     <string name="cannot_open">Apl ini tidak dapat dibuka.</string>
 
     <!-- Settings -->
