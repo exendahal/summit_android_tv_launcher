@@ -131,38 +131,39 @@ public final class ThemeController {
     public static final String[] WALLPAPERS = {"mountains", "ridge", "plain", "phewa", "night", "terai", "flags"};
 
     /**
-     * @return the vector drawable for a wallpaper id, or 0 for Plain. Phewa and Night, dark scenes, have a light-mode
-     * version (morning, dawn); Terai and Flags are daytime scenes that suit both; Mountains and Ridge take their
-     * colours from the theme.
+     * @return the 1920x1080 picture for a wallpaper id, or 0 for Plain. Terai and Flags are daytime scenes used in both
+     * modes; the others have a dark and a light version.
      */
     public static int wallpaperRes(Context c, String id) {
         boolean dark = isDark(c);
         switch (id) {
-            case "ridge": return R.drawable.wp_ridge;
+            case "ridge": return dark ? R.drawable.wp_ridge : R.drawable.wp_ridge_light;
             case "phewa": return dark ? R.drawable.wp_phewa : R.drawable.wp_phewa_light;
             case "night": return dark ? R.drawable.wp_night : R.drawable.wp_night_light;
             case "terai": return R.drawable.wp_terai;
             case "flags": return R.drawable.wp_flags;
             case "plain": return 0;
-            default: return R.drawable.wp_mountains;
+            default: return dark ? R.drawable.wp_mountains : R.drawable.wp_mountains_light;
         }
     }
 
-    /** Illustrations and pictures get the legibility tint; the quiet Mountain, Ridge and Plain do not (PRD 5.2). */
-    public static boolean needsTint(String id) {
-        return !id.equals("mountains") && !id.equals("ridge") && !id.equals("plain");
+    /** @return a quarter-size copy of a built-in picture for grids; full-size ones would take 8 MB each. Call off the main thread. */
+    static Bitmap wallpaperThumb(Context c, int res) {
+        android.graphics.BitmapFactory.Options o = new android.graphics.BitmapFactory.Options();
+        o.inSampleSize = 4;
+        return android.graphics.BitmapFactory.decodeResource(c.getResources(), res, o);
     }
 
     /**
-     * How much of the legibility wash (hTint: 46% dark, 58% light) an illustration gets. Pictures get all of it;
-     * the illustrations are coloured for the text, so they need less, and the daytime Terai and Flags none in light.
+     * How much of the legibility wash (hTint: 46% dark, 58% light) a built-in picture gets. Other pictures get all of
+     * it; these are known, so they get only what the text needs: the dark versions and the snowy light Mountains none.
      */
-    static float illustrationWash(String id, boolean dark) {
+    static float builtInWash(String id, boolean dark) {
         switch (id) {
-            case "terai": case "flags": return dark ? 1f : 0f;
-            case "phewa": return dark ? 0.65f : 0.26f; // about 30% and 15%
-            case "night": return dark ? 0.65f : 0.17f; // about 30% and 10%
-            default: return 1f;
+            case "plain": case "mountains": return 0f;
+            case "terai": case "flags": return dark ? 1f : 0.75f;
+            case "night": return dark ? 0f : 0.9f; // dark ground behind the Favourites label
+            default: return dark ? 0f : 0.75f;
         }
     }
 
@@ -189,8 +190,8 @@ public final class ThemeController {
             if (picture != null) wallpaper.setImageBitmap(picture); else wallpaper.setImageResource(wallpaperRes(c, id));
         }
         if (tint != null) {
-            float wash = picture != null ? 1f : illustrationWash(id, isDark(c));
-            tint.setVisibility(needsTint(id) && wash > 0 ? View.VISIBLE : View.GONE);
+            float wash = picture != null ? 1f : builtInWash(id, isDark(c));
+            tint.setVisibility(wash > 0 ? View.VISIBLE : View.GONE);
             tint.setAlpha(wash);
         }
         if (dim != null) {

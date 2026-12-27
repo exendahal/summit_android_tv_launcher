@@ -34,4 +34,6 @@ Only submit work you made or that you may share under the project's [MIT License
 
 ## Remove or replace a wallpaper
 Remove its entry and files, or replace the files under the same `id`. TVs that already downloaded it keep their
-copy until someone picks another wallpaper.
+copy until someone picks it again. Keep the same file names too: TVs refresh the list
+once a day and until then ask for the old paths. A `.png` here may hold WebP data, as Android reads the format from
+the content.

@@ -630,7 +630,11 @@ public class SettingsFragment extends Screen {
                 if (b != null) img.setImageBitmap(b);
             } else {
                 int res = ThemeController.wallpaperRes(c, shown);
-                if (res != 0) img.setImageResource(res); else img.setBackgroundColor(Ui.color(c, android.R.attr.colorBackground));
+                img.setBackgroundColor(Ui.color(c, android.R.attr.colorBackground));
+                if (res != 0) Weather.IO.execute(() -> {
+                    Bitmap thumb = ThemeController.wallpaperThumb(app, res);
+                    img.post(() -> img.setImageBitmap(thumb));
+                });
             }
         }
         if (isWallpaper(o.key)) {

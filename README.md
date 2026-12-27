@@ -52,7 +52,7 @@ Inside **Screensaver**, the preview shows the screensaver instead.
 With **Colour › From wallpaper**, a picture wallpaper sets the theme colour to the closest of the 9 colours.
 
 ### Community wallpapers
-Besides the built-in illustrations, Summit offers mountain wallpapers from this repository's
+Besides the built-in pictures, Summit offers mountain wallpapers from this repository's
 [`wallpapers/`](wallpapers) folder. When the TV is online it checks the list once a day; a wallpaper is downloaded the
 first time it is picked and then works offline, so new wallpapers never make the app bigger. Anyone can add one with a
 pull request; see [wallpapers/README.md](wallpapers/README.md).

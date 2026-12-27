@@ -116,14 +116,15 @@ final class OnlineWallpapers {
         File[] thumbs = new File(c.getCacheDir(), "online-thumbs").listFiles();
         for (File[] files : new File[][]{images, thumbs}) {
             if (files == null) continue;
-            for (File f : files) if (!ids.contains(f.getName().replaceFirst("\\.jpg$", ""))) f.delete();
+            for (File f : files) if (!ids.contains(f.getName().replaceFirst("\\.\\w+$", ""))) f.delete();
         }
         if (cachedId != null && !ids.contains(cachedId)) cachedBitmap = null;
     }
 
     /** @return the thumbnail, downloading it once into the cache. Call off the main thread. */
     static Bitmap thumbnail(Context c, Item item) {
-        File f = new File(new File(c.getCacheDir(), "online-thumbs"), item.id);
+        // up to 1.1.0 this was the bare id; the new name makes updated TVs fetch the photo thumbnails
+        File f = new File(new File(c.getCacheDir(), "online-thumbs"), new File(item.thumb).getName());
         try {
             if (!f.exists()) write(f, fetch(BASE + item.thumb));
             return BitmapFactory.decodeFile(f.getPath());
@@ -133,23 +134,23 @@ final class OnlineWallpapers {
     }
 
     /**
-     * Downloads {@code item} if needed and makes it the {@code key} wallpaper; for Home the theme colour is taken
-     * from the picture. Call off the main thread. @return false if it could not be downloaded.
+     * Downloads {@code item} (again, as it may have been replaced; offline the copy on the TV is used) and makes it the
+     * {@code key} wallpaper; for Home the theme colour is taken from the picture.
+     * Call off the main thread. @return false if it could not be downloaded.
      */
     static boolean use(Context c, Item item, String key) {
         File target = imageFile(c, item.id);
-        Bitmap b = target.exists() ? BitmapFactory.decodeFile(target.getPath()) : null;
-        if (b == null) {
-            File download = new File(c.getCacheDir(), "online-download");
-            try {
-                write(download, fetch(BASE + item.image));
-                b = CustomWallpaper.saveScaled(c, Uri.fromFile(download), target);
-            } catch (IOException e) {
-                b = null;
-            } finally {
-                download.delete();
-            }
+        File download = new File(c.getCacheDir(), "online-download");
+        Bitmap b = null;
+        try {
+            write(download, fetch(BASE + item.image));
+            b = CustomWallpaper.saveScaled(c, Uri.fromFile(download), target);
+        } catch (IOException e) {
+            b = null; // offline: use the copy below
+        } finally {
+            download.delete();
         }
+        if (b == null && target.exists()) b = BitmapFactory.decodeFile(target.getPath());
         if (b == null) return false;
         cachedId = item.id;
         cachedBitmap = b;
