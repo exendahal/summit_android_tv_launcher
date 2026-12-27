@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **App:** Summit (Android TV home screen), package `np.exendahal.summitlauncher`
-**Effective date:** 17 November 2026
+**Effective date:** 27 December 2026
 
 This Privacy Policy explains what information the Summit app ("Summit", "the app", "we") handles, how it is used,
 and the choices you have. By using Summit you agree to this policy.
